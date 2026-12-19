@@ -1,0 +1,72 @@
+name: Actualizar y publicar
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'   # comprobación ligera cada 10 minutos (GitHub puede retrasarla)
+    - cron: '17 4 * * *'     # pasada completa una vez al día
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Pasada completa por todos los problemas
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ['site/**', 'scripts/**', '.github/workflows/**']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Leer erdosproblemaday.com
+        run: |
+          if [ "${{ github.event.schedule }}" = "17 4 * * *" ] || [ "${{ inputs.full }}" = "true" ]; then
+            node scripts/update.mjs full
+          else
+            node scripts/update.mjs
+          fi
+      - name: Incrustar los datos en la página
+        id: embed
+        run: |
+          set +e
+          node scripts/embed.mjs site/index.html
+          code=$?
+          if [ $code -eq 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"
+          elif [ $code -eq 3 ]; then echo "changed=false" >> "$GITHUB_OUTPUT"
+          else exit $code; fi
+      - name: Guardar los datos nuevos en el repositorio
+        if: steps.embed.outputs.changed == 'true'
+        run: |
+          git config user.name "mathmining-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/data.json site/index.html
+          git commit -m "Datos: $(node -e "console.log(JSON.parse(require('fs').readFileSync('data/data.json')).rows.length)") entregas"
+          git push
+      - name: Preparar Pages
+        if: steps.embed.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/configure-pages@v5
+      - name: Empaquetar el sitio
+        if: steps.embed.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publicar
+        id: deploy
+        if: steps.embed.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/deploy-pages@v4
