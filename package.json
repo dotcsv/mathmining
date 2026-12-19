@@ -1,0 +1,10 @@
+{
+  "name": "mathmining-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "update": "node scripts/update.mjs && node scripts/embed.mjs site/index.html || true",
+    "update:full": "node scripts/update.mjs full && node scripts/embed.mjs site/index.html || true"
+  }
+}
