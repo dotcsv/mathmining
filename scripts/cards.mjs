@@ -58,7 +58,7 @@ const fp = v => String(Math.round(v * 100) / 100).replace('.', ',');
 const escH = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const stub = (D, r, base) => {
   const slug = encodeURIComponent(D.slugs[r.who]), url = `${base}/m/${slug}/`, solved = (r.cnt.dia || 0) + (r.cnt.esm || 0);
-  const desc = `Puesto ${r.rank} de ${D.board.length} en la mina · ${fp(r.pts)} puntos · ${solved} ${solved === 1 ? 'problema resuelto' : 'problemas resueltos'} · ${r.probs} excavados`;
+  const desc = `Puesto #${r.rank} de ${D.board.length} en la mina · ${fp(r.pts)} puntos · ${solved} ${solved === 1 ? 'problema resuelto' : 'problemas resueltos'} · ${r.probs} excavados`;
   return `<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escH(r.who)} · MathMining</title>

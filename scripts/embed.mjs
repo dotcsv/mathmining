@@ -14,7 +14,7 @@ for (const file of process.argv.slice(2)) {
   sub(/const RAW=`[^`]*`;/, 'const RAW=`' + data.rows.join('\n') + '`;');
   sub(/const TODAY='[^']*';/, `const TODAY='${data.today}';`);
   sub(/const PMETA=\{.*\};/, `const PMETA=${js(data.meta)};`);
-  if (data.board && /const BOARD=\{.*\};/.test(html)) sub(/const BOARD=\{.*\};/, `const BOARD=${js({ st: data.board.st, lean: data.board.lean, prize: data.board.prize, topics: data.board.topics, closed: data.board.closed || {} })};`);
+  if (data.board && /const BOARD=\{.*\};/.test(html)) sub(/const BOARD=\{.*\};/, `const BOARD=${js({ st: data.board.st, lean: data.board.lean, prize: data.board.prize, topics: data.board.topics, closed: data.board.closed || {}, titles: data.board.titles || {} })};`);
   if (html !== before) { await writeFile(file, html); changed = true; }
   console.log(`${file}: ${html !== before ? 'actualizada' : 'sin cambios'} (${data.rows.length} entregas, ${data.today})`);
 }

@@ -42,6 +42,13 @@ export function parseSuppliedGithub(html) {
   return [...owners];
 }
 
+// Título corto de un problema, del <title> de su página: «Erdős Problem #677: Least common multiples of blocks — Open».
+// (Textos de erdosproblemaday.com, usados con permiso.)
+export function parseTitle(html) {
+  const m = html.match(/<title>[^<]*?#\d+:\s*([^<]*?)\s+—[^<]*<\/title>/);
+  return m ? unesc(m[1]).trim() : '';
+}
+
 // Temas de un problema, de la ficha "Topics" de su página.
 export function parseTopics(html) {
   const m = html.match(/<span class="k">Topics<\/span><span class="v">([\s\S]*?)<\/span><\/div>/);
@@ -97,14 +104,14 @@ export async function scrape({ log = () => {} } = {}) {
   // Estado de cada problema según el tablero: title="#708: open · prize $100"
   const status = {};
   for (const m of board.matchAll(/title="#(\d+): ([^"·]*)/g)) status[m[1]] = m[2].trim();
-  const topicsOf = {};
+  const topicsOf = {}, titleOf = {};
 
   const seen = new Map();
   const add = html => { for (const s of parseList(html)) seen.set(s.id, s.row); };
   add(await get('/submissions'));
   for (let i = 1; i <= nProblems; i += 20) {
     const batch = Array.from({ length: Math.min(20, nProblems - i + 1) }, (_, k) => i + k);
-    await Promise.all(batch.map(async n => { const html = await get('/problem/' + n); const before = seen.size; add(html); topicsOf[n] = parseTopics(html); }));
+    await Promise.all(batch.map(async n => { const html = await get('/problem/' + n); const before = seen.size; add(html); topicsOf[n] = parseTopics(html); const tt = parseTitle(html); if (tt) titleOf[n] = tt; }));
     log(`${Math.min(i + 19, nProblems)}/${nProblems} problemas · ${seen.size} entregas`);
   }
   if (!seen.size) throw new Error('No se encontraron entregas: ¿ha cambiado el HTML de la web?');
@@ -130,7 +137,7 @@ export async function scrape({ log = () => {} } = {}) {
     today: new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }),
     updatedAt: new Date().toISOString(),
     prize, rows, gh, meta,
-    board: { ...parseBoard(board), closed: await closedDates(prev), topics: Object.fromEntries(nums.filter((n, i) => nums.indexOf(n) === i).map(n => [n, (topicsOf[n] || []).join(',')]).filter(([, t]) => t)), at: new Date().toISOString() },
+    board: { ...parseBoard(board), titles: { ...(prev?.board?.titles || {}), ...titleOf }, closed: await closedDates(prev), topics: Object.fromEntries(nums.filter((n, i) => nums.indexOf(n) === i).map(n => [n, (topicsOf[n] || []).join(',')]).filter(([, t]) => t)), at: new Date().toISOString() },
   };
   await mkdir(new URL('data/', ROOT), { recursive: true });
   const tmp = new URL('data/data.json.tmp', ROOT);
@@ -157,7 +164,7 @@ export async function quick() {
   let board = prev.board, boardChanged = false;
   if (!board || nuevas.length || Date.now() - Date.parse(board.at || 0) > 3 * 3600e3) {
     const b = parseBoard(await get('/board'));
-    if (b) { boardChanged = !board || b.st !== board.st || b.lean !== board.lean || JSON.stringify(b.prize) !== JSON.stringify(board.prize); board = { ...b, closed: board?.closed || {}, topics: board?.topics || {}, at: new Date().toISOString() }; }
+    if (b) { boardChanged = !board || b.st !== board.st || b.lean !== board.lean || JSON.stringify(b.prize) !== JSON.stringify(board.prize); board = { ...b, titles: board?.titles || {}, closed: board?.closed || {}, topics: board?.topics || {}, at: new Date().toISOString() }; }
   }
   if (!nuevas.length && !cambiadas.length) {
     if (board !== prev.board) { const tmp = new URL('data/data.json.tmp', ROOT); await writeFile(tmp, JSON.stringify({ ...prev, board, ...(boardChanged ? { updatedAt: new Date().toISOString() } : {}) })); await rename(tmp, OUT); }
