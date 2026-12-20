@@ -58,6 +58,11 @@ jobs:
           git add data/data.json site/index.html
           git commit -m "Datos: $(node -e "console.log(JSON.parse(require('fs').readFileSync('data/data.json')).rows.length)") entregas"
           git push
+      - name: Tarjetas para compartir y rutas de mineros y cuadrillas
+        if: steps.embed.outputs.changed == 'true' || github.event_name != 'schedule'
+        run: |
+          npm i --no-save playwright-core
+          node scripts/cards.mjs site/index.html site
       - name: Preparar Pages
         if: steps.embed.outputs.changed == 'true' || github.event_name != 'schedule'
         uses: actions/configure-pages@v5

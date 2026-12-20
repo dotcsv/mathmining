@@ -48,6 +48,42 @@ export function parseTopics(html) {
   return m ? [...m[1].matchAll(/>([^<]+)<\/a>/g)].map(x => unesc(x[1]).trim()) : [];
 }
 
+// El tablero entero: estado de cada problema según la base de datos comunitaria, si tiene solución en Lean y su premio.
+// Cada casilla: <a href="/problem/3" class="g-openlean lean ours prize" title="#3: open (Lean) · prize $5000">3</a>
+// Estados (una letra por problema, en orden): o abierto, f abierto comprobable por cálculo, l abierto con solución en Lean,
+// p demostrado, d refutado, s resuelto de otro modo, n independiente en parte, i independiente de ZFC.
+const BOARD_CODE = { open: 'o', finite: 'f', openlean: 'l', proved: 'p', disproved: 'd', solved: 's', onesided: 'n', independent: 'i' };
+export function parseBoard(html) {
+  const cells = [...html.matchAll(/<a href="\/problem\/(\d+)" class="g-(\w+)([^"]*)" title="([^"]*)"/g)];
+  if (!cells.length) return null;
+  const n = Math.max(...cells.map(m => +m[1]));
+  const st = Array(n).fill('o'), lean = Array(n).fill('0'), prize = {};
+  for (const m of cells) {
+    st[m[1] - 1] = BOARD_CODE[m[2]] || 'o';
+    if (/\blean\b/.test(m[3])) lean[m[1] - 1] = '1';
+    const pz = m[4].match(/prize (\D?)(\d+)/); if (pz) prize[m[1]] = pz[1] === '$' ? +pz[2] : pz[1] + pz[2]; // en dólares va el número; en otra moneda, el texto («£25»)
+  }
+  return { st: st.join(''), lean: lean.join(''), prize };
+}
+
+// Cuándo se cerró cada problema, según la base de datos comunitaria (github.com/teorth/erdosproblems):
+// la fecha en que cambió por última vez su estado informal. Todo lo anterior a la creación de la base
+// (31 ago 2025) lleva esa misma fecha. Devuelve { 'AAAA-MM-DD': [números de problema] }.
+const DB_URL = 'https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml';
+const DB_CLOSED = new Set(['proved', 'disproved', 'solved', 'not provable', 'not disprovable', 'independent']);
+export function parseClosed(yaml) {
+  const out = {};
+  for (const b of yaml.split(/\n(?=- number:)/)) {
+    const n = b.match(/number: "?(\d+)"?/), s = b.match(/informal_status:\s*\n\s*state: "([^"]*)"\s*\n\s*last_update: "(\d{4}-\d\d-\d\d)"/) || b.match(/\n\s*status:\s*\n\s*state: "([^"]*)"\s*\n\s*last_update: "(\d{4}-\d\d-\d\d)"/);
+    if (n && s && DB_CLOSED.has(s[1].replace(/ \(Lean\)$/, ''))) (out[s[2]] ||= []).push(+n[1]);
+  }
+  return Object.keys(out).length ? Object.fromEntries(Object.entries(out).sort()) : null;
+}
+async function closedDates(prev) {
+  try { const r = await fetch(DB_URL, { headers: { 'user-agent': 'mathmining-ranking/0.1' } }); if (r.ok) { const c = parseClosed(await r.text()); if (c) return c; } } catch {}
+  return prev?.board?.closed || {};
+}
+
 export async function scrape({ log = () => {} } = {}) {
   let prev = null;
   for (const f of [OUT, SEED]) { try { prev = JSON.parse(await readFile(f, 'utf8')); break; } catch {} }
@@ -68,7 +104,7 @@ export async function scrape({ log = () => {} } = {}) {
   add(await get('/submissions'));
   for (let i = 1; i <= nProblems; i += 20) {
     const batch = Array.from({ length: Math.min(20, nProblems - i + 1) }, (_, k) => i + k);
-    await Promise.all(batch.map(async n => { const html = await get('/problem/' + n); const before = seen.size; add(html); if (seen.size > before || parseList(html).length) topicsOf[n] = parseTopics(html); }));
+    await Promise.all(batch.map(async n => { const html = await get('/problem/' + n); const before = seen.size; add(html); topicsOf[n] = parseTopics(html); }));
     log(`${Math.min(i + 19, nProblems)}/${nProblems} problemas · ${seen.size} entregas`);
   }
   if (!seen.size) throw new Error('No se encontraron entregas: ¿ha cambiado el HTML de la web?');
@@ -94,6 +130,7 @@ export async function scrape({ log = () => {} } = {}) {
     today: new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }),
     updatedAt: new Date().toISOString(),
     prize, rows, gh, meta,
+    board: { ...parseBoard(board), closed: await closedDates(prev), topics: Object.fromEntries(nums.filter((n, i) => nums.indexOf(n) === i).map(n => [n, (topicsOf[n] || []).join(',')]).filter(([, t]) => t)), at: new Date().toISOString() },
   };
   await mkdir(new URL('data/', ROOT), { recursive: true });
   const tmp = new URL('data/data.json.tmp', ROOT);
@@ -116,7 +153,16 @@ export async function quick() {
     if (!old) nuevas.push(s.id); else if (old !== s.row) cambiadas.push(s.id);
     byId.set(s.id, s.row);
   }
-  if (!nuevas.length && !cambiadas.length) return { changed: false };
+  // El tablero se relee como mucho cada 3 horas (cambia poco), o al momento si llega una entrega nueva.
+  let board = prev.board, boardChanged = false;
+  if (!board || nuevas.length || Date.now() - Date.parse(board.at || 0) > 3 * 3600e3) {
+    const b = parseBoard(await get('/board'));
+    if (b) { boardChanged = !board || b.st !== board.st || b.lean !== board.lean || JSON.stringify(b.prize) !== JSON.stringify(board.prize); board = { ...b, closed: board?.closed || {}, topics: board?.topics || {}, at: new Date().toISOString() }; }
+  }
+  if (!nuevas.length && !cambiadas.length) {
+    if (board !== prev.board) { const tmp = new URL('data/data.json.tmp', ROOT); await writeFile(tmp, JSON.stringify({ ...prev, board, ...(boardChanged ? { updatedAt: new Date().toISOString() } : {}) })); await rename(tmp, OUT); }
+    return { changed: boardChanged };
+  }
   const gh = { ...(prev.gh || {}) }, meta = { ...(prev.meta || {}) }, prize = { ...(prev.prize || {}) };
   for (const id of nuevas) gh[id] = parseSuppliedGithub(await get('/submission/' + id));
   const probs = new Set(nuevas.map(id => byId.get(id).split('|')[1]).filter(n => !(n in meta)));
@@ -128,7 +174,7 @@ export async function quick() {
       if (t && t[2]) prize[n] = +t[2];
     }
   }
-  const data = { ...prev, today: new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }), updatedAt: new Date().toISOString(), prize, rows: [...byId.values()], gh, meta };
+  const data = { ...prev, today: new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }), updatedAt: new Date().toISOString(), prize, rows: [...byId.values()], gh, meta, board };
   const tmp = new URL('data/data.json.tmp', ROOT);
   await writeFile(tmp, JSON.stringify(data));
   await rename(tmp, OUT);

@@ -1,0 +1,110 @@
+// Genera las imágenes de vista previa (las que salen al pegar un enlace en redes) y las rutas estáticas
+// de cada minero y de cada cuadrilla.
+//
+//   node scripts/cards.mjs site/index.html site [https://mathmining.xyz]
+//
+// Escribe en la carpeta de salida:
+//   og.png                    tarjeta de la web (el poblado y los primeros de la mina)
+//   m/<minero>/og.png         tarjeta de cada minero (su galería y sus cifras)
+//   m/<minero>/index.html     página mínima con esa tarjeta que lleva a la ficha (#/m/<minero>)
+//   <cuadrilla>/index.html    copia de la página para que la ruta de cada cuadrilla exista
+//
+// Las imágenes son capturas de la propia página en modo tarjeta, así llevan el mismo arte que la web.
+// Los datos y las reglas de puntuación también se leen de la página, para no tener dos copias que se desvíen.
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { join } from 'node:path';
+import { realpathSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+// ---- datos y reglas, sacados de la página ----
+export function readPage(html) {
+  const grab = (re, what) => { const m = html.match(re); if (!m) throw new Error('No se encontró en la página: ' + what); return m[0]; };
+  const code = [
+    grab(/const PRIZE=\{.*?\};/, 'PRIZE'), grab(/const RAW=`[^`]*`;/, 'RAW'), grab(/const TODAY='[^']*';/, 'TODAY'),
+    grab(/const GEMS=\{[\s\S]*?\n\};/, 'GEMS'), grab(/const ORDER=\[.*?\];/, 'ORDER'), grab(/const val=.*?;/, 'val'),
+    grab(/function gemOf\([\s\S]*?\n\}/, 'gemOf'), grab(/const ALIAS=\{.*?\};/, 'ALIAS'), grab(/const norm=.*\n/, 'norm'),
+    grab(/const slugOf=.*\n/, 'slugOf'), grab(/const hash=.*\n/, 'hash'), grab(/const CREWS=\{.*\n/, 'CREWS'),
+  ].join('\n');
+  const { PRIZE, RAW, TODAY, GEMS, ORDER, val, gemOf, norm, slugOf, hash, CREWS } =
+    new Function(code + '\nreturn {PRIZE,RAW,TODAY,GEMS,ORDER,val,gemOf,norm,slugOf,hash,CREWS};')();
+  const SUBS = RAW.trim().split('\n').map(l => { const [id, p, d, who, claim, ver] = l.split('|'); return { id, p: +p, d, who: norm(who), g: gemOf(claim, ver, +p) }; });
+  // quien publica primero la solución se la queda; lo que llega después es escombro
+  const FIRST = {};
+  for (const s of SUBS) if ((s.g === 'dia' || s.g === 'esm') && (!FIRST[s.p] || s.d < FIRST[s.p])) FIRST[s.p] = s.d;
+  for (const s of SUBS) s.e = (s.g === 'dia' || s.g === 'rub' || s.g === 'esm') && FIRST[s.p] && s.d > FIRST[s.p] ? 'tar' : s.g;
+  const m = new Map();
+  for (const s of SUBS) {
+    if (s.who === 'Anónimo') continue;
+    let r = m.get(s.who); if (!r) m.set(s.who, r = { who: s.who, subs: 0, best: {} });
+    r.subs++;
+    const b = r.best[s.p]; if (!b || ORDER.indexOf(s.e) < ORDER.indexOf(b)) r.best[s.p] = s.e;
+  }
+  const board = [...m.values()].map(r => {
+    const cnt = {}; let pts = 0;
+    for (const [p, g] of Object.entries(r.best)) { cnt[g] = (cnt[g] || 0) + 1; pts += val(g, p); }
+    return { ...r, cnt, pts: Math.round(pts * 100) / 100, probs: Object.keys(r.best).length };
+  });
+  const solved = r => (r.cnt.dia || 0) + (r.cnt.esm || 0);
+  board.sort((a, b) => b.pts - a.pts || solved(b) - solved(a) || a.subs - b.subs || a.who.localeCompare(b.who));
+  board.forEach((r, i) => r.rank = i + 1);
+  // mismos identificadores de URL que la página
+  const slugs = {}, taken = {};
+  for (const w of [...new Set(SUBS.map(s => s.who))].filter(w => w !== 'Anónimo').sort()) { let k = slugOf(w), i = 2; while (taken[k]) k = slugOf(w) + '-' + i++; taken[k] = w; slugs[w] = k; }
+  return { board, slugs, GEMS, ORDER, hash, CREWS, total: SUBS.length, today: TODAY, solvedAll: Object.keys(FIRST).length };
+}
+
+const fp = v => String(Math.round(v * 100) / 100).replace('.', ',');
+
+const escH = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const stub = (D, r, base) => {
+  const slug = encodeURIComponent(D.slugs[r.who]), url = `${base}/m/${slug}/`, solved = (r.cnt.dia || 0) + (r.cnt.esm || 0);
+  const desc = `Puesto ${r.rank} de ${D.board.length} en la mina · ${fp(r.pts)} puntos · ${solved} ${solved === 1 ? 'problema resuelto' : 'problemas resueltos'} · ${r.probs} excavados`;
+  return `<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${escH(r.who)} · MathMining</title>
+<meta name="description" content="${escH(desc)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="profile"><meta property="og:site_name" content="MathMining"><meta property="og:url" content="${url}">
+<meta property="og:title" content="${escH(r.who)} · MathMining"><meta property="og:description" content="${escH(desc)}">
+<meta property="og:image" content="${url}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${url}og.png">
+<script>location.replace(${JSON.stringify(`/#/m/${slug}`)})</script>
+</head><body style="background:#140f1b;color:#f4ecdf;font-family:sans-serif"><p><a style="color:#ffb547" href="/#/m/${slug}">Ver la ficha de ${escH(r.who)} en MathMining</a></p></body></html>
+`;
+};
+
+// ---- las fotos: la propia página se dibuja en modo tarjeta (window.__card) y se le saca una captura ----
+// Necesita un Chrome y playwright-core (`npm i --no-save playwright-core`). PLAYWRIGHT_MODULE y CHROME_PATH
+// permiten indicar otra ruta; sin CHROME_PATH se usa el Chrome instalado en el sistema.
+async function shots(page, out, D) {
+  const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright-core');
+  const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, args: ['--no-sandbox'] } : { channel: 'chrome', args: ['--no-sandbox'] });
+  try {
+    const open = async (width, height, deviceScaleFactor) => {
+      const tab = await browser.newPage({ viewport: { width, height }, deviceScaleFactor });
+      await tab.goto(pathToFileURL(realpathSync(page)).href);
+      await tab.waitForFunction(() => typeof window.__card === 'function');
+      await tab.evaluate(() => document.fonts.ready);
+      return async (slug, file) => {
+        if (!await tab.evaluate(s => window.__card(s), slug)) throw new Error('La página no reconoce al minero ' + slug);
+        await tab.waitForTimeout(150);
+        await tab.screenshot({ path: file, type: 'png' });
+      };
+    };
+    // La de la web va con más zoom: ventana pequeña a doble densidad (2020x1060), para que quepan justo los cinco primeros.
+    await (await open(1010, 530, 2))(null, join(out, 'og.png'));
+    const shoot = await open(1200, 630, 1);
+    for (const r of D.board) await shoot(D.slugs[r.who], join(out, 'm', D.slugs[r.who], 'og.png'));
+  } finally { await browser.close(); }
+}
+
+const direct = (() => { try { return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url)); } catch { return false; } })();
+if (direct) {
+  const [page, out, base = 'https://mathmining.xyz'] = process.argv.slice(2);
+  if (!page || !out) { console.error('Uso: node scripts/cards.mjs <página.html> <carpeta de salida> [url base]'); process.exit(1); }
+  const html = await readFile(page, 'utf8'), D = readPage(html);
+  for (const r of D.board) { const dir = join(out, 'm', D.slugs[r.who]); await mkdir(dir, { recursive: true }); await writeFile(join(dir, 'index.html'), stub(D, r, base)); }
+  for (const k of Object.keys(D.CREWS)) { await mkdir(join(out, k), { recursive: true }); await writeFile(join(out, k, 'index.html'), html); }
+  await shots(page, out, D);
+  console.log(`Tarjetas: 1 de la web, ${D.board.length} de mineros; ${Object.keys(D.CREWS).length} cuadrillas`);
+}
