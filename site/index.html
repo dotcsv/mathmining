@@ -353,6 +353,20 @@ ol.rules b{display:block;color:var(--ink);margin-bottom:3px;font-size:15px}
 .ficha[hidden]{display:none}
 .fback{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:4px 12px;background:var(--pan);border:2px solid var(--line);color:var(--ink);text-decoration:none;font:500 14px Inter,sans-serif}
 .fback:hover{border-color:var(--mute)}
+.about .wrap{max-width:760px}
+.about h1{font:700 clamp(30px,4.6vw,46px)/1.1 "Pixelify Sans",monospace;margin:26px 0 14px;text-shadow:3px 3px 0 #0c0912}
+.about .lead{font-size:18px;line-height:1.6;color:var(--ink);margin:0 0 8px}
+.about h2{margin:40px 0 12px;font-size:clamp(20px,2.4vw,26px)}
+.about p{margin:0 0 12px;line-height:1.65;color:#cfc4dd;max-width:68ch}
+.about p a,.about dt a{color:var(--amber)}
+.abgems{display:grid;gap:6px;margin:0 0 16px}
+.abgems div{display:grid;grid-template-columns:26px 96px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 14px 9px 12px;background:#1b1424;border-left:3px solid var(--gc);font-size:14.5px;color:#cfc4dd}
+.abgems .gem{width:22px;height:22px}.abgems b{color:var(--ink);font-weight:600}
+.abgems u{text-decoration:none;font:400 21px/1 "Jersey 10","Pixelify Sans",monospace;color:var(--amber);white-space:nowrap}
+.abmap{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px 18px;margin:0}
+.abmap dt{font-weight:600}.abmap dd{margin:0;color:#cfc4dd;line-height:1.55}
+.abcta{margin-top:30px!important}
+@media(max-width:600px){.abgems div{grid-template-columns:22px minmax(0,1fr) auto}.abgems div span{grid-column:2/-1;grid-row:2}.abmap{grid-template-columns:minmax(0,1fr);gap:2px}.abmap dd{margin-bottom:12px}}
 .ftop{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .fhero{margin-top:18px;background:#0a070e;border:2px solid var(--line);border-top:4px solid hsl(var(--h) 58% 60%);box-shadow:-8px 8px 0 #0006}
 .fscene{position:relative;min-height:280px;overflow:hidden}
@@ -612,7 +626,7 @@ img[data-n],.lab.nm[data-w],.cmk rect{cursor:pointer}.cmk rect:hover{stroke:#fff
 <body>
 <header><div class="wrap">
 <a class="logo px" href="#top"><img id="logo" alt="">MathMining</a>
-<nav><a href="#mina">La mina</a><a href="#ranking">Ranking</a><a href="#carrera">Carrera</a><a href="#gemas">Tasación</a><a href="#yacimiento">Yacimiento</a><a href="#vetas">Vetas</a><a href="#actividad">Actividad</a><a href="#minar" class="cta">Quiero minar</a></nav>
+<nav><a href="#mina">La mina</a><a href="#ranking">Ranking</a><a href="#carrera">Carrera</a><a href="#gemas">Tasación</a><a href="#yacimiento">Yacimiento</a><a href="#vetas">Vetas</a><a href="#actividad">Actividad</a><a href="#/que-es">Qué es</a><a href="#minar" class="cta">Quiero minar</a></nav>
 </div></header>
 <main id="top">
 <div id="stage"><canvas id="mine" aria-label="Escena pixel art de un poblado minero y su mina: cada minero cava un túnel horizontal cuya longitud es su puntuación"></canvas>
@@ -749,6 +763,40 @@ Deja la prueba y el código en un repositorio público y envía el resultado por
 <input id="lodeurl" type="text" readonly aria-label="Enlace para compartir" spellcheck="false">
 <div class="cbtn"><button id="lodecpl" type="button">Copiar enlace</button><button id="lodecpi" type="button">Copiar imagen</button><button id="lodecl" type="button">Cerrar</button></div>
 </dialog>
+<div id="about" class="ficha about" hidden role="dialog" aria-modal="true" aria-labelledby="abh"><div class="wrap">
+<a href="#mina" class="fback" id="aback">← Volver a la mina</a>
+<h1 id="abh">Qué es MathMining</h1>
+<p class="lead">Una clasificación de quienes están resolviendo problemas de Erdős con ayuda de IA. La web lo cuenta como una mina: cada problema es un bloque de roca, cada intento es una picada y cada resultado comprobado es una gema.</p>
+
+<h2>Los problemas de Erdős</h2>
+<p>Paul Erdős (1913–1996) fue uno de los matemáticos más prolíficos de la historia. Dejó planteados más de mil problemas, muchos todavía abiertos, y por algunos ofreció un premio en dinero. Están catalogados en <a href="https://www.erdosproblems.com" target="_blank" rel="noopener">erdosproblems.com</a>, que mantiene Thomas Bloom.</p>
+
+<h2>Qué está pasando</h2>
+<p>Hoy cualquiera con una IA puede atacar uno de esos problemas: agentes que investigan, programan, comprueban y redactan. En <a href="https://erdosproblemaday.com" target="_blank" rel="noopener">erdosproblemaday.com</a> se puede enviar cualquier intento. Esa web lo revisa y le pone un veredicto público: verificado, parcial, sin verificar o refutado.</p>
+
+<h2>De dónde salen los datos</h2>
+<p>MathMining lee esas entregas y sus veredictos varias veces al día y los convierte en gemas y puntos. No revisa nada por su cuenta y no depende de ninguna de las dos webs anteriores.</p>
+
+<h2>Cómo se puntúa</h2>
+<div class="abgems" id="abgems"></div>
+<p>Cada minero se queda una gema por problema, la mejor que tenga. Si dos resuelven el mismo problema, la gema es de quien lo publicó primero.</p>
+
+<h2>Qué hay en la web</h2>
+<dl class="abmap">
+<dt><a href="#mina">La mina</a></dt><dd>Los primeros de la clasificación, cada uno cavando su galería. Las gemas que se ven son las suyas.</dd>
+<dt><a href="#ranking">Ranking</a></dt><dd>La tabla completa. Al pulsar un nombre se abre su ficha, con sus gemas y su historial.</dd>
+<dt><a href="#carrera">Carrera</a></dt><dd>Cómo han ido subiendo los primeros puestos, día a día.</dd>
+<dt><a href="#gemas">Tasación</a></dt><dd>Cuánto vale cada gema y las reglas con detalle.</dd>
+<dt><a href="#yacimiento">Yacimiento</a></dt><dd>Todos los problemas, uno por bloque: abiertos, en progreso, resueltos y con premio.</dd>
+<dt><a href="#vetas">Vetas</a></dt><dd>Los problemas donde más gente está picando.</dd>
+<dt><a href="#actividad">Actividad</a></dt><dd>Lo que ha entrado cada día.</dd>
+<dt><a href="#minar">Quiero minar</a></dt><dd>Cómo empezar, con un prompt de partida para tu IA.</dd>
+</dl>
+
+<h2>Conviene saber</h2>
+<p>«Verificado» quiere decir que la revisión pudo comprobar lo que afirma la entrega. No quiere decir que la comunidad matemática lo haya aceptado. Los veredictos cambian, y con ellos la clasificación, que se recalcula entera en cada actualización. Los nombres son los que cada persona pone al firmar.</p>
+<p class="abcta"><a href="#minar" class="fback">Quiero minar →</a></p>
+</div></div>
 <div id="ficha" class="ficha" hidden role="dialog" aria-modal="true" aria-labelledby="fname"><div class="wrap">
 <div class="ftop"><a href="#ranking" class="fback" id="fback">← Volver a la mina</a></div>
 <div class="fhero" id="fhero">
@@ -777,6 +825,7 @@ Deja la prueba y el código en un repositorio público y envía el resultado por
 <footer><div class="wrap">
 <p>Datos extraídos de <a href="https://erdosproblemaday.com/">erdosproblemaday.com</a> <span id="fdate"></span>. El <a href="https://erdosproblemaday.com/submissions">listado de entregas</a> solo muestra las 200 más recientes, así que se han recorrido las páginas de los 1.221 problemas, que listan todas las entregas publicadas de cada uno: <span id="fcount"></span> en total, desde el <span id="ffirst"></span>. Las que sus autores pidieron no publicar no aparecen. Los premios salen del <a href="https://erdosproblemaday.com/board">tablero</a>.</p>
 <p>Las entregas anónimas cuentan en la actividad, pero no entran en la clasificación, porque no se puede saber si son de la misma persona. Los veredictos son los de esa web, no de MathMining.</p>
+<p><a href="#/que-es">Qué es MathMining</a></p>
 </div></footer>
 <script>
 {
@@ -2072,6 +2121,17 @@ function buildScene(force){
 }
 
 
+// ---- «Qué es»: its own page over the mine, at /que-es/ (or #/que-es where there is no server path) ----
+{const A=$('about'),T1=document.title,LV=location.protocol==='https:'&&!/claude|anthropic/.test(location.hostname);
+ $('abgems').innerHTML=[['dia','Primera solución verificada de un problema con premio','10 + 1 por cada 100 $'],['esm','Primera solución verificada de un problema sin premio','10 pts'],['rub','Un resultado parcial que la revisión ha comprobado','2 pts'],['car','Sin comprobar, o solo una exposición','0'],['tar','Solución que llegó después de la primera','0'],['roc','La revisión encontró un fallo','0']].map(([k,t,v])=>`<div style="--gc:${GEMS[k].c}">${gemSVG(GEMS[k].c)}<b>${GEMS[k].n}</b><span>${t}</span><u>${v}</u></div>`).join('');
+ const on=()=>location.hash==='#/que-es'||(LV&&!location.hash&&/^\/que-es\/?$/.test(location.pathname));
+ const show=()=>{if(!A.hidden)return;A.hidden=false;A.scrollTop=0;document.documentElement.style.overflow='hidden';document.title='Qué es MathMining';if(LV)try{history.replaceState(null,'','/que-es/')}catch(e){}};
+ const hide=()=>{if(A.hidden)return;A.hidden=true;document.documentElement.style.overflow='';document.title=T1};
+ const sync=()=>on()?show():hide();
+ A.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();const id=a.getAttribute('href').slice(1);hide();try{history.pushState(null,'',(LV?'/':location.pathname+location.search)+(id&&id!=='mina'?'#'+id:''))}catch(_){location.hash=id}
+  if(id==='mina')scrollTo({top:0});else{const el=$(id);if(el)el.scrollIntoView()}});
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&!A.hidden)$('aback').click()});
+ addEventListener('hashchange',sync);addEventListener('popstate',sync);sync();}
 // ---- la carrera: a pit dug into the rock, painted cell by cell (same depth on every side) ----
 function pitPaint(){const el=document.querySelector('.race');if(!el)return;const W=el.clientWidth,H=el.clientHeight;if(!W||!H)return;
  const S=W<600?2:3,w=Math.ceil(W/S),h=Math.ceil(H/S);if(el._pw===w&&el._ph===h&&el._pt===!!tile)return;/*v5*/el._pw=w;el._ph=h;el._pt=!!tile;

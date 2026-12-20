@@ -8,6 +8,7 @@
 //   m/<minero>/og.png         tarjeta de cada minero (su galería y sus cifras)
 //   m/<minero>/index.html     página mínima con esa tarjeta que lleva a la ficha (#/m/<minero>)
 //   <cuadrilla>/index.html    copia de la página para que la ruta de cada cuadrilla exista
+//   que-es/index.html         entrada a la página «Qué es MathMining» (#/que-es)
 //   yacimiento/[<filtro>/]    og.png e index.html de cada filtro del yacimiento (el enlace que da «Compartir»)
 //
 // Las imágenes son capturas de la propia página en modo tarjeta, así llevan el mismo arte que la web.
@@ -135,6 +136,19 @@ if (direct) {
   if (!page || !out) { console.error('Uso: node scripts/cards.mjs <página.html> <carpeta de salida> [url base]'); process.exit(1); }
   const html = await readFile(page, 'utf8'), D = readPage(html);
   for (const r of D.board) { const dir = join(out, 'm', D.slugs[r.who]); await mkdir(dir, { recursive: true }); await writeFile(join(dir, 'index.html'), stub(D, r, base)); }
+  await mkdir(join(out, 'que-es'), { recursive: true });
+  await writeFile(join(out, 'que-es', 'index.html'), `<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qué es MathMining</title>
+<meta name="description" content="Una clasificación de quienes resuelven problemas de Erdős con ayuda de IA, contada como una mina.">
+<link rel="canonical" href="${base}/que-es/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MathMining"><meta property="og:url" content="${base}/que-es/">
+<meta property="og:title" content="Qué es MathMining"><meta property="og:description" content="Una clasificación de quienes resuelven problemas de Erdős con ayuda de IA, contada como una mina.">
+<meta property="og:image" content="${base}/og.png"><meta property="og:image:width" content="2020"><meta property="og:image:height" content="1060">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${base}/og.png">
+<script>location.replace("/#/que-es")</script>
+</head><body style="background:#140f1b;color:#f4ecdf;font-family:sans-serif"><p><a style="color:#ffb547" href="/#/que-es">Qué es MathMining</a></p></body></html>
+`);
   for (const k of Object.keys(D.CREWS)) { await mkdir(join(out, k), { recursive: true }); await writeFile(join(out, k, 'index.html'), html); }
   const lodes = await shots(page, out, D, base);
   console.log(`Tarjetas: 1 de la web, ${D.board.length} de mineros, ${lodes} del yacimiento; ${Object.keys(D.CREWS).length} cuadrillas`);
