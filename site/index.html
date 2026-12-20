@@ -581,6 +581,8 @@ img[data-n],.lab.nm[data-w],.cmk rect{cursor:pointer}.cmk rect:hover{stroke:#fff
 #lodedlg .cbtn{display:flex;justify-content:flex-end;gap:10px;margin:16px 0 0}
 #lodedlg .cbtn a,#lodedlg .cbtn button{min-height:38px;padding:0 16px;display:inline-flex;align-items:center;font:600 14px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--line);background:var(--pan);color:var(--ink)}
 #lodedlg .cbtn a:hover,#lodedlg .cbtn button:hover{border-color:var(--amber)}
+#lodeurl{display:block;width:100%;box-sizing:border-box;margin:10px 0 0;padding:9px 11px;border:2px solid var(--line);border-radius:0;background:#120d19;color:var(--amber);font:500 14px/1.2 ui-monospace,Menlo,monospace;outline:none;appearance:none}
+#lodeurl:focus{border-color:var(--amber)}
 #lodedlg[open]{animation:dlgin .16s ease-out}
 #lodedlg[open]::backdrop{animation:dlgbk .16s ease-out}
 @keyframes dlgin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -732,7 +734,10 @@ Continuidad
 Mantén RESEARCH.md con el estado actual, las referencias, los intentos fallidos y el siguiente paso concreto. Guarda pruebas y experimentos reproducibles en el proyecto.
 
 Cuándo parar
-Cuando la solución supere la revisión adversarial sin objeciones abiertas, entrégamela para mi revisión y detente. No publiques ni envíes nada sin mi autorización.</pre>
+Cuando el resultado, completo o parcial, supere la revisión adversarial sin objeciones abiertas, pasa a publicarlo.
+
+Publicación
+Deja la prueba y el código en un repositorio público y envía el resultado por el formulario de erdosproblemaday.com/submit, firmado como [TU NOMBRE] ([TU CORREO]). Puedes hacerlo tú mismo; luego dime qué has enviado.</pre>
 <p class="pnote">Es un punto de partida. Hazlo tuyo: varios agentes en paralelo, una puntuación para cada avance, formalización en Lean. Quien se monta su propio sistema, mina más.</p>
 </div>
 </section>
@@ -741,7 +746,8 @@ Cuando la solución supere la revisión adversarial sin objeciones abiertas, ent
 <h3 id="lodedh">Imagen del yacimiento</h3>
 <p id="lodedp"></p>
 <img id="lodeimg" alt="El yacimiento: estado de todos los problemas de Erdős">
-<div class="cbtn"><a id="lodedl" download="mathmining-yacimiento.png">Descargar</a><button id="lodecl">Cerrar</button></div>
+<input id="lodeurl" type="text" readonly aria-label="Enlace para compartir" spellcheck="false">
+<div class="cbtn"><button id="lodecpl" type="button">Copiar enlace</button><button id="lodecpi" type="button">Copiar imagen</button><button id="lodecl" type="button">Cerrar</button></div>
 </dialog>
 <div id="ficha" class="ficha" hidden role="dialog" aria-modal="true" aria-labelledby="fname"><div class="wrap">
 <div class="ftop"><a href="#ranking" class="fback" id="fback">← Volver a la mina</a></div>
@@ -2338,12 +2344,18 @@ const lodeCanvas=async()=>{
   x.font='400 17px Inter,sans-serif';x.fillStyle='#cfc4dd';x.fillText(l,px+1,py+26)});
  return c};
 const blobOf=async()=>{const c=await lodeCanvas();return new Promise(ok=>c.toBlob(ok,'image/png'))};
-const btn=document.createElement('button');btn.type='button';btn.className='cpy';btn.innerHTML='<svg viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><path d="M0 0h5v1H1v4H0zM2 2h6v6H2zM3 3v4h4V3z" fill-rule="evenodd"/></svg><span>Copiar</span>';const lbl=btn.lastChild;btn.title='Copiar una imagen del yacimiento para compartirla';btn.setAttribute('aria-label','Copiar imagen del yacimiento');queueMicrotask(()=>$('lodebar').append(btn)); // the filter chips are written into the bar further down
-btn.addEventListener('click',async e=>{e.stopPropagation();const say=(t,ok)=>{lbl.textContent=t;btn.classList.toggle('ok',!!ok);setTimeout(()=>{lbl.textContent='Copiar';btn.classList.remove('ok')},2600)};
- // the dialog always opens with the picture, so it is clear what has just been copied
- const dlg=$('lodedlg'),bp=blobOf(),show=async ok=>{try{const u=URL.createObjectURL(await bp);$('lodeimg').src=u;$('lodedl').href=u;dlg.classList.toggle('ok',ok);$('lodedh').textContent=ok?'Imagen copiada':'Imagen del yacimiento';$('lodedp').textContent=ok?'Ya está en el portapapeles. Pégala donde quieras compartirla.':'Tu navegador no ha dejado copiarla directamente. Haz clic derecho sobre la imagen (o mantenla pulsada) para copiarla o guardarla.';if(!dlg.open)dlg.showModal()}catch(e2){say('No se pudo crear')}};
- try{await navigator.clipboard.write([new ClipboardItem({'image/png':bp})]);say('Copiada',1);show(true)}
- catch(err){show(false)}});
+const btn=document.createElement('button');btn.type='button';btn.className='cpy';btn.innerHTML='<svg viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><path d="M5 0h3v3H7V2H6v1H5v1H4V3h1V2h1V1H5zM0 2h3v1H1v4h4V5h1v3H0z"/></svg><span>Compartir</span>';const lbl=btn.lastChild;btn.title='Compartir el yacimiento con este filtro';btn.setAttribute('aria-label','Compartir el yacimiento con este filtro');queueMicrotask(()=>$('lodebar').append(btn)); // the filter chips are written into the bar further down
+btn.addEventListener('click',async e=>{e.stopPropagation();
+ // a link to this very view: the page it leads to carries this picture as its preview
+ const dlg=$('lodedlg'),sl=window.__lodeSlug(),url=(LIVE2?location.origin:'https://mathmining.xyz')+'/yacimiento/'+(sl?sl+'/':''),bp=blobOf();let ok=false;
+ try{await navigator.clipboard.writeText(url);ok=true}catch(err){}
+ lbl.textContent=ok?'Enlace copiado':'Compartir';btn.classList.toggle('ok',ok);setTimeout(()=>{lbl.textContent='Compartir';btn.classList.remove('ok')},2600);
+ dlg.classList.toggle('ok',ok);$('lodedh').textContent=ok?'Enlace copiado':'Compartir el yacimiento';$('lodedp').textContent='Al pegarlo, el enlace muestra esta imagen y abre el yacimiento con el filtro que tienes puesto.';$('lodeurl').value=url;dlg._bp=bp;
+ try{$('lodeimg').src=URL.createObjectURL(await bp)}catch(e2){}if(!dlg.open)dlg.showModal()});
+const flash=(b,t)=>{const o=b.dataset.t||(b.dataset.t=b.textContent);b.textContent=t;setTimeout(()=>b.textContent=o,1800)};
+$('lodecpl').addEventListener('click',async e=>{const B=e.currentTarget;try{await navigator.clipboard.writeText($('lodeurl').value);flash(B,'Copiado')}catch(err){$('lodeurl').select()}});
+$('lodecpi').addEventListener('click',async e=>{const B=e.currentTarget;try{await navigator.clipboard.write([new ClipboardItem({'image/png':$('lodedlg')._bp})]);flash(B,'Copiada')}catch(err){flash(B,'No se pudo')}});
+$('lodeurl').addEventListener('focus',e=>e.currentTarget.select());
 $('lodedlg').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
 $('lodecl').addEventListener('click',()=>$('lodedlg').close());
 // ranking race: the leaders' lines, drawn day by day
@@ -2484,6 +2496,15 @@ const apply=()=>{const cols=Math.max(1,getComputedStyle(grid).gridTemplateColumn
    for(let j=0;j<9;j++){const p=document.createElement('i'),an=Math.random()*6.283,sp=14+Math.random()*30;p.style.cssText=`left:${cx-2}px;top:${cy-2}px;--c:${['#8a5a34','#5c3b22','#c9a06a','#3d2a1c'][j%4]};--dx:${(Math.cos(an)*sp).toFixed(0)}px;--dy:${(Math.sin(an)*sp*.6+22).toFixed(0)}px;--t:${(380+Math.random()*260)|0}ms`;d.appendChild(p);setTimeout(()=>p.remove(),700)}},h[2]))}
  for(const b2 of bar.querySelectorAll('button'))b2.setAttribute('aria-pressed',b2.dataset.f==='pz'?onlyPz:b2.dataset.f===cur)};
 bar.onclick=e=>{const b2=e.target.closest('button');if(!b2)return;const f=b2.dataset.f;if(f==='pz'){onlyPz=!onlyPz;if(onlyPz&&(cur==='res'||cur==='rpz'))cur='all'}else{cur=cur===f?'all':f;if(cur==='res'||cur==='rpz')onlyPz=false}apply()};
+// each filter has its own address (/yacimiento/<filtro>/), so a shared link opens the lode as it was seen
+const LIVE2=location.protocol==='https:'&&!/claude|anthropic/.test(location.hostname),LSL={all:'',abi:'abiertos',par:'en-progreso',res:'resueltos',rpz:'resueltos-con-premio'},PZS='premio-por-cobrar';
+window.__lodeSlug=()=>[LSL[cur],onlyPz?PZS:''].filter(Boolean).join('-');
+window.__lodeSet=s=>{s=String(s||'').replace(/\/+$/,'');let pz=false;if(s===PZS){pz=true;s=''}else if(s.endsWith('-'+PZS)){pz=true;s=s.slice(0,-PZS.length-1)}const k=Object.keys(LSL).find(q=>LSL[q]===s);if(!k||(pz&&(k==='res'||k==='rpz')))return false;cur=k;onlyPz=pz;apply();return true};
+window.__lodeStates=['','abiertos','en-progreso','resueltos','resueltos-con-premio',PZS,'abiertos-'+PZS,'en-progreso-'+PZS];
+window.__lodeLabel=()=>onlyPz?(cur==='all'?'Con premio por cobrar':LODE[cur].l+', con premio por cobrar'):cur==='all'?'':F.find(q=>q[0]===cur)[1];
+{const m=(LIVE2?location.pathname.match(/^\/yacimiento\/?([a-z-]*)\/?$/):null)||location.hash.match(/^#\/yacimiento\/?([a-z-]*)\/?$/);
+ if(m&&window.__lodeSet(m[1])){if(LIVE2)try{history.replaceState(null,'','/yacimiento/'+(m[1]?m[1]+'/':''))}catch(e){}
+  const go=()=>{const el=$('yacimiento');if(el){const hs=document.documentElement.style,o=hs.scrollBehavior;hs.scrollBehavior='auto';el.scrollIntoView();hs.scrollBehavior=o}};go();addEventListener('load',()=>{go();setTimeout(go,400)})}}
 const tipHTML=n=>{const k=S2[n],L=LODE[k],pz=BOARD.prize[n],c=BOARD.st[n-1],tp=(BOARD.topics[n]||'').split(',').filter(Boolean).slice(0,3).map(t=>TOPIC[t]||t),open=k!=='res';
  const subs=SUBS.filter(s=>s.p===n),solv=[...new Set(subs.filter(s=>s.e==='dia'||s.e==='esm').map(s=>s.who))],nm=(MINERS[n]||new Set()).size,worth=10+(typeof pz==='number'?pz/100:0),out='pdsni'.includes(c);
  const row=(l,x)=>x?`<dt>${l}</dt><dd>${x}</dd>`:'';

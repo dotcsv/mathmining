@@ -8,6 +8,7 @@
 //   m/<minero>/og.png         tarjeta de cada minero (su galería y sus cifras)
 //   m/<minero>/index.html     página mínima con esa tarjeta que lleva a la ficha (#/m/<minero>)
 //   <cuadrilla>/index.html    copia de la página para que la ruta de cada cuadrilla exista
+//   yacimiento/[<filtro>/]    og.png e index.html de cada filtro del yacimiento (el enlace que da «Compartir»)
 //
 // Las imágenes son capturas de la propia página en modo tarjeta, así llevan el mismo arte que la web.
 // Los datos y las reglas de puntuación también se leen de la página, para no tener dos copias que se desvíen.
@@ -73,10 +74,27 @@ const stub = (D, r, base) => {
 `;
 };
 
+const lodeStub = (slug, label, base) => {
+  const path = 'yacimiento/' + (slug ? slug + '/' : ''), url = `${base}/${path}`, title = `El yacimiento${label ? ': ' + label.toLowerCase() : ''} · MathMining`;
+  const desc = `Los problemas de Erdős, bloque a bloque${label ? '. Filtro: ' + label.toLowerCase() : ''}.`;
+  return `<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${escH(title)}</title>
+<meta name="description" content="${escH(desc)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MathMining"><meta property="og:url" content="${url}">
+<meta property="og:title" content="${escH(title)}"><meta property="og:description" content="${escH(desc)}">
+<meta property="og:image" content="${url}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${url}og.png">
+<script>location.replace(${JSON.stringify(`/#/${path}`)})</script>
+</head><body style="background:#140f1b;color:#f4ecdf;font-family:sans-serif"><p><a style="color:#ffb547" href="/#/${path}">Ver el yacimiento en MathMining</a></p></body></html>
+`;
+};
+
 // ---- las fotos: la propia página se dibuja en modo tarjeta (window.__card) y se le saca una captura ----
 // Necesita un Chrome y playwright-core (`npm i --no-save playwright-core`). PLAYWRIGHT_MODULE y CHROME_PATH
 // permiten indicar otra ruta; sin CHROME_PATH se usa el Chrome instalado en el sistema.
-async function shots(page, out, D) {
+async function shots(page, out, D, base) {
   const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright-core');
   const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, args: ['--no-sandbox'] } : { channel: 'chrome', args: ['--no-sandbox'] });
   try {
@@ -95,6 +113,19 @@ async function shots(page, out, D) {
     await (await open(1010, 530, 2))(null, join(out, 'og.png'));
     const shoot = await open(1200, 630, 1);
     for (const r of D.board) await shoot(D.slugs[r.who], join(out, 'm', D.slugs[r.who], 'og.png'));
+    // el yacimiento con cada filtro: la imagen la dibuja la propia página (la misma que enseña «Compartir»)
+    const tab = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+    await tab.goto(pathToFileURL(realpathSync(page)).href);
+    await tab.waitForFunction(() => typeof window.__lodeCanvas === 'function' && typeof window.__lodeSet === 'function');
+    await tab.evaluate(() => document.fonts.ready);
+    let n = 0;
+    for (const slug of await tab.evaluate(() => window.__lodeStates)) {
+      const [label, png] = await tab.evaluate(async s => { if (!window.__lodeSet(s)) throw new Error('Filtro desconocido: ' + s); return [window.__lodeLabel(), (await window.__lodeCanvas()).toDataURL('image/png')]; }, slug);
+      const dir = join(out, 'yacimiento', slug); await mkdir(dir, { recursive: true });
+      await writeFile(join(dir, 'og.png'), Buffer.from(png.split(',')[1], 'base64'));
+      await writeFile(join(dir, 'index.html'), lodeStub(slug, label, base)); n++;
+    }
+    return n;
   } finally { await browser.close(); }
 }
 
@@ -105,6 +136,6 @@ if (direct) {
   const html = await readFile(page, 'utf8'), D = readPage(html);
   for (const r of D.board) { const dir = join(out, 'm', D.slugs[r.who]); await mkdir(dir, { recursive: true }); await writeFile(join(dir, 'index.html'), stub(D, r, base)); }
   for (const k of Object.keys(D.CREWS)) { await mkdir(join(out, k), { recursive: true }); await writeFile(join(out, k, 'index.html'), html); }
-  await shots(page, out, D);
-  console.log(`Tarjetas: 1 de la web, ${D.board.length} de mineros; ${Object.keys(D.CREWS).length} cuadrillas`);
+  const lodes = await shots(page, out, D, base);
+  console.log(`Tarjetas: 1 de la web, ${D.board.length} de mineros, ${lodes} del yacimiento; ${Object.keys(D.CREWS).length} cuadrillas`);
 }
