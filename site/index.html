@@ -470,6 +470,33 @@ html.cardsite #stage::after{content:"mathmining.xyz";position:absolute;right:22p
 .srow u small{align-self:end;padding-bottom:3px}
 .srow u>span{grid-column:1;display:inline-flex;align-items:baseline;justify-content:flex-end;gap:4px}
 .srow u em{grid-column:2;justify-self:start;padding:3px 8px;font:600 12.5px/1.2 Inter,system-ui,sans-serif;font-style:normal;color:var(--gold);border:1px dashed #c8901e99;background:#ffb54712}
+.rubl{margin:14px 0 0;padding:18px 22px 16px;background:#1b1424;border-left:4px solid #e2486a}
+.rubh b{display:block;color:var(--ink);font-size:15px;font-weight:600;margin-bottom:3px}.rubh b span{color:#ff4d6d}.rubh>span,.rubl p{color:var(--mute);font-size:14px;line-height:1.5}.rubl p{margin:14px 0 0;max-width:none}
+.rubx{display:flex;align-items:flex-end;gap:22px;margin-top:20px;flex-wrap:nowrap}
+.rg{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.rgg{display:flex;align-items:flex-end;gap:8px;height:60px}
+.rgg img{display:block;height:auto;image-rendering:pixelated;cursor:pointer;transition:filter .15s,opacity .15s}
+.rubl img.off{filter:grayscale(1) brightness(.55);opacity:.7}
+.rg>i{display:block;width:100%;height:6px;margin:8px 0 7px;border:2px solid #e2486a99;border-top:0;box-sizing:border-box}
+.rg u{text-decoration:none;white-space:nowrap;font:400 24px/1 "Jersey 10","Pixelify Sans",monospace;color:var(--amber)}
+.rg u small{font:500 11.5px/1 Inter,system-ui,sans-serif;color:var(--mute);margin-left:3px}
+.rg span{margin-top:5px;font-size:12.5px;color:#cfc4dd;white-space:nowrap}
+.rg.z img{filter:grayscale(1) brightness(.6)}.rg.z u{color:var(--mute)}.rg.z>i{border-color:#ffffff30}
+.rubbar{position:relative;margin:26px 0 0;height:18px;background:#ffffff0d;display:flex;gap:2px;padding-right:0}
+.rubbar i{display:block;height:100%;background:#e2486a;transition:opacity .15s}
+.rubbar i:nth-child(n+2){background:#c93a5c}.rubbar i:nth-child(n+4){background:#a82e4c}.rubbar i:nth-child(n+8){background:#86243d}
+.rubbar i.off{opacity:.18}
+.rubbar b{position:absolute;right:0;top:-5px;bottom:-5px;width:3px;background:#3fcf7c}
+.rubsc{display:flex;justify-content:space-between;margin-top:7px;font-size:12.5px;color:var(--mute)}.rubsc b{color:#3fcf7c;font-weight:600}
+.rubl p#rubcap{margin:12px 0 0;min-height:1.5em;color:#cfc4dd}.rubl p#rubcap b{color:var(--amber);font-weight:600}
+.rubcmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.rubcmp>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 12px;padding:12px 14px;background:#ffffff08}
+.rubcmp span{grid-column:1/-1;font-size:13.5px;color:#cfc4dd}
+.rubcmp em{display:flex;align-items:flex-end;gap:6px;font-style:normal}.rubcmp em img{image-rendering:pixelated;height:auto}.rubcmp em s{text-decoration:none;color:var(--mute);font-size:13px;align-self:center;margin:0 2px}
+.rubcmp u{text-decoration:none;font:400 26px/1 "Jersey 10","Pixelify Sans",monospace;color:var(--amber);white-space:nowrap}.rubcmp u small{font:500 12px/1 Inter,system-ui,sans-serif;color:var(--mute);margin-left:3px}
+@media(max-width:600px){.rubl{padding:14px 14px 13px}.rubx{gap:7px}.rgg{gap:2px;height:34px}.rgg img{width:calc(var(--w)*.48)!important}.rg u{font-size:19px}.rg u small{display:block;margin:2px 0 0;font-size:10px}.rg span{font-size:10.5px}.rubcmp{grid-template-columns:1fr}}
+.srow u.sq s{text-decoration:none;color:#e2486a;margin:0 1px;font-size:20px}
+@media(max-width:600px){.srow u.sq{font-size:22px}}
 .srow.hov{cursor:help}.srow.hov:hover{background:#ffffff08}
 #pztip{position:fixed;z-index:60;display:none;pointer-events:none;width:212px;padding:12px 14px 11px;background:#1a1424;border:1px solid #3a2f4a;box-shadow:0 10px 28px #000a;font:13px/1.3 Inter,system-ui,sans-serif;color:var(--mute);animation:pzin .14s ease-out}
 #pztip.on{display:block}
@@ -668,13 +695,14 @@ img[data-n],.lab.nm[data-w],.cmk rect{cursor:pointer}.cmk rect:hover{stroke:#fff
 <div class="score">
 <div class="srow"><i data-g="dia"></i><b class="c-dia">Diamante</b><span>Solución completa <b class="pzw">+$</b></span><u><span>10<small> pts</small></span><em>+1 pt por cada $100</em></u></div>
 <div class="srow"><i data-g="esm"></i><b class="c-esm">Esmeralda</b><span>Solución completa</span><u><span>10<small> pts</small></span></u></div>
-<div class="srow"><i data-g="rub"></i><b class="c-rub">Rubí</b><span>Solución parcial</span><u><span>2<small> pts</small></span></u></div>
+<div class="srow"><i data-g="rub"></i><b class="c-rub">Rubí</b><span>Solución parcial</span><u class="sq"><span>2<s>·</s>1<s>·</s>0,5<s>·</s>0,3<small> pts</small></span></u></div>
 <div class="srow nul"><i data-g="car"></i><b class="c-car">Carbón, escombro y roca</b><span>Sin verificar, tardía o refutada</span><u><span>0<small> pts</small></span></u></div>
 </div>
+<div class="rubl"><div class="rubh"><b>Varios <span class="c-rub">rubíes</span> en un mismo problema</b><span>Cada avance parcial verificado te da un rubí. En un mismo problema, los primeros valen más y los siguientes cada vez menos.</span></div><div class="rubx" id="rubs"></div><div class="rubbar" id="rubbar"></div><div class="rubsc"><span>Puntos acumulados en el problema</span><b>10 · resolverlo</b></div><p id="rubcap"></p><div class="rubcmp" id="rubcmp"></div></div>
 <ol class="rules three">
 <li><b>Soluciones completas</b>Solo la primera solución verificada de un problema se lleva la <span class="gw c-esm"><i data-g="esm"></i>esmeralda</span> o el <span class="gw c-dia"><i data-g="dia"></i>diamante</span>. Las que lleguen después son <span class="gw c-tar"><i data-g="tar"></i>escombro</span>.</li>
-<li><b>Resultados parciales</b>Un avance parcial verificado en un problema te da un primer <span class="gw c-rub"><i data-g="rub"></i>rubí</span>. Eso sí, varias soluciones parciales del mismo minero en un mismo problema contarán como un único <span class="gw c-rub"><i data-g="rub"></i>rubí</span>.</li>
-<li><b>De parcial a solución</b>Si después resuelves ese problema, tu <span class="gw c-rub"><i data-g="rub"></i>rubí</span> se convertirá en <span class="gw c-esm"><i data-g="esm"></i>esmeralda</span> o <span class="gw c-dia"><i data-g="dia"></i>diamante</span>. No se suman.</li>
+<li><b>Resultados parciales</b>Un avance parcial verificado en un problema te da un <span class="gw c-rub"><i data-g="rub"></i>rubí</span> de 2 puntos. Cada parcial nuevo en ese mismo problema te da otro <span class="gw c-rub"><i data-g="rub"></i>rubí</span>, que vale igual o menos que el anterior. A partir del decimotercero ya no suman.</li>
+<li><b>De parcial a solución</b>Si después resuelves ese problema, tus <span class="gw c-rub"><i data-g="rub"></i>rubíes</span> de ese problema se convertirán en <span class="gw c-esm"><i data-g="esm"></i>esmeralda</span> o <span class="gw c-dia"><i data-g="dia"></i>diamante</span>. No se suman.</li>
 <li><b>Si otro lo resuelve</b>Tu <span class="gw c-rub"><i data-g="rub"></i>rubí</span> anterior por tu contribución parcial se conserva. Él se lleva el <span class="gw c-dia"><i data-g="dia"></i>diamante</span>, tú te quedas con tu <span class="gw c-rub"><i data-g="rub"></i>rubí</span>.</li>
 </ol>
 </section>
@@ -779,7 +807,8 @@ Deja la prueba y el código en un repositorio público y envía el resultado por
 
 <h2>Cómo se puntúa</h2>
 <div class="abgems" id="abgems"></div>
-<p>Cada minero se queda una gema por problema, la mejor que tenga. Si dos resuelven el mismo problema, la gema es de quien lo publicó primero.</p>
+<p>Si dos resuelven el mismo problema, la gema es de quien lo publicó primero. Quien resuelve un problema se queda solo con esa gema, no con sus rubíes anteriores.</p>
+<p>Los rubíes se acumulan: cada parcial comprobado da uno. El primero de un problema vale 2 puntos y el segundo y el tercero 1, los cuatro siguientes medio punto y los cinco siguientes 0,3. A partir del decimotercero ya no suman: el máximo es 7,5 puntos por problema.</p>
 
 <h2>Qué hay en la web</h2>
 <dl class="abmap">
@@ -837,7 +866,7 @@ const TODAY='2026-12-20';
 const GEMC={dia:['#d8f6fb','#7fd8ea','#3aa6cc','#1d6590'],rub:['#f7c0cc','#e2486a','#b4234a','#6a1230'],esm:['#c4f0d4','#3fcf7c','#1f9a56','#0f5c34']};
 const GEMS={
  dia:{n:'Diamante',c:'#7ee8fa',p:10,pt:'10 pts + premio',v:'Verificada',d:'Solución completa',t:'Solución completa',x:'Solución verificada de un problema con premio de Erdős'},
- rub:{n:'Rubí',c:'#ff4d6d',p:2,v:'Verificada o parcial',d:'Solución parcial',t:'Solución parcial',x:'Un avance que la revisión ha comprobado, entero o en parte'},
+ rub:{n:'Rubí',c:'#ff4d6d',p:2,pt:'2 pts el primero',v:'Verificada o parcial',d:'Solución parcial',t:'Solución parcial',x:'Un avance que la revisión ha comprobado, entero o en parte'},
  esm:{n:'Esmeralda',c:'#3ddc84',p:10,v:'Verificada',d:'Solución completa',t:'Solución completa',x:'Solución verificada de un problema sin premio'},
  car:{n:'Carbón',c:'#8a8299',p:0,v:'Sin verificar',d:'Sin comprobar, o solo exposición',t:'Sin comprobar',x:'La revisión no llegó al paso clave, o es solo una exposición'},
  tar:{n:'Escombro',c:'#6f6a80',p:0,v:'Llegó tarde',d:'Otro publicó antes la solución',t:'Llegó tarde',x:'Otro minero publicó antes la solución de ese problema'},
@@ -845,7 +874,7 @@ const GEMS={
 };
 const ORDER=['dia','esm','rub','car','tar','roc'];
 const pzT=p=>p==null?' <b class="pzw">+$</b>':PRIZE[p]?` <b class="pzw">+$${PRIZE[p].toLocaleString('es-ES')}</b>`:'';
-const val=(g,p)=>g==='dia'?10+(PRIZE[p]||0)/100:GEMS[g].p; // a prize adds 1 point per $100
+const val=(g,p,n)=>g==='dia'?10+(PRIZE[p]||0)/100:g==='rub'?[2,3,4,4.5,5,5.5,6,6.3,6.6,6.9,7.2,7.5][Math.min(12,Math.max(1,n||1))-1]:GEMS[g].p;const rubV=n=>val('rub',0,n),rubN=(w,p)=>SUBS.reduce((a,s)=>a+(s.who===w&&s.p==p&&s.e==='rub'),0); // every checked partial is a ruby; on a problem they are worth 2, 1, 1, then four at 0.5, five at 0.3 and nothing from the 13th on (7.5 at most) // a prize adds 1 point per $100
 // Scale for tunnels and bars: 1.5 times the leader, so the first miner always has rock left to dig.
 const niceMax=(top,room=1.5)=>Math.max(1,top)*room;
 const fp=v=>String(Math.round(v*100)/100).replace('.',',');
@@ -1320,15 +1349,15 @@ function board(period){
  for(const s of SUBS){
   if(daysAgo(s.d)>=lim||s.who==='Anónimo'||!inCrew(s.who))continue;
   let r=m.get(s.who);
-  if(!r)m.set(s.who,r={who:s.who,subs:[],best:{},last:''});
-  r.subs.push(s);
+  if(!r)m.set(s.who,r={who:s.who,subs:[],best:{},nr:{},last:''});
+  r.subs.push(s);if(s.e==='rub')r.nr[s.p]=(r.nr[s.p]||0)+1;
   if(s.d>r.last)r.last=s.d;
   const b=r.best[s.p];
   if(!b||ORDER.indexOf(s.e)<ORDER.indexOf(b))r.best[s.p]=s.e;
  }
  const out=[...m.values()].map(r=>{
   const cnt={},con={};let pts=0;
-  for(const[p,g]of Object.entries(r.best)){cnt[g]=(cnt[g]||0)+1;const v=val(g,p);con[g]=(con[g]||0)+v;pts+=v}
+  for(const[p,g]of Object.entries(r.best)){cnt[g]=(cnt[g]||0)+(g==='rub'?r.nr[p]||1:1);const v=val(g,p,r.nr[p]);con[g]=(con[g]||0)+v;pts+=v}
   return{...r,cnt,con,pts:Math.round(pts*100)/100,probs:Object.keys(r.best).length};
  });
  out.sort((a,b)=>b.pts-a.pts||((b.cnt.dia||0)+(b.cnt.esm||0))-((a.cnt.dia||0)+(a.cnt.esm||0))||a.subs.length-b.subs.length||a.who.localeCompare(b.who));
@@ -1383,8 +1412,8 @@ const live=location.protocol==='https:'&&!/claude|anthropic/.test(location.hostn
 const shareUrl=w=>live?location.origin+'/m/'+encodeURIComponent(SLUG_OF[w]):location.href.split('#')[0]+fichaHref(w);
 const climb=r=>{const el=$('fchart'),W=el.clientWidth;if(!W)return;
  const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],day=s=>Math.round(Date.UTC(+s.slice(0,4),s.slice(5,7)-1,+s.slice(8,10))/864e5);
- const first=r.subs.reduce((a,s)=>s.d<a?s.d:a,TODAY),d0=Math.min(day(first)-2,day(TODAY)-10),T=day(TODAY)-d0,inc=new Float64Array(T+1),best={},marks=[];let run=0;
- for(const s of[...r.subs].sort((a,b)=>a.d.localeCompare(b.d))){const b=best[s.p],i=Math.max(0,Math.min(T,day(s.d)-d0));if(!b||ORDER.indexOf(s.e)<ORDER.indexOf(b)){const dv=val(s.e,s.p)-(b?val(b,s.p):0);inc[i]+=dv;run+=dv;best[s.p]=s.e;marks.push({i,e:s.e,p:s.p,c:run,dv,sub:s})}}
+ const first=r.subs.reduce((a,s)=>s.d<a?s.d:a,TODAY),d0=Math.min(day(first)-2,day(TODAY)-10),T=day(TODAY)-d0,inc=new Float64Array(T+1),best={},nr={},cv={},marks=[];let run=0;
+ for(const s of[...r.subs].sort((a,b)=>a.d.localeCompare(b.d))){const b=best[s.p],i=Math.max(0,Math.min(T,day(s.d)-d0));if(s.e==='rub')nr[s.p]=(nr[s.p]||0)+1;const up=!b||ORDER.indexOf(s.e)<ORDER.indexOf(b);if(up)best[s.p]=s.e;const nv=val(best[s.p],s.p,nr[s.p]),dv=nv-(cv[s.p]||0);if(up||dv>0){inc[i]+=dv;run+=dv;cv[s.p]=nv;marks.push({i,e:s.e,p:s.p,c:run,dv,sub:s,n:nr[s.p]})}}
  const v=[];for(let i=0,a=0;i<=T;i++){a+=inc[i];v.push(Math.round(a*100)/100)}
  const nar=W<560,H=nar?220:260,m={l:40,r:nar?58:76,t:14,b:28},pw=W-m.l-m.r,ph=H-m.t-m.b,mx=Math.max(1,v[T]),st=[1,2,5,10,20,25,50,100,200,500].find(x=>mx/x<=5)||1000,YM=Math.ceil(mx*1.05/st)*st;
  const X=i=>Math.round(m.l+i/T*pw),Y=q=>Math.round(m.t+ph-q/YM*ph);let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Puntos acumulados de ${esc(r.who)}">`;
@@ -1404,7 +1433,7 @@ const climb=r=>{const el=$('fchart'),W=el.clientWidth;if(!W)return;
   const w=tip.offsetWidth,h2=tip.offsetHeight;let tx=e.clientX+18;if(tx+w>innerWidth-8)tx=e.clientX-w-18;tip.style.left=Math.max(8,tx)+'px';tip.style.top=Math.max(8,Math.min(innerHeight-h2-8,e.clientY-h2-14))+'px'};
  hit.addEventListener('pointermove',mv);hit.addEventListener('pointerdown',mv);hit.addEventListener('pointerleave',()=>{g.style.display='none';tip.style.display='none'})};
 let HC=null;const hist=all=>{if(HC)return HC;const dn=s=>Math.round(Date.UTC(+s.slice(0,4),s.slice(5,7)-1,+s.slice(8,10))/864e5),d0=SUBS.reduce((a,s)=>Math.min(a,dn(s.d)),dn(TODAY)),T=dn(TODAY)-d0,m=new Map();
- for(const q of all){const inc=new Float64Array(T+1),best={};for(const s of[...q.subs].sort((a,b)=>a.d.localeCompare(b.d))){const b=best[s.p],i=Math.max(0,Math.min(T,dn(s.d)-d0));if(!b||ORDER.indexOf(s.e)<ORDER.indexOf(b)){inc[i]+=val(s.e,s.p)-(b?val(b,s.p):0);best[s.p]=s.e}}
+ for(const q of all){const inc=new Float64Array(T+1),best={},nr={},cv={};for(const s of[...q.subs].sort((a,b)=>a.d.localeCompare(b.d))){const b=best[s.p],i=Math.max(0,Math.min(T,dn(s.d)-d0));if(s.e==='rub')nr[s.p]=(nr[s.p]||0)+1;if(!b||ORDER.indexOf(s.e)<ORDER.indexOf(b))best[s.p]=s.e;const nv=val(best[s.p],s.p,nr[s.p]);inc[i]+=nv-(cv[s.p]||0);cv[s.p]=nv}
   const v=new Float64Array(T+1);for(let i=0,a=0;i<=T;i++){a+=inc[i];v[i]=a}m.set(q.who,v)}return HC={d0,T,m}};
 // header scene: the miner's gallery. Their gems lie on the floor as loose bodies and a cart rolls in on the rails; gems and cart can be thrown and dragged
 let hsRaf=0,hsOff=null;const heroScene=r=>{cancelAnimationFrame(hsRaf);if(hsOff)hsOff();const cv=$('fscene'),box=cv.parentElement,nar=box.clientWidth<700,Z=nar?4:6,K=Z/2,W=Math.ceil(box.clientWidth/Z),H=Math.ceil(box.clientHeight/Z);if(!W||!H)return;cv.width=W*K;cv.height=H*K;cv.style.width=W*Z+'px';cv.style.height=H*Z+'px';
@@ -1506,11 +1535,11 @@ const fill=w=>{const saved=CREWK;CREWK='';const all=board('all');CREWK=saved;con
  $('ftopics').innerHTML=tl.map(([t,n])=>{const nm=TOPIC[t]||t;return `<div><span title="${esc(nm)}">${esc(nm[0].toUpperCase()+nm.slice(1))}</span><i><u style="width:${n/tm*100}%"></u></i><b>${n}</b></div>`}).join('')||'<p style="color:var(--mute);margin:0">Sin temas todavía.</p>';
  $('fsub').innerHTML=`Puesto <b>#${r.rank}</b> de ${all.length} en la mina · minando desde el ${fmtD(firstD)} ${firstD.slice(0,4)}${VERIFIED[w]?` · <a class="vf" href="https://github.com/${esc(VERIFIED[w])}" target="_blank" rel="noopener">✔ verificada</a>`:''}`;
  $('fkpis').innerHTML=[[solved,solved===1?'problema resuelto':'problemas resueltos'],[r.probs,'problemas excavados'],[r.subs.length,'picadas publicadas'],[fmtD(lastD),'última picada']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
- $('fgems').innerHTML=ORDER.filter(g=>r.cnt[g]).map(g=>{const pt=Object.entries(r.best).filter(([,k])=>k===g).reduce((a,[p])=>a+val(g,+p),0);return `<div style="--gc:${GEMS[g].c}">${gemSVG(GEMS[g].c)}<b>${r.cnt[g]}</b><span>${GEMS[g].n}</span><em>${pt?`<u>${fp(pt)}</u>pts`:'no puntúa'}</em></div>`}).join('');
+ $('fgems').innerHTML=ORDER.filter(g=>r.cnt[g]).map(g=>{const pt=Object.entries(r.best).filter(([,k])=>k===g).reduce((a,[p])=>a+val(g,+p,r.nr[p]),0);return `<div style="--gc:${GEMS[g].c}">${gemSVG(GEMS[g].c)}<b>${r.cnt[g]}</b><span>${GEMS[g].n}</span><em>${pt?`<u>${fp(pt)}</u>pts`:'no puntúa'}</em></div>`}).join('');
  const rows=Object.entries(r.best).map(([p,k])=>{const ss=r.subs.filter(z=>z.p==p),sub=ss.filter(z=>z.e===k).sort((a,c)=>a.d.localeCompare(c.d))[0]||ss[0];return{p:+p,k,sub,n:ss.length}}).sort((a,b)=>b.sub.d.localeCompare(a.sub.d)||a.p-b.p);
- $('ftab').innerHTML='<thead><tr><th>Fecha</th><th>Problema</th><th>Gema</th><th>Resultado</th><th class="n">Picadas</th><th class="n">Puntos</th></tr></thead><tbody>'+rows.map(q=>`<tr><td>${fmtD(q.sub.d)} ${q.sub.d.slice(0,4)}</td><td><a href="https://erdosproblemaday.com/submission/${esc(q.sub.id)}" target="_blank" rel="noopener">#${q.p} ↗</a></td><td>${gemSVG(GEMS[q.k].c)}${GEMS[q.k].n}</td><td>${esc(GEMS[q.k].t)}${q.k==='dia'?pzT(q.p):''}</td><td class="n" style="color:var(--mute)">${q.n}</td><td class="n">${fp(val(q.k,q.p))}</td></tr>`).join('')+'</tbody>';
- $('fcase').innerHTML=rows.map(q=>{const G=GEMS[q.k],v=val(q.k,q.p),tp=((PMETA[q.p]||[])[1]||'').split(',').filter(Boolean).slice(0,2).map(t=>TOPIC[t]||t).join(' · '),oth=[...(MINERS[q.p]||[])].filter(o=>o!==w&&SLUG_OF[o]);
-  return `<div class="fcard" style="--gc:${G.c}"><span class="fg" data-g="${q.k}"></span><a href="https://erdosproblemaday.com/submission/${esc(q.sub.id)}" target="_blank" rel="noopener">#${q.p} ↗</a><b>${G.n}${q.k==='dia'?pzT(q.p):''}</b><u class="${v?'':'z'}">${v?'+'+fp(v):'0'}<small> pts</small></u><p title="${esc(PT(q.p))}">${esc(PT(q.p)||(tp?tp[0].toUpperCase()+tp.slice(1):'Sin tema'))}</p><p class="fm">${PT(q.p)&&tp?esc(tp[0].toUpperCase()+tp.slice(1))+' · ':''}${fmtD(q.sub.d)} ${q.sub.d.slice(0,4)} · ${q.n} ${q.n===1?'picada':'picadas'}</p>${oth.length?`<div class="fo"><span>También aquí</span>${oth.slice(0,6).map(o=>`<a href="${fichaHref(o)}" aria-label="${esc(o)}"><img alt="" data-n="${esc(o)}" src="${avatar(o)}"></a>`).join('')}${oth.length>6?`<span>+${oth.length-6}</span>`:''}</div>`:''}</div>`}).join('');
+ $('ftab').innerHTML='<thead><tr><th>Fecha</th><th>Problema</th><th>Gema</th><th>Resultado</th><th class="n">Picadas</th><th class="n">Puntos</th></tr></thead><tbody>'+rows.map(q=>`<tr><td>${fmtD(q.sub.d)} ${q.sub.d.slice(0,4)}</td><td><a href="https://erdosproblemaday.com/submission/${esc(q.sub.id)}" target="_blank" rel="noopener">#${q.p} ↗</a></td><td>${gemSVG(GEMS[q.k].c)}${GEMS[q.k].n}</td><td>${esc(GEMS[q.k].t)}${q.k==='dia'?pzT(q.p):''}</td><td class="n" style="color:var(--mute)">${q.n}</td><td class="n">${fp(val(q.k,q.p,r.nr[q.p]))}</td></tr>`).join('')+'</tbody>';
+ $('fcase').innerHTML=rows.map(q=>{const G=GEMS[q.k],v=val(q.k,q.p,r.nr[q.p]),tp=((PMETA[q.p]||[])[1]||'').split(',').filter(Boolean).slice(0,2).map(t=>TOPIC[t]||t).join(' · '),oth=[...(MINERS[q.p]||[])].filter(o=>o!==w&&SLUG_OF[o]);
+  return `<div class="fcard" style="--gc:${G.c}"><span class="fg" data-g="${q.k}"></span><a href="https://erdosproblemaday.com/submission/${esc(q.sub.id)}" target="_blank" rel="noopener">#${q.p} ↗</a><b>${G.n}${q.k==='dia'?pzT(q.p):''}</b><u class="${v?'':'z'}">${v?'+'+fp(v):'0'}<small> pts</small></u><p title="${esc(PT(q.p))}">${esc(PT(q.p)||(tp?tp[0].toUpperCase()+tp.slice(1):'Sin tema'))}</p><p class="fm">${PT(q.p)&&tp?esc(tp[0].toUpperCase()+tp.slice(1))+' · ':''}${fmtD(q.sub.d)} ${q.sub.d.slice(0,4)} · ${q.n} ${q.n===1?'picada':'picadas'}${q.k==='rub'&&r.nr[q.p]>1?` · ${r.nr[q.p]} rubíes`:''}</p>${oth.length?`<div class="fo"><span>También aquí</span>${oth.slice(0,6).map(o=>`<a href="${fichaHref(o)}" aria-label="${esc(o)}"><img alt="" data-n="${esc(o)}" src="${avatar(o)}"></a>`).join('')}${oth.length>6?`<span>+${oth.length-6}</span>`:''}</div>`:''}</div>`}).join('');
  for(const e of $('fcase').querySelectorAll('.fg'))e.append(gemSprite(e.dataset.g,e.dataset.g==='dia').c);
  // milestones: firsts, and the best place ever held (replaying everyone's points day by day)
  {const H=hist(all),v=H.m.get(w),ms=[],fst=k=>r.subs.filter(z=>z.e===k).sort((a,c)=>a.d.localeCompare(c.d))[0];
@@ -1598,9 +1627,9 @@ const medal=r=>r<=3?`<span class="medal" style="background:${['var(--gold)','var
 let mmRun=null;
 function tipOut(tip){if(tip.style.display!=='block'||tip.classList.contains('out'))return;tip.classList.add('out');setTimeout(()=>{if(tip.classList.contains('out')){tip.style.display='none';tip.classList.remove('out')}},reduce?0:100)}
 const PT=n=>(BOARD.titles||{})[n]||'';
-function gemTipHTML(k,prob,sub,who){const G=GEMS[k],col=(GEMC[k]||['','#b8b0c4'])[1],nm=(MINERS[prob]||new Set()).size,tp=topics(prob),ps=pstat(prob),v=val(k,prob);
+function gemTipHTML(k,prob,sub,who){const G=GEMS[k],col=(GEMC[k]||['','#b8b0c4'])[1],nm=(MINERS[prob]||new Set()).size,tp=topics(prob),ps=pstat(prob),rn=k==='rub'?Math.max(1,rubN(who,prob)):0,v=val(k,prob,rn),nx=rn&&rn<12?(rn<3?1:rn<7?.5:.3):0;
  const row=(l,x)=>x?`<dt>${l}</dt><dd>${x}</dd>`:'';
- return `<div class="hd"><b>${gemSVG(col)}${G.n}</b><strong>${fp(v)}<small> ${v===1?'pt':'pts'}</small></strong></div><em class="vd">${esc(G.d)}${k==='dia'?pzT(prob):''}</em><div class="pr">Problema #${prob}</div>${PT(prob)?`<span class="pt">${esc(PT(prob))}</span>`:''}${tp.length?`<span class="tp">${esc(cap(tp.join(' · ')))}</span>`:''}<dl>${row('Revisión',esc(cap(vlab(sub,k).toLowerCase())))}${row('Estado',ps?esc(cap(ps)):'')}${row('Premio',PRIZE[prob]?`<u>${PRIZE[prob].toLocaleString('es-ES')} $</u>`:'')}${row('Minero',esc(who))}${row('Fecha',sub?fmtD(sub.d):'')}${row('Veta',nm>1?nm+' mineros':'Único minero')}</dl><i>Clic para ver la resolución ↗</i>`}
+ return `<div class="hd"><b>${gemSVG(col)}${G.n}</b><strong>${fp(v)}<small> ${v===1?'pt':'pts'}</small></strong></div><em class="vd">${esc(G.d)}${k==='dia'?pzT(prob):''}</em><div class="pr">Problema #${prob}</div>${PT(prob)?`<span class="pt">${esc(PT(prob))}</span>`:''}${tp.length?`<span class="tp">${esc(cap(tp.join(' · ')))}</span>`:''}<dl>${row('Revisión',esc(cap(vlab(sub,k).toLowerCase())))}${row('Estado',ps?esc(cap(ps)):'')}${row('Premio',PRIZE[prob]?`<u>${PRIZE[prob].toLocaleString('es-ES')} $</u>`:'')}${row('Rubíes',rn?`${rn} en este problema`:'')}${row('El siguiente',rn?nx?`+${fp(nx)} pts`:'Ya no suma más aquí':'')}${row('Minero',esc(who))}${row('Fecha',sub?fmtD(sub.d):'')}${row('Veta',nm>1?nm+' mineros':'Único minero')}</dl><i>Clic para ver la resolución ↗</i>`}
 function miniMine(r,box=document.querySelector('#lbb .mm')){
  if(!box||typeof drawMiner!=='function')return;
  const cvs=box.querySelector('canvas'),hit=box.querySelector('.gemhit'),tip=box.querySelector('.gemtip'),c=cvs.getContext('2d');
@@ -1740,9 +1769,9 @@ let renderKpis;
   return `<div class="vein" style="--gc:${GEMS[solved?(PRIZE[v.p]?'dia':'esm'):v.best==='rub'?'rub':'car'].c}"><a class="vn" href="${SITE}/problem/${v.p}">#${v.p}</a><div class="vi"><span class="vt">${esc(PT(v.p)||cap(tp.join(' · '))||'Problema '+v.p)}${PRIZE[v.p]?pzT(v.p):''}</span><span class="vs"><b>${st}</b> · ${PT(v.p)&&tp.length?esc(cap(tp[0]))+' · ':''}${who.length} ${who.length===1?'minero':'mineros'} · ${v.n} picadas</span></div><div class="va">${who.slice(0,6).map(w=>`<a href="${fichaHref(w)}" aria-label="${esc(w)}"><img alt="${esc(w)}" data-n="${esc(w)}" src="${avatar(w)}"></a>`).join('')}${who.length>6?`<span>+${who.length-6}</span>`:''}</div></div>`}).join('');
  // latest finds: the newest scoring gems, one per miner and problem
  {const F=[];for(const r of board('all'))for(const [p,k] of Object.entries(r.best))if(k==='dia'||k==='esm'||k==='rub'){const sub=r.subs.filter(z=>z.p==p&&z.e===k).sort((a,c)=>a.d.localeCompare(c.d))[0];if(sub)F.push({r,p:+p,k,sub})}
-  F.sort((a,b)=>b.sub.d.localeCompare(a.sub.d)||val(b.k,b.p)-val(a.k,a.p)||a.p-b.p);const el=$('finds');
+  F.sort((a,b)=>b.sub.d.localeCompare(a.sub.d)||val(b.k,b.p,b.r.nr[b.p])-val(a.k,a.p,a.r.nr[a.p])||a.p-b.p);const el=$('finds');
   if(SEEN){const ng=F.filter(f=>!SEEN.ids.has(f.sub.id)).length,nm=board('all').filter(r=>SEEN.ranks[r.who]==null).length,sb=document.querySelector('#hallazgos .sub'),dd=fmtD(new Date(SEEN.t).toISOString().slice(0,10));if(sb)sb.textContent=ng||nm?`Desde tu última visita, el ${dd}: ${ng} ${ng===1?'gema nueva':'gemas nuevas'}${nm?` y ${nm} ${nm===1?'minero nuevo':'mineros nuevos'}`:''}.`:`Sin gemas nuevas desde tu última visita, el ${dd}.`}
-  window._findR=dir=>{const PG=8,NP=Math.max(1,Math.ceil(F.length/PG)),P=window._findP=Math.max(0,Math.min(NP-1,(window._findP||0)+(dir||0))),nav=$('findnav');if(nav){nav.hidden=NP<2;$('findprev').disabled=P===0;$('findmore').disabled=P>=NP-1;$('findpos').textContent=`${P*PG+1}–${Math.min(F.length,P*PG+PG)} de ${F.length}`}if(el)el.innerHTML=F.slice(P*PG,P*PG+PG).map((f,fi)=>{const v=val(f.k,f.p);return `<div class="find${dir?dir>0?' fin':' fin bk':''}" style="--gc:${GEMS[f.k].c};animation-delay:${fi*40}ms">${gemSVG(GEMS[f.k].c)}<img alt="" data-n="${esc(f.r.who)}" src="${avatar(f.r.who)}"><div class="fw"><a class="fl" href="${fichaHref(f.r.who)}">${esc(f.r.who)}</a><small><a href="${SITE}/submission/${esc(f.sub.id)}" target="_blank" rel="noopener">#${f.p}${PT(f.p)?' '+esc(PT(f.p)):''}</a> · <b>${esc(GEMS[f.k].t)}</b> · ${fmtD(f.sub.d)}${SEEN&&!SEEN.ids.has(f.sub.id)?'<em class="nw">Nuevo</em>':''}</small></div><u>+${fp(v)}<small> pts</small></u></div>`}).join('')||'<p class="sub">Todavía no hay gemas.</p>'};window._findR()}
+  window._findR=dir=>{const PG=8,NP=Math.max(1,Math.ceil(F.length/PG)),P=window._findP=Math.max(0,Math.min(NP-1,(window._findP||0)+(dir||0))),nav=$('findnav');if(nav){nav.hidden=NP<2;$('findprev').disabled=P===0;$('findmore').disabled=P>=NP-1;$('findpos').textContent=`${P*PG+1}–${Math.min(F.length,P*PG+PG)} de ${F.length}`}if(el)el.innerHTML=F.slice(P*PG,P*PG+PG).map((f,fi)=>{const v=val(f.k,f.p,f.r.nr[f.p]);return `<div class="find${dir?dir>0?' fin':' fin bk':''}" style="--gc:${GEMS[f.k].c};animation-delay:${fi*40}ms">${gemSVG(GEMS[f.k].c)}<img alt="" data-n="${esc(f.r.who)}" src="${avatar(f.r.who)}"><div class="fw"><a class="fl" href="${fichaHref(f.r.who)}">${esc(f.r.who)}</a><small><a href="${SITE}/submission/${esc(f.sub.id)}" target="_blank" rel="noopener">#${f.p}${PT(f.p)?' '+esc(PT(f.p)):''}</a> · <b>${esc(GEMS[f.k].t)}</b> · ${fmtD(f.sub.d)}${SEEN&&!SEEN.ids.has(f.sub.id)?'<em class="nw">Nuevo</em>':''}</small></div><u>+${fp(v)}<small> pts</small></u></div>`}).join('')||'<p class="sub">Todavía no hay gemas.</p>'};window._findR()}
  // days
  const wk=d=>{const t=Date.parse(d),day=new Date(t).getUTCDay();return new Date(t-((day+6)%7)*864e5).toISOString().slice(0,10)};
  const dm={};for(const s of SUBS){const k=wk(s.d);(dm[k]??={})[s.g]=(dm[k][s.g]||0)+1}
@@ -1852,6 +1881,12 @@ const gemSprite=(k,gold)=>{const c=document.createElement('canvas');c.width=c.he
  return{c,pts}};
 (function(){const list=[['dia',1],['esm',0],['rub',0],['car',0],['tar',0],['roc',0]];
  $('gg').innerHTML=list.map(([k,gd])=>{const G=GEMS[k];return `<div style="--gc:${G.c}"${G.p?'':' class="zero"'}><canvas width="32" height="32" data-g="${k}"${gd?' data-gold="1"':''} aria-hidden="true"></canvas><div><b>${G.n}</b><i>${G.pt||G.p+(G.p===1?' pt':' pts')}</i><em class="vd">${G.t}${k==='dia'?pzT():''}</em><span>${G.x}</span></div></div>`}).join('');
+ {const el=$('rubs');if(el){const src=gemSprite('rub',false).c.toDataURL(),V=[2,1,1,.5,.5,.5,.5,.3,.3,.3,.3,.3,0],W={2:56,1:44,.5:34,.3:26,0:20},im=(v,n)=>`<img alt="" src="${src}"${n?` data-k="${n}"`:''} style="--w:${W[v]}px;width:${W[v]}px">`;
+  el.innerHTML=[[1,1,'1.º'],[2,3,'2.º y 3.º'],[4,7,'4.º a 7.º'],[8,12,'8.º a 12.º'],[13,13,'13.º y más']].map(([a,b,t])=>{const v=V[a-1];let g='';for(let n=a;n<=b;n++)g+=im(v,n);return `<div class="rg${v?'':' z'}"><div class="rgg">${g}</div><i></i><u>${fp(v)}<small>${v===1?'pt':'pts'}${b>a?' cada uno':''}</small></u><span>${t}</span></div>`}).join('');
+  $('rubbar').innerHTML=V.slice(0,12).map((v,i)=>`<i data-k="${i+1}" style="width:calc(${v*10}% - 2px)"></i>`).join('')+'<b></b>';
+  $('rubcmp').innerHTML=`<div><span>3 parciales en un mismo problema</span><em>${im(2)}${im(1)}${im(1)}</em><u>${fp(rubV(3))}<small>pts</small></u></div><div><span>3 parciales en 3 problemas distintos</span><em>${im(2)}<s>+</s>${im(2)}<s>+</s>${im(2)}</em><u>${fp(3*rubV(1))}<small>pts</small></u></div>`;
+  const box=el.closest('.rubl'),cap=$('rubcap'),set=n=>{box.querySelectorAll('[data-k]').forEach(e=>e.classList.toggle('off',!!n&&+e.dataset.k>n));cap.innerHTML=n?n>12?`Del 13.º en adelante ya no suman: te quedas en <b>${fp(rubV(12))} puntos</b>.`:`Con ${n} ${n===1?'rubí':'rubíes'} en un problema llevas <b>${fp(rubV(n))} ${rubV(n)===1?'punto':'puntos'}</b>.`:`Con 12 rubíes o más en un problema llevas <b>${fp(rubV(12))} puntos</b>, el máximo. Toca un rubí para ver cuánto llevas con menos.`};
+  box.addEventListener('pointerover',e=>{const t=e.target.closest('[data-k]');if(t)set(+t.dataset.k)});box.addEventListener('click',e=>{const t=e.target.closest('[data-k]');if(t)set(+t.dataset.k)});box.addEventListener('pointerleave',()=>set(0));set(0)}}
  {const pv=Object.values(PRIZE),mn=Math.min(...pv),mx=Math.max(...pv),us=n=>n.toLocaleString('es-ES')+' $',ex=pv.includes(250)?250:mn;
   for(const i of document.querySelectorAll('.score i[data-g],.rules i[data-g]'))i.outerHTML=gemSVG(GEMS[i.dataset.g].c);
   $('prizenote').innerHTML=`<b>Problemas con premio.</b> Erdős puso dinero a algunos de sus problemas, de ${us(mn)} a ${us(mx)}. Resolver uno da <strong>10 puntos + 1 punto extra por cada 100 $ de premio</strong>.`}
@@ -2123,7 +2158,7 @@ function buildScene(force){
 
 // ---- «Qué es»: its own page over the mine, at /que-es/ (or #/que-es where there is no server path) ----
 {const A=$('about'),T1=document.title,LV=location.protocol==='https:'&&!/claude|anthropic/.test(location.hostname);
- $('abgems').innerHTML=[['dia','Primera solución verificada de un problema con premio','10 + 1 por cada 100 $'],['esm','Primera solución verificada de un problema sin premio','10 pts'],['rub','Un resultado parcial que la revisión ha comprobado','2 pts'],['car','Sin comprobar, o solo una exposición','0'],['tar','Solución que llegó después de la primera','0'],['roc','La revisión encontró un fallo','0']].map(([k,t,v])=>`<div style="--gc:${GEMS[k].c}">${gemSVG(GEMS[k].c)}<b>${GEMS[k].n}</b><span>${t}</span><u>${v}</u></div>`).join('');
+ $('abgems').innerHTML=[['dia','Primera solución verificada de un problema con premio','10 + 1 por cada 100 $'],['esm','Primera solución verificada de un problema sin premio','10 pts'],['rub','Un resultado parcial que la revisión ha comprobado','2 pts o menos'],['car','Sin comprobar, o solo una exposición','0'],['tar','Solución que llegó después de la primera','0'],['roc','La revisión encontró un fallo','0']].map(([k,t,v])=>`<div style="--gc:${GEMS[k].c}">${gemSVG(GEMS[k].c)}<b>${GEMS[k].n}</b><span>${t}</span><u>${v}</u></div>`).join('');
  const on=()=>location.hash==='#/que-es'||(LV&&!location.hash&&/^\/que-es\/?$/.test(location.pathname));
  const show=()=>{if(!A.hidden)return;A.hidden=false;A.scrollTop=0;document.documentElement.style.overflow='hidden';document.title='Qué es MathMining';if(LV)try{history.replaceState(null,'','/que-es/')}catch(e){}};
  const hide=()=>{if(A.hidden)return;A.hidden=true;document.documentElement.style.overflow='';document.title=T1};
@@ -2420,7 +2455,7 @@ $('lodedlg').addEventListener('click',e=>{if(e.target===e.currentTarget)e.curren
 $('lodecl').addEventListener('click',()=>$('lodedlg').close());
 // ranking race: the leaders' lines, drawn day by day
 {const el=$('rbars'),all=board('all').filter(r=>r.pts>0);if(el&&all.length){const days=[],d0=SUBS.map(s=>s.d).sort()[0];for(let t=Date.parse(d0);t<=Date.parse(TODAY);t+=864e5)days.push(new Date(t).toISOString().slice(0,10));
- const P=all.map(r=>{const ev=r.subs.filter(s=>s.e==='dia'||s.e==='esm'||s.e==='rub').sort((a,b)=>a.d.localeCompare(b.d)),best={};let i=0,tot=0;return days.map(d=>{for(;i<ev.length&&ev[i].d<=d;i++){const s=ev[i],v=val(s.e,s.p);if(v>(best[s.p]||0)){tot+=v-(best[s.p]||0);best[s.p]=v}}return tot})});
+ const P=all.map(r=>{const ev=r.subs.filter(s=>s.e==='dia'||s.e==='esm'||s.e==='rub').sort((a,b)=>a.d.localeCompare(b.d)),best={},nr={};let i=0,tot=0;return days.map(d=>{for(;i<ev.length&&ev[i].d<=d;i++){const s=ev[i];if(s.e==='rub')nr[s.p]=(nr[s.p]||0)+1;const v=val(s.e,s.p,nr[s.p]);if(v>(best[s.p]||0)){tot+=v-(best[s.p]||0);best[s.p]=v}}return tot})});
  const nar=innerWidth<=600,N=nar?10:15,SP=nar?19:21,LAST=days.length-1,NS='http://www.w3.org/2000/svg';{const sb=document.querySelector('#carrera .sub');if(sb)sb.textContent=`El top ${N}, día a día, desde que abrió la mina.`}
  const at=(k,t)=>{const i=Math.min(LAST,Math.floor(t)),f=t-i;return f>0&&i<LAST?P[k][i]+(P[k][i+1]-P[k][i])*(f<.5?4*f*f*f:1-Math.pow(-2*f+2,3)/2):P[k][i]},atL=(k,t)=>{const i=Math.min(LAST,Math.floor(t)),f=t-i,e=f<.5?4*f*f*f:1-Math.pow(-2*f+2,3)/2;return i>0?P[k][i-1]+(P[k][i]-P[k][i-1])*e:P[k][0]},order=t=>all.map((r,k)=>k).filter(k=>at(k,t)>0).sort((a,b)=>at(b,t)-at(a,t)||a-b);
  const ever=new Set();days.forEach((d,i)=>order(i).slice(0,N).forEach(k=>ever.add(k)));

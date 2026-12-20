@@ -37,13 +37,13 @@ export function readPage(html) {
   const m = new Map();
   for (const s of SUBS) {
     if (s.who === 'Anónimo') continue;
-    let r = m.get(s.who); if (!r) m.set(s.who, r = { who: s.who, subs: 0, best: {} });
-    r.subs++;
+    let r = m.get(s.who); if (!r) m.set(s.who, r = { who: s.who, subs: 0, best: {}, nr: {} });
+    r.subs++; if (s.e === 'rub') r.nr[s.p] = (r.nr[s.p] || 0) + 1;
     const b = r.best[s.p]; if (!b || ORDER.indexOf(s.e) < ORDER.indexOf(b)) r.best[s.p] = s.e;
   }
   const board = [...m.values()].map(r => {
     const cnt = {}; let pts = 0;
-    for (const [p, g] of Object.entries(r.best)) { cnt[g] = (cnt[g] || 0) + 1; pts += val(g, p); }
+    for (const [p, g] of Object.entries(r.best)) { cnt[g] = (cnt[g] || 0) + (g === 'rub' ? r.nr[p] || 1 : 1); pts += val(g, p, r.nr[p]); }
     return { ...r, cnt, pts: Math.round(pts * 100) / 100, probs: Object.keys(r.best).length };
   });
   const solved = r => (r.cnt.dia || 0) + (r.cnt.esm || 0);
