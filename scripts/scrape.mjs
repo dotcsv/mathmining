@@ -29,9 +29,12 @@ async function get(path) {
 const unesc = s => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&middot;/g, '·').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 
 // Una entrega en un listado: <div class="meta">… #708 · 2026-12-13 · Nombre · claimed: SOLVED</div> <h3><a href="/submission/id">…<span class="badge …">VERIFIED</span>
+// La web sirve algún nombre con el carácter de sustitución U+FFFD (tildes rotas en origen).
+const NAMEFIX = { 'V\uFFFDctor G\uFFFDmez': 'Víctor Gómez' };
+const fixName = n => (NAMEFIX[n] || n).replace(/\uFFFD/g, '');
 const RE_SUB = /<div class="meta">[^<]*?#(\d+) (?:·|&middot;) (\d{4}-\d\d-\d\d) (?:·|&middot;) (.*?) (?:·|&middot;) claimed: (\w+)<\/div>\s*<h3><a href="\/submission\/(\w+)">[\s\S]*?<span class="badge[^"]*">(\w+)<\/span>/g;
 export function parseList(html) {
-  return [...html.matchAll(RE_SUB)].map(m => ({ id: m[5], row: [m[5], m[1], m[2], unesc(m[3]).replace(/[|`\\]/g, ' ').trim(), m[4], m[6]].join('|') }));
+  return [...html.matchAll(RE_SUB)].map(m => ({ id: m[5], row: [m[5], m[1], m[2], fixName(unesc(m[3])).replace(/[|`\\]/g, ' ').trim(), m[4], m[6]].join('|') }));
 }
 // Dueños de los repositorios de GitHub del bloque "Links supplied" de una entrega.
 export function parseSuppliedGithub(html) {
