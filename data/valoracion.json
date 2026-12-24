@@ -8433,5 +8433,194 @@
   "o": "original",
   "why": "",
   "on": "2026-12-24"
+ },
+ "8e5jrv": {
+  "p": 928,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "No es un resultado nuevo: ya estaba demostrado desde octubre",
+  "on": "2026-12-24"
+ },
+ "kw74dc": {
+  "p": 579,
+  "who": "ToskElCalcetin",
+  "o": "repetida",
+  "why": "Nueva prueba de una respuesta ya conocida",
+  "on": "2026-12-24"
+ },
+ "e45o98": {
+  "p": 820,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "6z3cug": {
+  "p": 837,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "7yjmhy": {
+  "p": 902,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "eevss3": {
+  "p": 580,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "jh5dyp": {
+  "p": 141,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "72xnjh": {
+  "p": 1210,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "at8b5r": {
+  "p": 542,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "5vsybf": {
+  "p": 461,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "ypfa8a": {
+  "p": 1137,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "56ghf6": {
+  "p": 734,
+  "who": "Lidia López Sanz",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "s6w39q": {
+  "p": 409,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "zktpyu": {
+  "p": 942,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "tngb9p": {
+  "p": 617,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "xtf2d3": {
+  "p": 394,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "dxkdbq": {
+  "p": 10,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "fdj3vw": {
+  "p": 213,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-24"
+ },
+ "xx3jbv": {
+  "p": 821,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "El teorema es de OpenAI y la prueba en Lean de Yao Xu",
+  "on": "2026-12-24"
+ },
+ "byk6eu": {
+  "p": 52,
+  "who": "jartox11",
+  "o": "conocido",
+  "why": "La prueba es de jxzd123452",
+  "on": "2026-12-24"
+ },
+ "h8ajbn": {
+  "p": 686,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "Comprueba la respuesta de ZeHua Lu",
+  "on": "2026-12-24"
+ },
+ "98c0gd": {
+  "p": 413,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Ya cubierto por censos mayores",
+  "on": "2026-12-24"
+ },
+ "f5cxh5": {
+  "p": 173,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Repite la prueba en Lean de Plasma AI",
+  "on": "2026-12-24"
+ },
+ "24dm9d": {
+  "p": 156,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La matemática es de Howe, Huffman, Kohlmeyer y Kruer",
+  "on": "2026-12-24"
+ },
+ "t4pww9": {
+  "p": 416,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Repite el teorema de OpenAI",
+  "on": "2026-12-24"
+ },
+ "rzf9ep": {
+  "p": 579,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La refutación es de Jordan y la construcción de Martín Salvador",
+  "on": "2026-12-24"
+ },
+ "q5ta5q": {
+  "p": 1068,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Repite la respuesta de Howe, Huffman, Kohlmeyer y Kruer",
+  "on": "2026-12-24"
  }
 }
