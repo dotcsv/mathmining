@@ -12,7 +12,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/**', '.github/workflows/**']
+    paths: ['site/**', 'scripts/**', 'data/valoracion.json', '.github/workflows/**']
 
 permissions:
   contents: write

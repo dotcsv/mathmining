@@ -25,11 +25,11 @@ export function readPage(html) {
     grab(/const PRIZE=\{.*?\};/, 'PRIZE'), grab(/const RAW=`[^`]*`;/, 'RAW'), grab(/const TODAY='[^']*';/, 'TODAY'),
     grab(/const GEMS=\{[\s\S]*?\n\};/, 'GEMS'), grab(/const ORDER=\[.*?\];/, 'ORDER'), grab(/const val=.*?;/, 'val'),
     grab(/function gemOf\([\s\S]*?\n\}/, 'gemOf'), grab(/const ALIAS=\{.*?\};/, 'ALIAS'), grab(/const norm=.*\n/, 'norm'),
-    grab(/const slugOf=.*\n/, 'slugOf'), grab(/const hash=.*\n/, 'hash'), grab(/const CREWS=\{.*\n/, 'CREWS'),
+    grab(/const slugOf=.*\n/, 'slugOf'), grab(/const hash=.*\n/, 'hash'), grab(/const CREWS=\{.*\n/, 'CREWS'), (html.match(/const NOORIG=\{[^\n]*\};/) || ['const NOORIG={};'])[0],
   ].join('\n');
-  const { PRIZE, RAW, TODAY, GEMS, ORDER, val, gemOf, norm, slugOf, hash, CREWS } =
-    new Function(code + '\nreturn {PRIZE,RAW,TODAY,GEMS,ORDER,val,gemOf,norm,slugOf,hash,CREWS};')();
-  const SUBS = RAW.trim().split('\n').map(l => { const [id, p, d, who, claim, ver] = l.split('|'); return { id, p: +p, d, who: norm(who), g: gemOf(claim, ver, +p) }; });
+  const { PRIZE, RAW, TODAY, GEMS, ORDER, val, gemOf, norm, slugOf, hash, CREWS, NOORIG } =
+    new Function(code + '\nreturn {PRIZE,RAW,TODAY,GEMS,ORDER,val,gemOf,norm,slugOf,hash,CREWS,NOORIG};')();
+  const SUBS = RAW.trim().split('\n').map(l => { const [id, p, d, who, claim, ver] = l.split('|'); return { id, p: +p, d, who: norm(who), g: (g => NOORIG[id] == null ? g : g === 'rub' ? 'car' : g === 'dia' || g === 'esm' ? 'tar' : g)(gemOf(claim, ver, +p)) }; });
   // quien publica primero la solución se la queda; lo que llega después es escombro
   const FIRST = {};
   for (const s of SUBS) if ((s.g === 'dia' || s.g === 'esm') && (!FIRST[s.p] || s.d < FIRST[s.p])) FIRST[s.p] = s.d;
