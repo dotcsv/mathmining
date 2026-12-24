@@ -8622,5 +8622,26 @@
   "o": "repetida",
   "why": "Repite la respuesta de Howe, Huffman, Kohlmeyer y Kruer",
   "on": "2026-12-24"
+ },
+ "225jdt": {
+  "p": 676,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Comprueba la prueba de Howe, Huffman, Kohlmeyer y Kruer",
+  "on": "2026-12-24"
+ },
+ "jzqfc9": {
+  "p": 892,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Comprueba una solución ajena (proyecto de z0lw y otros)",
+  "on": "2026-12-24"
+ },
+ "aeq7f9": {
+  "p": 978,
+  "who": "jartox11",
+  "o": "repetida",
+  "why": "Repite el teorema de OpenAI",
+  "on": "2026-12-24"
  }
 }
