@@ -8650,5 +8650,54 @@
   "o": "original",
   "why": "",
   "on": "2026-12-25"
+ },
+ "cs7jd6": {
+  "p": 655,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La respuesta ya se conocía y estaba publicada",
+  "on": "2026-12-25"
+ },
+ "q8cp6f": {
+  "p": 371,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El resultado es de OpenAI y ya estaba enlazado al problema",
+  "on": "2026-12-25"
+ },
+ "um8ukp": {
+  "p": 1212,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El teorema es de Alex Chengyu Li; solo añade un corolario",
+  "on": "2026-12-25"
+ },
+ "u4j2dh": {
+  "p": 252,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Comprueba un teorema conocido (Tokengrinder)",
+  "on": "2026-12-25"
+ },
+ "zhjm2c": {
+  "p": 510,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La respuesta es del proyecto de Shengtong Zhang; solo añade un corolario",
+  "on": "2026-12-25"
+ },
+ "2p4mx2": {
+  "p": 569,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Comprueba una respuesta ya publicada (Cambie y Freschi)",
+  "on": "2026-12-25"
+ },
+ "0lw120": {
+  "p": 1086,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-25"
  }
 }
