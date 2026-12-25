@@ -36,3 +36,7 @@ La única fuente es el texto de la revisión de esa entrega, sobre todo el vered
 - `node scripts/valorar.mjs set <id> <valor> "motivo breve en español"` lo apunta en `data/valoracion.json`.
 - `scripts/embed.mjs` lo incrusta en la página (`NOORIG`). La web pública lee el mismo archivo desde el repositorio.
 - Las entregas anteriores al 24 de diciembre se valoraron con un filtro de frases sobre el veredicto, repasando a mano cada coincidencia; las que no tenían aviso quedaron como `original`.
+
+## Si el veredicto cambia después
+
+Cada valoración guarda el veredicto que tenía la entrega en ese momento. Si la web de origen lo cambia después (por ejemplo, un PARTIAL provisional que sube a VERIFIED con la revisión completa), `valorar.mjs` vuelve a listar la entrega y se valora de nuevo con el texto actual. `node scripts/valorar.mjs soluciones` lista para un repaso todas las soluciones que conservan la gema.
