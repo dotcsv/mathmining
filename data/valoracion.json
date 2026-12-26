@@ -14302,5 +14302,829 @@
   "why": "",
   "on": "2026-12-26",
   "v": "PARTIAL/VERIFIED"
+ },
+ "nyly7l": {
+  "p": 769,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "La cota ya se conocía desde 1998",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "e1gy0i": {
+  "p": 490,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en OEIS",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ba03kq": {
+  "p": 437,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en OEIS",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7u6upm": {
+  "p": 16,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "El recuento principal ya estaba publicado en OEIS",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xxywiv": {
+  "p": 946,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Recuentos y rachas ya publicados en OEIS",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ftvymd": {
+  "p": 698,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Toda la tabla ya estaba en OEIS",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "h88v42": {
+  "p": 696,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Las dos funciones ya son sucesiones de OEIS",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pat8nz": {
+  "p": 585,
+  "who": "Nicolas Fernando Martini",
+  "o": "conocido",
+  "why": "Ninguna cota es nueva: una nota anterior ya las tenía",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9yqaje": {
+  "p": 291,
+  "who": "Nicolas Fernando Martini",
+  "o": "conocido",
+  "why": "El rango ya estaba cubierto por censos mayores",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "usi3cj": {
+  "p": 434,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Comprobación finita de un teorema conocido",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hwfei0": {
+  "p": 453,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los índices hallados son los primos buenos clásicos",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nmbc2r": {
+  "p": 693,
+  "who": "Nicolas Fernando Martini",
+  "o": "conocido",
+  "why": "Ya se habían entregado tablas más largas",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "t3xuf5": {
+  "p": 711,
+  "who": "Nicolas Fernando Martini",
+  "o": "conocido",
+  "why": "Cota mucho más débil que lo ya demostrado",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "08a6q6": {
+  "p": 75,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "yvt7ng": {
+  "p": 660,
+  "who": "QuiqueAlfa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "h5ukhq": {
+  "p": 256,
+  "who": "QuiqueAlfa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ef3sp2": {
+  "p": 545,
+  "who": "QuiqueAlfa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "pt49jq": {
+  "p": 819,
+  "who": "jartox11",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "xbecx5": {
+  "p": 279,
+  "who": "jartox11",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "kz3z7d": {
+  "p": 436,
+  "who": "jartox11",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vef343": {
+  "p": 680,
+  "who": "jartox11",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "3mkzws": {
+  "p": 554,
+  "who": "QuiqueAlfa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "gzhkvd": {
+  "p": 544,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4a95ja": {
+  "p": 483,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "czf7zs": {
+  "p": 1029,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9bm5rd": {
+  "p": 713,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8y83b8": {
+  "p": 572,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "wlgxhu": {
+  "p": 506,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fsuszs": {
+  "p": 1111,
+  "who": "Reid Ryo Kawane",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "aowas1": {
+  "p": 1059,
+  "who": "Javier Corrochano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7448wp": {
+  "p": 687,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pgfqvy": {
+  "p": 856,
+  "who": "Guillerblues",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "z9wfbp": {
+  "p": 902,
+  "who": "Tony Montero Canete",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "84x29j": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "v9ybs7": {
+  "p": 879,
+  "who": "Javier Corrochano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "8c4dxr": {
+  "p": 273,
+  "who": "Fahd AfwAllah",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "8t7w8b": {
+  "p": 893,
+  "who": "Javier Corrochano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pbvw23": {
+  "p": 1159,
+  "who": "Joaquim Manji-Jung",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "2fjndm": {
+  "p": 902,
+  "who": "Jugosky",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xxghre": {
+  "p": 56,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "eju5g9": {
+  "p": 246,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "u7p0by": {
+  "p": 1147,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fubkdc": {
+  "p": 1102,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "w6qyw5": {
+  "p": 1050,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "iv7zuy": {
+  "p": 724,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "a2egv5": {
+  "p": 773,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "iokxi6": {
+  "p": 484,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pvijxv": {
+  "p": 439,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "uhjxux": {
+  "p": 1107,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "rssm49": {
+  "p": 233,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "chs297": {
+  "p": 10,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wxbj5j": {
+  "p": 1184,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "yb8xn7": {
+  "p": 432,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "pkce3d": {
+  "p": 879,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9hjrsc": {
+  "p": 731,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "sfuhwg": {
+  "p": 792,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qnfr76": {
+  "p": 475,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rmgshz": {
+  "p": 1109,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zq43rj": {
+  "p": 112,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "g5n4nn": {
+  "p": 261,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "adaepp": {
+  "p": 539,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9b5ft3": {
+  "p": 400,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8a2wcj": {
+  "p": 644,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "2ndn44": {
+  "p": 950,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "shah9f": {
+  "p": 404,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vxzmxe": {
+  "p": 1183,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7e7ntv": {
+  "p": 820,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "tj2g3e": {
+  "p": 864,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9ghshx": {
+  "p": 555,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "x65jbv": {
+  "p": 1210,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7s3nts": {
+  "p": 699,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "3xjbh9": {
+  "p": 1157,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "8fcjqv": {
+  "p": 1206,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "s7zyxv": {
+  "p": 687,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "u7xcv0": {
+  "p": 88,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vhkiow": {
+  "p": 71,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "y28qkh": {
+  "p": 27,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "908ovm": {
+  "p": 1149,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "l1r7np": {
+  "p": 1138,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8ulyx9": {
+  "p": 1019,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7kdtfy": {
+  "p": 843,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "amuzbw": {
+  "p": 784,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "m24exx": {
+  "p": 678,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kbtu4n": {
+  "p": 435,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vxsyst": {
+  "p": 259,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ooiugx": {
+  "p": 248,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "a9o0zx": {
+  "p": 1161,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7njdcg": {
+  "p": 980,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "tx4ov0": {
+  "p": 884,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "omur3k": {
+  "p": 694,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qk8p39": {
+  "p": 673,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rbgq1z": {
+  "p": 581,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ifshj6": {
+  "p": 436,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "6w7p9z": {
+  "p": 380,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vdn17x": {
+  "p": 296,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vqs4sv": {
+  "p": 287,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "sl741x": {
+  "p": 126,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sx4m23": {
+  "p": 964,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "d7e434": {
+  "p": 841,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "c421j9": {
+  "p": 186,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "a8lnxl": {
+  "p": 136,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "92txrz": {
+  "p": 1010,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "g8odx0": {
+  "p": 947,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
  }
 }
