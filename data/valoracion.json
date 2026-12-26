@@ -12246,5 +12246,485 @@
   "why": "",
   "on": "2026-12-26",
   "v": "PARTIAL/VERIFIED"
+ },
+ "za2qxm": {
+  "p": 558,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "e4886h": {
+  "p": 811,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "m9xk42": {
+  "p": 1104,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bx9bt3": {
+  "p": 778,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "b5gfed": {
+  "p": 667,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "tu533c": {
+  "p": 62,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "dz8twe": {
+  "p": 1110,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bpcbu9": {
+  "p": 10,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "k5bhk6": {
+  "p": 933,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "99j23n": {
+  "p": 675,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fq88jj": {
+  "p": 411,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "Coincide con un resultado ya publicado",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "d9zmhs": {
+  "p": 411,
+  "who": "thealex9817",
+  "o": "reenvio",
+  "why": "Sustituida por fq88jj",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "r83cbj": {
+  "p": 1004,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "s2nntu": {
+  "p": 452,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "Dentro de una tabla anterior",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "at3h5s": {
+  "p": 1074,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ggyag5": {
+  "p": 879,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "44m7gf": {
+  "p": 683,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "Dentro de trabajo anterior",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pgvp8e": {
+  "p": 445,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "h3bawf": {
+  "p": 811,
+  "who": "Max Friedman",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "f5chix": {
+  "p": 287,
+  "who": "Fernando Nieto Lobato",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zzsbk4": {
+  "p": 332,
+  "who": "anonymous",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "guqk4z": {
+  "p": 749,
+  "who": "Juan Sebastian Prieto",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9q22xj": {
+  "p": 158,
+  "who": "Juan Sebastian Prieto",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "steybz": {
+  "p": 431,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El teorema y su prueba son de OpenAI; añade una clasificación",
+  "on": "2026-12-26",
+  "v": "SOLVED/VERIFIED"
+ },
+ "wtqv89": {
+  "p": 970,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "Las cotas son de OpenAI y Rahil Banthia",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bvfzdb": {
+  "p": 3,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El teorema y su prueba son de OpenAI; añade un corolario",
+  "on": "2026-12-26",
+  "v": "SOLVED/VERIFIED"
+ },
+ "djf6rx": {
+  "p": 408,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Los resultados son de Plasma AI (Jacob Parish); añade dos corolarios",
+  "on": "2026-12-26",
+  "v": "SOLVED/VERIFIED"
+ },
+ "r7unmu": {
+  "p": 172,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El teorema es de OpenAI y la formalización de Yao Xu",
+  "on": "2026-12-26",
+  "v": "SOLVED/VERIFIED"
+ },
+ "wfenq7": {
+  "p": 1032,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La respuesta y su formalización son de Ethan Yang; añade un corolario",
+  "on": "2026-12-26",
+  "v": "SOLVED/VERIFIED"
+ },
+ "jnef9s": {
+  "p": 65,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "uwj4d7": {
+  "p": 338,
+  "who": "Javi Lopez",
+  "o": "gris",
+  "why": "Resultados nuevos en Lean sobre la parte (iii); la revisión no la da por cerrada",
+  "on": "2026-12-26",
+  "v": "SOLVED/VERIFIED"
+ },
+ "saez4s": {
+  "p": 1176,
+  "who": "Juan Rusakiewicz Serna @jrusakie",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "SOLVED/VERIFIED"
+ },
+ "ptlge4": {
+  "p": 278,
+  "who": "Juan Rusakiewicz Serrano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "3zgivf": {
+  "p": 441,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mxlhe5": {
+  "p": 438,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "z0kd85": {
+  "p": 256,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xymeq4": {
+  "p": 731,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xj8fi4": {
+  "p": 727,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "lttw2o": {
+  "p": 415,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "gb7cot": {
+  "p": 423,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Ya había publicada una lista mucho más larga",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sbn56t": {
+  "p": 417,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores principales ya estaban publicados",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "x3r5u4": {
+  "p": 967,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7br4zl": {
+  "p": 51,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "dg2ial": {
+  "p": 33,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores no son nuevos",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "as28oe": {
+  "p": 357,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Ya había publicada una cota mejor",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nbvxdh": {
+  "p": 854,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9bct35": {
+  "p": 28,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "cs9x6z": {
+  "p": 84,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vogoqm": {
+  "p": 1097,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "347pri": {
+  "p": 1155,
+  "who": "Aleznox",
+  "o": "conocido",
+  "why": "Ya era público",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "5345l4": {
+  "p": 1109,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ziuqxy": {
+  "p": 714,
+  "who": "Aleznox",
+  "o": "conocido",
+  "why": "Ya era público",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "1gfe7y": {
+  "p": 563,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kisbz5": {
+  "p": 129,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "wnkpal": {
+  "p": 376,
+  "who": "Aleznox",
+  "o": "conocido",
+  "why": "El mismo número se envió un día antes",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "t8lckv": {
+  "p": 156,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pnvco3": {
+  "p": 32,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ybqt8l": {
+  "p": 82,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mp69gl": {
+  "p": 860,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "p0dywf": {
+  "p": 856,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
  }
 }
