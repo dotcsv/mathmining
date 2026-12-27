@@ -18610,10 +18610,10 @@
  "ernzv8": {
   "p": 99,
   "who": "Javi Lopez",
-  "o": "conocido",
+  "o": "repetida",
   "why": "La prueba en Lean es de Hunter Clinton",
   "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "q45r2n": {
   "p": 201,
@@ -18701,7 +18701,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "nhz3f4": {
   "p": 167,
@@ -19390,5 +19390,141 @@
   "why": "",
   "on": "2026-12-27",
   "v": "SOLVED/PARTIAL"
+ },
+ "57zd4j": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "zji5z8": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "g3c2n6": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "r05jsv": {
+  "p": 128,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "2sbnzb": {
+  "p": 159,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "b9d16o": {
+  "p": 167,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nnadat": {
+  "p": 585,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4wlk1y": {
+  "p": 1039,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "irjpt6": {
+  "p": 563,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "1o9x02": {
+  "p": 706,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9954ha": {
+  "p": 589,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ejbaau": {
+  "p": 100,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "iwr0r2": {
+  "p": 545,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "r1dk7p": {
+  "p": 661,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "z95j9r": {
+  "p": 28,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "jxes3n": {
+  "p": 470,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "gz95y4": {
+  "p": 142,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  }
 }
