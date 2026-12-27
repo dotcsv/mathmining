@@ -18594,18 +18594,18 @@
  "dx95d6": {
   "p": 1132,
   "who": "Javi Lopez",
-  "o": "conocido",
+  "o": "repetida",
   "why": "Los teoremas son de Plasma AI y Qiyuan Gu; añade versiones para varias sucesiones",
   "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "j5uk98": {
   "p": 524,
   "who": "Javi Lopez",
-  "o": "conocido",
-  "why": "El teorema y su prueba en Lean son de otros autores; añade un corolario corto",
+  "o": "repetida",
+  "why": "El teorema es de Salem, Zygmund, Letwin y Sawhney, y la prueba en Lean de Sigurd Høystad",
   "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "ernzv8": {
   "p": 99,
@@ -18862,5 +18862,141 @@
   "why": "",
   "on": "2026-12-27",
   "v": "PARTIAL/PARTIAL"
+ },
+ "9knuwb": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "6kcjy4": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "k18bfy": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ii8y4g": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "hwy4pu": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vs8ywc": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "qctkvu": {
+  "p": 662,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vg5f8d": {
+  "p": 85,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "p8clp0": {
+  "p": 544,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "eeam0i": {
+  "p": 739,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rqdrfe": {
+  "p": 1131,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "lz6jgt": {
+  "p": 712,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "gpo3t9": {
+  "p": 942,
+  "who": "jartox11",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ai2a4g": {
+  "p": 839,
+  "who": "Víctor Muñoz",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "lhuvef": {
+  "p": 41,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "a3l8bb": {
+  "p": 77,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "chqjtf": {
+  "p": 564,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  }
 }
