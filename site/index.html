@@ -4578,7 +4578,7 @@ const raceInit=again=>{const gen=raceInit.g=(raceInit.g||0)+1;const el=$('rbars'
  const play=()=>{if(cur>=LAST){cur=0;draw(0,true)}playing=true;bt.innerHTML=IC.pause;bt.setAttribute('aria-label','Pausar');kick()};
  bt.addEventListener('click',()=>playing?halt():play());rg.addEventListener('input',()=>{halt();set(+rg.value)});draw(cur,true);halt();
  if('ResizeObserver'in window)new ResizeObserver(()=>{if(!raf)draw(cur,true)}).observe(el);
- if(!reduce&&'IntersectionObserver'in window){const io=new IntersectionObserver(en=>{if(en[0].isIntersecting){io.disconnect();play()}},{threshold:.6});io.observe(el)}}};raceInit();
+ if(!reduce&&'IntersectionObserver'in window){const io=new IntersectionObserver(en=>{if(en[0].isIntersecting){io.disconnect();play()}},{threshold:.6});io.observe(el)}}};raceInit();window.__reRace=()=>raceInit(true);
 
 // «La mina» in the menu goes to the very top of the page
 {const a=document.querySelector('nav a[href="#mina"]');if(a)a.addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:reduce?'auto':'smooth'});try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}})}
@@ -4921,7 +4921,7 @@ renderTable();
   sackScene();if(!reduce){sackScene.seek(0);setTimeout(()=>{if(!mg.hidden&&box.classList.contains('on'))sackScene()},1650)}const rz=()=>{if(mg.hidden||!box.classList.contains('on'))removeEventListener('resize',rz);else sackScene()};addEventListener('resize',rz);};
  // the migration itself, on the page: the surplus in front of the miner, on the page itself: the surplus
  // rubies blow up in the tunnels, every score runs to its new value, and then the whole page is drawn again.
- const redraw=()=>{goSC2();sackCard();buildScene(true);intro0=performance.now()-1e6;renderTable();renderKpis();for(const f of ['__reFinds','__reTas','__reAb'])try{window[f]()}catch(_){}try{raceInit(true)}catch(_){}again()};
+ const redraw=()=>{goSC2();sackCard();buildScene(true);intro0=performance.now()-1e6;renderTable();renderKpis();for(const f of ['__reFinds','__reTas','__reAb'])try{window[f]()}catch(_){}try{window.__reRace()}catch(e){console.error(e)}again()};
  const live=()=>{scrollTo(0,0);if(reduce){redraw();toast();return}
   // where everything ends up: the mine is built once under the new scoring with the miners in the rows they have now (a miner
   // who drops out of the mine gives the row to one who comes in), the place of every gem is noted, and the old mine is put back
