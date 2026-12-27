@@ -1104,7 +1104,7 @@ const $=i=>document.getElementById(i);
 // live:false keeps the notice off the public site (preview with ?aviso or #aviso); at = ISO time the change takes effect.
 // test:true makes every preview (artifact, local) behave as if that time had already passed.
 // Until a visitor accepts the notice the page still shows the old scoring; accepting it after `at` migrates the page.
-const NOTICE={id:'reval-esm-30',live:true,test:false,at:'2026-12-28T01:00:00Z',bar:7}; // bar: days the strip over the menu stays up after `at`
+const NOTICE={id:'reval-esm-30',live:true,test:false,at:'2026-12-27T00:38:00Z',bar:7}; // bar: days the strip over the menu stays up after `at`
 const NPUB=location.protocol==='https:'&&!/claude|anthropic/.test(location.hostname),NFORCE=/[?#&]aviso\b/.test(location.search+location.hash),NAT=NOTICE.at?Date.parse(NOTICE.at):!NPUB&&NOTICE.test?0:Infinity;
 let NSEEN=false,NJUST=false;try{NSEEN=localStorage.getItem('mm-aviso')===NOTICE.id}catch(_){}if(window.name.indexOf('mm-aviso:'+NOTICE.id)===0){NSEEN=true;NJUST=/:just$/.test(window.name);window.name='mm-aviso:'+NOTICE.id}
 try{if(sessionStorage.getItem('mm-aviso-just')){NJUST=true;sessionStorage.removeItem('mm-aviso-just')}}catch(_){}
