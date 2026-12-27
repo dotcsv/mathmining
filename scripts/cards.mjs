@@ -22,37 +22,53 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 export function readPage(html) {
   const grab = (re, what) => { const m = html.match(re); if (!m) throw new Error('No se encontró en la página: ' + what); return m[0]; };
   const code = [
-    grab(/const PRIZE=\{.*?\};/, 'PRIZE'), grab(/const RAW=`[^`]*`;/, 'RAW'), grab(/const TODAY='[^']*';/, 'TODAY'),
-    grab(/const GEMS=\{[\s\S]*?\n\};/, 'GEMS'), grab(/const ORDER=\[.*?\];/, 'ORDER'), grab(/const val=.*?;/, 'val'),
+    grab(/const PRIZE=\{.*?\};/, 'PRIZE'), (html.match(/const BOARD=\{.*\};/) || ['const BOARD={prize:{}};'])[0], (html.match(/const BAG=\[[^\]]*\]/) || ['const BAG=[1e9,0]'])[0] + ';', (html.match(/const NOTICE=\{.*?\};/) || ['const NOTICE={};'])[0], grab(/const RAW=`[^`]*`;/, 'RAW'), grab(/const TODAY='[^']*';/, 'TODAY'),
+    grab(/const GEMS=\{[\s\S]*?\n\};/, 'GEMS'), grab(/const ORDER=\[.*?\];/, 'ORDER'), (html.match(/const RSCALE=[^\n]*\n/) || [''])[0], grab(/const val=.*?;/, 'val'),
     grab(/function gemOf\([\s\S]*?\n\}/, 'gemOf'), grab(/const ALIAS=\{.*?\};/, 'ALIAS'), grab(/const norm=.*\n/, 'norm'),
     grab(/const slugOf=.*\n/, 'slugOf'), grab(/const hash=.*\n/, 'hash'), grab(/const CREWS=\{.*\n/, 'CREWS'), (html.match(/const NOORIG=\{[^\n]*\};/) || ['const NOORIG={};'])[0],
   ].join('\n');
-  const { PRIZE, RAW, TODAY, GEMS, ORDER, val, gemOf, norm, slugOf, hash, CREWS, NOORIG } =
-    new Function(code + '\nreturn {PRIZE,RAW,TODAY,GEMS,ORDER,val,gemOf,norm,slugOf,hash,CREWS,NOORIG};')();
+  // la puntuación nueva entra sola a la hora del aviso (NOTICE.at): `val` la mira en globalThis.__sc2, igual que en la página
+  const { BOARD, BAG, NOTICE, RSCALE, PRIZE, RAW, TODAY, GEMS, ORDER, val, gemOf, norm, slugOf, hash, CREWS, NOORIG } =
+    new Function(code + '\nreturn {BOARD,BAG,NOTICE,RSCALE:typeof RSCALE==="undefined"?null:RSCALE,PRIZE,RAW,TODAY,GEMS,ORDER,val,gemOf,norm,slugOf,hash,CREWS,NOORIG};')();
   const SUBS = RAW.trim().split('\n').map(l => { const [id, p, d, who, claim, ver] = l.split('|'); return { id, p: +p, d, who: norm(who), g: (g => NOORIG[id] == null ? g : g === 'rub' ? 'car' : g === 'dia' || g === 'esm' ? 'tar' : g)(gemOf(claim, ver, +p)) }; });
   // quien publica primero la solución se la queda; lo que llega después es escombro
   const FIRST = {};
   for (const s of SUBS) if ((s.g === 'dia' || s.g === 'esm') && (!FIRST[s.p] || s.d < FIRST[s.p])) FIRST[s.p] = s.d;
   for (const s of SUBS) s.e = (s.g === 'dia' || s.g === 'rub' || s.g === 'esm') && FIRST[s.p] && s.d > FIRST[s.p] ? 'tar' : s.g;
+  const SC2 = !!(NOTICE.live && NOTICE.at && RSCALE && Date.now() >= Date.parse(NOTICE.at));
+  globalThis.__sc2 = SC2;
+  // el saco: solo puntúan las gemas más valiosas de cada minero; los rubíes que no caben quedan fuera (como RUBX en la página)
+  if (SC2) {
+    const M = {}, F = RSCALE[1].flatMap(([v, n]) => Array(n).fill(v)), prize = p => PRIZE[p] || BOARD.prize[p] ? 1.5 : 1;
+    for (const s of SUBS) { const q = M[s.who] ??= { sol: new Set(), r: [] }; if (s.e === 'dia' || s.e === 'esm') q.sol.add(s.p); else if (s.e === 'rub') q.r.push(s); }
+    for (const q of Object.values(M)) {
+      const k = {}, L = q.r.filter(s => !q.sol.has(s.p)).sort((a, b) => a.d.localeCompare(b.d));
+      for (const s of L) s.v = (F[(k[s.p] = (k[s.p] || 0) + 1) - 1] || 0) * prize(s.p);
+      L.sort((a, b) => b.v - a.v || a.d.localeCompare(b.d));
+      for (const s of L.slice(Math.max(0, BAG[0] + BAG[1] * q.sol.size))) s.x = true;
+    }
+  }
   const m = new Map();
   for (const s of SUBS) {
     if (s.who === 'Anónimo') continue;
-    let r = m.get(s.who); if (!r) m.set(s.who, r = { who: s.who, subs: 0, best: {}, nr: {} });
-    r.subs++; if (s.e === 'rub') r.nr[s.p] = (r.nr[s.p] || 0) + 1;
+    let r = m.get(s.who); if (!r) m.set(s.who, r = { who: s.who, subs: 0, best: {}, nr: {}, seen: new Set(), rt: 0 });
+    r.subs++; r.seen.add(s.p); if (s.e === 'rub') r.rt++;
+    if (s.x) continue;
+    if (s.e === 'rub') r.nr[s.p] = (r.nr[s.p] || 0) + 1;
     const b = r.best[s.p]; if (!b || ORDER.indexOf(s.e) < ORDER.indexOf(b)) r.best[s.p] = s.e;
   }
   const board = [...m.values()].map(r => {
     const cnt = {}; let pts = 0;
     for (const [p, g] of Object.entries(r.best)) { cnt[g] = (cnt[g] || 0) + (g === 'rub' ? r.nr[p] || 1 : 1); pts += val(g, p, r.nr[p]); }
-    return { ...r, cnt, pts: Math.round(pts * 100) / 100, probs: Object.keys(r.best).length };
+    return { ...r, cnt, pts: Math.round(pts * 100) / 100, probs: r.seen.size };
   });
   const solved = r => (r.cnt.dia || 0) + (r.cnt.esm || 0);
-  board.sort((a, b) => b.pts - a.pts || solved(b) - solved(a) || a.subs - b.subs || a.who.localeCompare(b.who));
+  board.sort((a, b) => b.pts - a.pts || solved(b) - solved(a) || (SC2 ? b.rt - a.rt : 0) || a.subs - b.subs || a.who.localeCompare(b.who));
   board.forEach((r, i) => r.rank = i + 1);
   // mismos identificadores de URL que la página
   const slugs = {}, taken = {};
   for (const w of [...new Set(SUBS.map(s => s.who))].filter(w => w !== 'Anónimo').sort()) { let k = slugOf(w), i = 2; while (taken[k]) k = slugOf(w) + '-' + i++; taken[k] = w; slugs[w] = k; }
-  return { board, slugs, GEMS, ORDER, hash, CREWS, total: SUBS.length, today: TODAY, solvedAll: Object.keys(FIRST).length };
+  return { SC2, NOTICE, board, slugs, GEMS, ORDER, hash, CREWS, total: SUBS.length, today: TODAY, solvedAll: Object.keys(FIRST).length };
 }
 
 const fp = v => String(Math.round(v * 100) / 100).replace('.', ',');
@@ -99,8 +115,11 @@ async function shots(page, out, D, base) {
   const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright-core');
   const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, args: ['--no-sandbox'] } : { channel: 'chrome', args: ['--no-sandbox'] });
   try {
+    // las fotos se sacan como alguien que ya aceptó el aviso: así no lo tapan y llevan la puntuación en vigor
+    const seen = tab => tab.addInitScript(id => { try { localStorage.setItem('mm-aviso', id); } catch {} window.name = 'mm-aviso:' + id; }, D.NOTICE.id || '');
     const open = async (width, height, deviceScaleFactor) => {
       const tab = await browser.newPage({ viewport: { width, height }, deviceScaleFactor });
+      await seen(tab);
       await tab.goto(pathToFileURL(realpathSync(page)).href);
       await tab.waitForFunction(() => typeof window.__card === 'function');
       await tab.evaluate(() => document.fonts.ready);
@@ -116,6 +135,7 @@ async function shots(page, out, D, base) {
     for (const r of D.board) await shoot(D.slugs[r.who], join(out, 'm', D.slugs[r.who], 'og.png'));
     // el yacimiento con cada filtro: la imagen la dibuja la propia página (la misma que enseña «Compartir»)
     const tab = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+    await seen(tab);
     await tab.goto(pathToFileURL(realpathSync(page)).href);
     await tab.waitForFunction(() => typeof window.__lodeCanvas === 'function' && typeof window.__lodeSet === 'function');
     await tab.evaluate(() => document.fonts.ready);
