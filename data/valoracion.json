@@ -19230,5 +19230,165 @@
   "why": "",
   "on": "2026-12-27",
   "v": "PARTIAL/VERIFIED"
+ },
+ "fcgwtx": {
+  "p": 973,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La respuesta es de Luo, Yang y Zhu, y la prueba en Lean de Linmiao Xu",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "3qqmz3": {
+  "p": 145,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La deducción es de Granville, la prueba de abc de OpenAI y el desarrollo en Lean de dumbjack",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "ycsb65": {
+  "p": 886,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La prueba en Lean es de Max Guillabert, sobre un resultado de OpenAI",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "h72qze": {
+  "p": 885,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La prueba en Lean es de Max Guillabert, sobre un resultado de OpenAI",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "p9pjva": {
+  "p": 324,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La prueba en Lean es de Max Guillabert, sobre un resultado de OpenAI",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "ufbhx2": {
+  "p": 1111,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La refutación es de Liu y Meng, y la prueba en Lean de Tokengrinder",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "bhttma": {
+  "p": 689,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "La prueba es de Chojecki y su versión en Lean de Linmiao Xu",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "6sef29": {
+  "p": 550,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "La prueba en Lean es de Eric Li",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "p2ucac": {
+  "p": 522,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "La prueba en Lean es de Sebastien Kawada",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "q711e3": {
+  "p": 7,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los 200 valores ya eran públicos tres días antes",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "jzso1a": {
+  "p": 711,
+  "who": "Ignacio Rosales",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bilfa7": {
+  "p": 982,
+  "who": "David Ricardo Méndez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "lyls7l": {
+  "p": 470,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "on7go6": {
+  "p": 89,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "m3ng8y": {
+  "p": 104,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "obzfnc": {
+  "p": 661,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "q00a4e": {
+  "p": 20,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "a67x9t": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "cq112c": {
+  "p": 273,
+  "who": "Sergio Pérez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "fpe3zm": {
+  "p": 332,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
  }
 }
