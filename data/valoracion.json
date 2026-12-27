@@ -1196,8 +1196,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "v7aby8": {
   "p": 811,
@@ -2220,8 +2220,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "7642q4": {
   "p": 62,
@@ -10212,8 +10212,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "wggs4t": {
   "p": 468,
@@ -12532,8 +12532,8 @@
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-26",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "z0kd85": {
   "p": 256,
@@ -12620,8 +12620,8 @@
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-26",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "9bct35": {
   "p": 28,
@@ -15933,7 +15933,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "w97e30": {
   "p": 100,
@@ -17698,10 +17698,10 @@
  "yadsvh": {
   "p": 1110,
   "who": "Javi Lopez",
-  "o": "conocido",
+  "o": "repetida",
   "why": "El resultado y la prueba en Lean son de Ben Cresswell",
   "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "pfmkv4": {
   "p": 939,
@@ -17714,18 +17714,18 @@
  "vgzu8u": {
   "p": 602,
   "who": "Javi Lopez",
-  "o": "conocido",
+  "o": "repetida",
   "why": "La solución y su prueba en Lean son de Left to Solve",
   "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "33v6sg": {
   "p": 713,
   "who": "Javi Lopez",
-  "o": "conocido",
+  "o": "repetida",
   "why": "Las refutaciones son de Epoch AI y de Kang, Wang y Zhao",
   "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "vz66sz": {
   "p": 862,
@@ -19325,7 +19325,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "lyls7l": {
   "p": 470,
@@ -19630,5 +19630,69 @@
   "why": "",
   "on": "2026-12-27",
   "v": "PARTIAL/PARTIAL"
+ },
+ "w02s76": {
+  "p": 87,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "7a2i1b": {
+  "p": 1157,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "654uel": {
+  "p": 558,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "gy6sas": {
+  "p": 32,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "chvrag": {
+  "p": 712,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "kkztr3": {
+  "p": 719,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "29xp6a": {
+  "p": 719,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wndbpu": {
+  "p": 910,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
  }
 }

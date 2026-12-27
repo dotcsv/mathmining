@@ -118,6 +118,8 @@ export async function scrape({ log = () => {} } = {}) {
     log(`${Math.min(i + 19, nProblems)}/${nProblems} problemas · ${seen.size} entregas`);
   }
   if (!seen.size) throw new Error('No se encontraron entregas: ¿ha cambiado el HTML de la web?');
+  // Una entrega conocida que no aparece en la pasada solo se retira si su página ya no existe (404).
+  for (const row of prev?.rows || []) { const id = row.split('|')[0]; if (!seen.has(id) && await get('/submission/' + id)) { add(await get('/problem/' + row.split('|')[1])); if (!seen.has(id)) seen.set(id, row); } }
   // Nunca se pierde lo ya conocido si una pasada sale incompleta.
   if (prev && seen.size < prev.rows.length * 0.9) throw new Error(`Solo ${seen.size} entregas frente a ${prev.rows.length} anteriores: se descarta esta pasada.`);
 
