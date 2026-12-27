@@ -18190,5 +18190,389 @@
   "why": "",
   "on": "2026-12-27",
   "v": "PARTIAL/VERIFIED"
+ },
+ "gtpfsr": {
+  "p": 646,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "La tabla de valores mínimos ya estaba en la OEIS",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "k0ubve": {
+  "p": 309,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "El valor exacto ya estaba en la OEIS",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nfehyz": {
+  "p": 201,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zmwgpg": {
+  "p": 472,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wfc68m": {
+  "p": 455,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "gpzkdw": {
+  "p": 1181,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "pmm4gu": {
+  "p": 826,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "gn82aa": {
+  "p": 468,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "u53v3f": {
+  "p": 866,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "s9swvg": {
+  "p": 886,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9w9n5h": {
+  "p": 1138,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "hvdgs3": {
+  "p": 1149,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wbcg82": {
+  "p": 663,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ffzbs6": {
+  "p": 673,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "6azswy": {
+  "p": 824,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5az5yb": {
+  "p": 312,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "gxycc7": {
+  "p": 380,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "qtfw2z": {
+  "p": 410,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zpsnrn": {
+  "p": 453,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mz53hr": {
+  "p": 694,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "h7rpwk": {
+  "p": 980,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kk85ac": {
+  "p": 263,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "x62hg3": {
+  "p": 312,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rfr83v": {
+  "p": 935,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "rwfj2f": {
+  "p": 820,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "43x2xj": {
+  "p": 964,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "3enbc6": {
+  "p": 322,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "yk7t8h": {
+  "p": 971,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "74hwh4": {
+  "p": 479,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vh8hmx": {
+  "p": 922,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "x7o9wd": {
+  "p": 666,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "otjg56": {
+  "p": 622,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9p6530": {
+  "p": 459,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vk76hj": {
+  "p": 387,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mmu9t3": {
+  "p": 184,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "6v78q2": {
+  "p": 182,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8kia4y": {
+  "p": 127,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "eywhfe": {
+  "p": 1080,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hm8xxx": {
+  "p": 1072,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vfqbf6": {
+  "p": 1060,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "s9382j": {
+  "p": 820,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "2sgm4x": {
+  "p": 420,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "s6xjur": {
+  "p": 404,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "k4n7h3": {
+  "p": 1157,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ggm9zv": {
+  "p": 879,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pq2cnh": {
+  "p": 432,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ed28r8": {
+  "p": 307,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "krn9vh": {
+  "p": 238,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
  }
 }
