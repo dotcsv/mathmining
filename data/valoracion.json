@@ -17646,5 +17646,549 @@
   "why": "",
   "on": "2026-12-27",
   "v": "PARTIAL/VERIFIED"
+ },
+ "xv97hj": {
+  "p": 944,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El resultado es de Kruer, Kohlmeyer, Skottová y Steiner, y la prueba en Lean de Mira Leung",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "epvpnf": {
+  "p": 996,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La respuesta es de Boon Suan Ho y la prueba en Lean de Mira Leung",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "xwjwjy": {
+  "p": 642,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El resultado y su prueba en Lean son de Shubham Milind Phal y Gemini",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "hqyhw2": {
+  "p": 640,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El resultado y su prueba en Lean son de Shubham Milind Phal y Gemini",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "9w2hvb": {
+  "p": 1117,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El resultado y su formalización son de Yunpeng Li",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "ddtgry": {
+  "p": 267,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "El teorema y su prueba en Lean son de Colin Snyder; añade una extensión corta",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "yadsvh": {
+  "p": 1110,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "El resultado y la prueba en Lean son de Ben Cresswell",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "pfmkv4": {
+  "p": 939,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "El caso r = 4 es de OpenAI y el censo de r = 5 ya se conocía",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "vgzu8u": {
+  "p": 602,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "La solución y su prueba en Lean son de Left to Solve",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "33v6sg": {
+  "p": 713,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "Las refutaciones son de Epoch AI y de Kang, Wang y Zhao",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "vz66sz": {
+  "p": 862,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en la OEIS hasta n = 100",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8rscxt": {
+  "p": 861,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los 60 valores ya estaban en la OEIS",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rmgaia": {
+  "p": 567,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya están en tablas publicadas",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "b8eft9": {
+  "p": 161,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en una entrega anterior de otro minero",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kpjy2f": {
+  "p": 778,
+  "who": "DerFredy",
+  "o": "conocido",
+  "why": "Los valores ya estaban publicados",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8y55md": {
+  "p": 1095,
+  "who": "DerFredy",
+  "o": "conocido",
+  "why": "Los 29 valores ya estaban en la OEIS",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ehqj82": {
+  "p": 470,
+  "who": "DerFredy",
+  "o": "conocido",
+  "why": "Comprueba un criterio ya enunciado y demostrado",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7g12r4": {
+  "p": 241,
+  "who": "David Balsa",
+  "o": "reenvio",
+  "why": "Sustituida por 5jbdd0, del mismo minero y el mismo día",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nfk5a8": {
+  "p": 572,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "6iqfuf": {
+  "p": 707,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "a5h6f6": {
+  "p": 777,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "yydmb5": {
+  "p": 356,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ooq1i0": {
+  "p": 858,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "v3lftk": {
+  "p": 1064,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "gzt4i6": {
+  "p": 979,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vllw9u": {
+  "p": 542,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "aecibg": {
+  "p": 537,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ptwk2y": {
+  "p": 493,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "13rtww": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "cpp664": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5jbdd0": {
+  "p": 241,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "1k0r57": {
+  "p": 1191,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "09e9n5": {
+  "p": 661,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "17ilam": {
+  "p": 159,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "80b3eo": {
+  "p": 28,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "czcwdi": {
+  "p": 1135,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "jjhy45": {
+  "p": 1022,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "h986le": {
+  "p": 1009,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "j7x95o": {
+  "p": 208,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sy5d01": {
+  "p": 413,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "egxc5w": {
+  "p": 222,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fk1e40": {
+  "p": 452,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "civ92i": {
+  "p": 236,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "c26x7u": {
+  "p": 1004,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "oisrf8": {
+  "p": 238,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "dw9s3a": {
+  "p": 852,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4m3fvl": {
+  "p": 687,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xhnwgr": {
+  "p": 201,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "tzjwn7": {
+  "p": 864,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8h7a5x": {
+  "p": 295,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xg2bwi": {
+  "p": 1191,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "k7o4x8": {
+  "p": 1109,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vbwuhy": {
+  "p": 644,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hfkn5x": {
+  "p": 1100,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "e23bkb": {
+  "p": 1100,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7x6emf": {
+  "p": 1100,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ymqpjk": {
+  "p": 425,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "xantwq": {
+  "p": 1059,
+  "who": "DerFredy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bhu5ne": {
+  "p": 1107,
+  "who": "DerFredy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "2k734b": {
+  "p": 938,
+  "who": "DerFredy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "aw2ehd": {
+  "p": 1108,
+  "who": "DerFredy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4j2el9": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "qbyy9r": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "d1sj9p": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "10htfc": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5rkz6d": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "j1ijkv": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4ulfvs": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  }
 }
