@@ -16870,5 +16870,781 @@
   "why": "Sustituida por euse3s, del mismo minero y el mismo día",
   "on": "2026-12-27",
   "v": "PARTIAL/PARTIAL"
+ },
+ "9sue44": {
+  "p": 3,
+  "who": "jartox11",
+  "o": "repetida",
+  "why": "El teorema y su prueba en Lean son de OpenAI; es una comprobación independiente",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "4fzqdr": {
+  "p": 202,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en la OEIS desde octubre de 2025",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hh8kjf": {
+  "p": 744,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya se deducen de la literatura",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "i8cwbb": {
+  "p": 76,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Recalcula valores publicados en 2001",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "x7tyfy": {
+  "p": 313,
+  "who": "Javier Corrochano",
+  "o": "conocido",
+  "why": "Pasa a Lean matemáticas en su mayoría ya conocidas",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "8794sr": {
+  "p": 589,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4dsd3b": {
+  "p": 19,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "gv8qxp": {
+  "p": 628,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vbeqsw": {
+  "p": 167,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "x94yf8": {
+  "p": 902,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "d4wtpp": {
+  "p": 1107,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "z6vxas": {
+  "p": 1100,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fuhw64": {
+  "p": 376,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9njcyk": {
+  "p": 423,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "kq8qwr": {
+  "p": 425,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "u9un8r": {
+  "p": 979,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "63ajqh": {
+  "p": 461,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5an3mb": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wjbtw6": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "nfja4q": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "tsbafc": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "duaczd": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "dbcrmv": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "joz06t": {
+  "p": 552,
+  "who": "Bob Stolzberg",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "8wf9tr": {
+  "p": 475,
+  "who": "Bob Stolzberg",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "dqex6h": {
+  "p": 1205,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "e1ittz": {
+  "p": 851,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "3u1hwx": {
+  "p": 123,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "cewz7f": {
+  "p": 121,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "f6l65u": {
+  "p": 1129,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ogz7ng": {
+  "p": 983,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "1w828q": {
+  "p": 895,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zmc93j": {
+  "p": 798,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "a9ablg": {
+  "p": 703,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "492ezo": {
+  "p": 469,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "voja22": {
+  "p": 443,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hqt2g7": {
+  "p": 363,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rz4owt": {
+  "p": 875,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ktwvp6": {
+  "p": 838,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pm4wkn": {
+  "p": 454,
+  "who": "jartox11",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "xzfgwp": {
+  "p": 20,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ri69hy": {
+  "p": 458,
+  "who": "Javier Corrochano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mmk6i4": {
+  "p": 345,
+  "who": "Mauricio Leyva",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "68zv85": {
+  "p": 1156,
+  "who": "Mauricio Leyva",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mhkgxe": {
+  "p": 875,
+  "who": "Mauricio Leyva",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "euj61i": {
+  "p": 100,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "80pxh2": {
+  "p": 716,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "d4at4d": {
+  "p": 641,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vomrmg": {
+  "p": 894,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ue8llv": {
+  "p": 179,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "g0lsef": {
+  "p": 191,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sjhjcl": {
+  "p": 833,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qsudim": {
+  "p": 818,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9r6f9e": {
+  "p": 645,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4jpaj8": {
+  "p": 481,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "1ru86y": {
+  "p": 419,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "em8bv4": {
+  "p": 882,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "cuvfsm": {
+  "p": 610,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ggs2f6": {
+  "p": 1188,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nh2bgi": {
+  "p": 1136,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8sikfk": {
+  "p": 1006,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sfxpn9": {
+  "p": 915,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7ftkv1": {
+  "p": 832,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zn4357": {
+  "p": 815,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "awe2fa": {
+  "p": 310,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "h121kx": {
+  "p": 72,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "g13m19": {
+  "p": 58,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mew7hm": {
+  "p": 608,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "gzthce": {
+  "p": 312,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4qekyp": {
+  "p": 863,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "drh8hw": {
+  "p": 109,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "p4fghh": {
+  "p": 8,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kh39la": {
+  "p": 231,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ts3t9x": {
+  "p": 758,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xnnrih": {
+  "p": 619,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ab8eye": {
+  "p": 1214,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "lthp5n": {
+  "p": 1091,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "og1w6e": {
+  "p": 59,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "1r9mi3": {
+  "p": 53,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "h784wm": {
+  "p": 79,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "m5t0k1": {
+  "p": 55,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "db8own": {
+  "p": 846,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rugwtb": {
+  "p": 271,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "xhnajf": {
+  "p": 1061,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5jgkmp": {
+  "p": 689,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zuq76p": {
+  "p": 7,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "exzh01": {
+  "p": 552,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kap5h2": {
+  "p": 596,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "jbpjxs": {
+  "p": 23,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "v88rgr": {
+  "p": 1088,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fadhkf": {
+  "p": 382,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "cypduh": {
+  "p": 629,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zhubbp": {
+  "p": 149,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "t9d5jn": {
+  "p": 354,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7mjpvq": {
+  "p": 1175,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kga5uf": {
+  "p": 779,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "3r8kq4": {
+  "p": 1063,
+  "who": "Juan Beltran",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  }
 }
