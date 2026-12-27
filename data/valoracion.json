@@ -2844,8 +2844,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "9qrs9r": {
   "p": 129,
@@ -5044,8 +5044,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "9ue57s": {
   "p": 513,
@@ -5914,10 +5914,10 @@
  "h9c3f2": {
   "p": 653,
   "who": "Javi Lopez",
-  "o": "original",
-  "why": "",
-  "on": "2026-12-24",
-  "v": "SOLVED/PARTIAL"
+  "o": "repetida",
+  "why": "El problema ya estaba respondido por una solución en Lean de septiembre; la revisión la considera un refinamiento, no una primera solución",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
  },
  "4jdnds": {
   "p": 653,
@@ -9084,8 +9084,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "v3v2tm": {
   "p": 1146,
@@ -10539,9 +10539,9 @@
   "p": 412,
   "who": "David Balsa",
   "o": "conocido",
-  "why": "La lista coincide con una tabla de la OEIS de 2015",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "why": "La lista ya está en la OEIS",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "4dudx3": {
   "p": 142,
@@ -10555,9 +10555,9 @@
   "p": 1052,
   "who": "David Balsa",
   "o": "conocido",
-  "why": "Ya se había anunciado una cota mucho mayor",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "why": "Ya se había anunciado una cota mucho mayor (10^16)",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "96zn2g": {
   "p": 826,
@@ -10772,8 +10772,8 @@
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "4l51qh": {
   "p": 857,
@@ -10852,8 +10852,8 @@
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "pmsees": {
   "p": 368,
@@ -11076,16 +11076,16 @@
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "ih8z51": {
   "p": 1025,
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "lyd5ku": {
   "p": 1024,
@@ -11116,8 +11116,8 @@
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "dmkts2": {
   "p": 950,
@@ -11268,8 +11268,8 @@
   "who": "Josep Tormo Costa",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "74dage": {
   "p": 902,
@@ -11780,8 +11780,8 @@
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "xf1n1y": {
   "p": 400,
@@ -11796,8 +11796,8 @@
   "who": "David Balsa",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "m44fxt": {
   "p": 385,
@@ -12236,8 +12236,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-26",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "zchxfg": {
   "p": 811,
@@ -13668,8 +13668,8 @@
   "who": "Fernando Moreno Ruiz",
   "o": "original",
   "why": "",
-  "on": "2026-12-26",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "eykr3f": {
   "p": 644,
@@ -13996,8 +13996,8 @@
   "who": "Fernando Moreno Ruiz",
   "o": "original",
   "why": "",
-  "on": "2026-12-26",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
  },
  "h1m1fz": {
   "p": 1186,
@@ -15765,6 +15765,30 @@
   "o": "original",
   "why": "",
   "on": "2026-12-26",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rf42vf": {
+  "p": 644,
+  "who": "Fernando Moreno Ruiz",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "93hp3h": {
+  "p": 719,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "5deb3r": {
+  "p": 719,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
   "v": "PARTIAL/VERIFIED"
  }
 }
