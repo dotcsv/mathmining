@@ -19508,8 +19508,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "jxes3n": {
   "p": 470,
@@ -19548,8 +19548,8 @@
   "who": "Nino Research",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "hr2e9j": {
   "p": 1016,
@@ -19604,16 +19604,16 @@
   "who": "Víctor Muñoz",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "w4ipxu": {
   "p": 1104,
   "who": "Daniel Seijo",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "9e5yel": {
   "p": 850,
@@ -19694,5 +19694,101 @@
   "why": "",
   "on": "2026-12-27",
   "v": "SOLVED/VERIFIED"
+ },
+ "kh7kxb": {
+  "p": 520,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La refutación en Lean es de Sigurd Høystad; añade su paso a todos los modelos",
+  "on": "2026-12-28",
+  "v": "SOLVED/VERIFIED"
+ },
+ "hmsazm": {
+  "p": 1035,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La prueba en Lean es de Howe, Huffman, Kohlmeyer y Kruer; añade dos corolarios",
+  "on": "2026-12-28",
+  "v": "SOLVED/VERIFIED"
+ },
+ "abv4xw": {
+  "p": 654,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Las respuestas son de Aletheia y Wade Davis, y la prueba en Lean de Xiru An; añade un corolario",
+  "on": "2026-12-28",
+  "v": "SOLVED/VERIFIED"
+ },
+ "j4mc6y": {
+  "p": 611,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El resultado es de Cinna Davis con OpenAI Codex y la prueba en Lean de Hong Haomiao; añade un corolario",
+  "on": "2026-12-28",
+  "v": "SOLVED/VERIFIED"
+ },
+ "48g3ue": {
+  "p": 289,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "La prueba es de LEAP (Kung y otros), ya enlazada en Formal Conjectures; añade una cota",
+  "on": "2026-12-28",
+  "v": "SOLVED/PARTIAL"
+ },
+ "ij294b": {
+  "p": 583,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9bkomy": {
+  "p": 662,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "yz1xdb": {
+  "p": 503,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bg8z8f": {
+  "p": 7,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bnz5s8": {
+  "p": 165,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7hyya5": {
+  "p": 1104,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "k8bzij": {
+  "p": 811,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  }
 }
