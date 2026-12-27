@@ -18574,5 +18574,293 @@
   "why": "",
   "on": "2026-12-27",
   "v": "PARTIAL/PARTIAL"
+ },
+ "7f5zrd": {
+  "p": 104,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La prueba en Lean es del proyecto Erdős 104 (cuenta ThVerg)",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "tg3v7g": {
+  "p": 506,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "Las demostraciones son de Cambie, Paliy y Wrona, y la prueba en Lean de Rafał Wrona",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "dx95d6": {
+  "p": 1132,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "Los teoremas son de Plasma AI y Qiyuan Gu; añade versiones para varias sucesiones",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "j5uk98": {
+  "p": 524,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "El teorema y su prueba en Lean son de otros autores; añade un corolario corto",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "ernzv8": {
+  "p": 99,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "La prueba en Lean es de Hunter Clinton",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "q45r2n": {
+  "p": 201,
+  "who": "Nicolas Fernando Martini",
+  "o": "conocido",
+  "why": "Pasa a Lean una reducción clásica",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "xfu6ev": {
+  "p": 153,
+  "who": "Nicolas Fernando Martini",
+  "o": "gris",
+  "why": "Juan Beltran envió antes el mismo valor; aporta dos búsquedas completas",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9ysmk2": {
+  "p": 821,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "El máximo y sus récords ya estaban verificados",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "b8yjf8": {
+  "p": 1060,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "El histograma ya estaba verificado hasta 10^15",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sf27gc": {
+  "p": 943,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "Ya había un cálculo más largo, hasta 10^9",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "47ybdu": {
+  "p": 938,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "Dentro de un rango ya enumerado hasta 10^14",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qdene6": {
+  "p": 711,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "M(28) = 67 ya se había demostrado",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bzgvd8": {
+  "p": 693,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "El rango ya estaba cubierto por tablas más largas",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "t8gt7a": {
+  "p": 168,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "Los valores ya estaban en una tabla mucho más larga",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "jw9ady": {
+  "p": 663,
+  "who": "thealex9817",
+  "o": "conocido",
+  "why": "Todos los valores se habían enviado el día anterior",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xqwbzg": {
+  "p": 99,
+  "who": "Hunter Clinton",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "nhz3f4": {
+  "p": 167,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "c4y1vh": {
+  "p": 19,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "jh0zs1": {
+  "p": 142,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "b6slbe": {
+  "p": 1135,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nhgqis": {
+  "p": 500,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "onwv04": {
+  "p": 1029,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "j2r2lv": {
+  "p": 32,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "p8d3xr": {
+  "p": 693,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sw6mo7": {
+  "p": 409,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mc2w4g": {
+  "p": 700,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "hupfc2": {
+  "p": 635,
+  "who": "thealex9817",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "myk8cn": {
+  "p": 218,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "w5gkkk": {
+  "p": 222,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ajha63": {
+  "p": 709,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "rb2vkg": {
+  "p": 425,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "2yjc54": {
+  "p": 452,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ba8esf": {
+  "p": 889,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "rn3xbb": {
+  "p": 417,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "7h5trf": {
+  "p": 563,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "3xfdgf": {
+  "p": 699,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
  }
 }
