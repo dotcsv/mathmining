@@ -17690,10 +17690,10 @@
  "ddtgry": {
   "p": 267,
   "who": "Javi Lopez",
-  "o": "conocido",
+  "o": "repetida",
   "why": "El teorema y su prueba en Lean son de Colin Snyder; añade una extensión corta",
   "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "yadsvh": {
   "p": 1110,
@@ -18565,7 +18565,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "krn9vh": {
   "p": 238,
@@ -18994,6 +18994,238 @@
  "chqjtf": {
   "p": 564,
   "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kt8esp": {
+  "p": 1155,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El teorema y su prueba en Lean son de OpenAI",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "dbhuxr": {
+  "p": 1075,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "El contraejemplo es de Qiyuan Gu y la prueba en Lean de Xiru An",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "38myhs": {
+  "p": 936,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La prueba en Lean es de Steven Kearney, sobre la prueba de abc de OpenAI",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "8c5hqh": {
+  "p": 706,
+  "who": "Javi Lopez",
+  "o": "repetida",
+  "why": "La refutación es de OpenAI y Sergi Galán, y la prueba en Lean de Mira Leung",
+  "on": "2026-12-27",
+  "v": "SOLVED/VERIFIED"
+ },
+ "k5njkw": {
+  "p": 345,
+  "who": "Javi Lopez",
+  "o": "conocido",
+  "why": "La solución y su prueba en Lean son de Howe, Huffman, Kohlmeyer y Kruer",
+  "on": "2026-12-27",
+  "v": "SOLVED/PARTIAL"
+ },
+ "zh3dgv": {
+  "p": 939,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Ya hay una búsqueda pública más larga, hasta 10^22",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "94iu2c": {
+  "p": 151,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "uf3mvu": {
+  "p": 582,
+  "who": "Claudio Mattioni",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vapkkr": {
+  "p": 1050,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4gxc2d": {
+  "p": 731,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "xsvjch": {
+  "p": 367,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "2ckbfh": {
+  "p": 678,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "t6e2pq": {
+  "p": 246,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "kapgpg": {
+  "p": 884,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "q4z5rg": {
+  "p": 1161,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "e2p27a": {
+  "p": 843,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "j7ekf2": {
+  "p": 1147,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "v6nwbt": {
+  "p": 1102,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "w8feff": {
+  "p": 698,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4rtryd": {
+  "p": 696,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9cjp5y": {
+  "p": 257,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "5crebm": {
+  "p": 349,
+  "who": "backlands420",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "f7vab8": {
+  "p": 1135,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "xxke3j": {
+  "p": 687,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qohdoj": {
+  "p": 32,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "j8adv2": {
+  "p": 168,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4meh2k": {
+  "p": 1191,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "04uaw6": {
+  "p": 661,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-27",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kl3z3h": {
+  "p": 32,
+  "who": "David Balsa",
   "o": "original",
   "why": "",
   "on": "2026-12-27",
