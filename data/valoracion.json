@@ -19893,7 +19893,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-28",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "j2xgt8": {
   "p": 161,
@@ -20262,5 +20262,29 @@
   "why": "",
   "on": "2026-12-28",
   "v": "PARTIAL/VERIFIED"
+ },
+ "g2kte6": {
+  "p": 1045,
+  "who": "Brian Yu",
+  "o": "gris",
+  "why": "La fórmula impar ya tenía pruebas de Zhou y Puniru; aporta la prueba en Lean y el caso par",
+  "on": "2026-12-28",
+  "v": "SOLVED/PARTIAL"
+ },
+ "b59afa": {
+  "p": 769,
+  "who": "Ivaj",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bwq59z": {
+  "p": 634,
+  "who": "Ivaj",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
  }
 }
