@@ -19484,8 +19484,8 @@
   "who": "Daniel Seijo",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "iwr0r2": {
   "p": 545,
@@ -19668,8 +19668,8 @@
   "who": "Juan Beltran",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "kkztr3": {
   "p": 719,
@@ -19730,10 +19730,10 @@
  "48g3ue": {
   "p": 289,
   "who": "Javi Lopez",
-  "o": "conocido",
+  "o": "repetida",
   "why": "La prueba es de LEAP (Kung y otros), ya enlazada en Formal Conjectures; añade una cota",
   "on": "2026-12-28",
-  "v": "SOLVED/PARTIAL"
+  "v": "SOLVED/VERIFIED"
  },
  "ij294b": {
   "p": 583,
@@ -19829,7 +19829,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-28",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "igke05": {
   "p": 50,
@@ -19845,7 +19845,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-28",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "ybrijr": {
   "p": 663,
@@ -19866,6 +19866,270 @@
  "obkata": {
   "p": 23,
   "who": "aperezlillo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "z3fb9c": {
+  "p": 1191,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Pasa a Lean una cota ya conocida, de O'Bryant",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "f9vzcy": {
+  "p": 23,
+  "who": "Fabio Italiano",
+  "o": "gris",
+  "why": "Casos ya conocidos para n grande; aporta la prueba en Lean para todo n",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "e6imlg": {
+  "p": 624,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "j2xgt8": {
+  "p": 161,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "g9gpjr": {
+  "p": 166,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kutwqb": {
+  "p": 88,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "eavceg": {
+  "p": 712,
+  "who": "ToskElCalcetin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "dvwh83": {
+  "p": 600,
+  "who": "Nino Research",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "j5ahms": {
+  "p": 128,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "dtsrcq": {
+  "p": 30,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "smd8ns": {
+  "p": 500,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "np7p8n": {
+  "p": 1191,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "x487n4": {
+  "p": 471,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "SOLVED/PARTIAL"
+ },
+ "eu6xxx": {
+  "p": 454,
+  "who": "jartox11",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "tuwcxb": {
+  "p": 28,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hz6evd": {
+  "p": 142,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hy3db4": {
+  "p": 612,
+  "who": "Ivaj",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5xut0c": {
+  "p": 41,
+  "who": "Ignacio Rosales",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "chd8y6": {
+  "p": 50,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "28xhjc": {
+  "p": 41,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "w7rsnd": {
+  "p": 1186,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "bc23c6": {
+  "p": 129,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4ye43t": {
+  "p": 1208,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "dnup5q": {
+  "p": 654,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8alma2": {
+  "p": 568,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "al03pb": {
+  "p": 739,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "6ft9bi": {
+  "p": 811,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vezk13": {
+  "p": 568,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "61ep5c": {
+  "p": 629,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4k36li": {
+  "p": 982,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "tcbakb": {
+  "p": 917,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "me6rxw": {
+  "p": 545,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "f6hc3j": {
+  "p": 982,
+  "who": "Alberto Moreno",
   "o": "original",
   "why": "",
   "on": "2026-12-28",
