@@ -19540,8 +19540,8 @@
   "who": "Mauricio Leyva",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "9tiqzm": {
   "p": 506,
@@ -19636,24 +19636,24 @@
   "who": "Daniel Seijo",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "7a2i1b": {
   "p": 1157,
   "who": "Daniel Seijo",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "654uel": {
   "p": 558,
   "who": "Daniel Seijo",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  },
  "gy6sas": {
   "p": 32,
@@ -19786,6 +19786,86 @@
  "k8bzij": {
   "p": 811,
   "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fchsmn": {
+  "p": 272,
+  "who": "Juan Rusakiewicz @jrusakie",
+  "o": "conocido",
+  "why": "El teorema y su prueba son de Devin O'Keefe; es un paquete de verificación",
+  "on": "2026-12-28",
+  "v": "SOLVED/PARTIAL"
+ },
+ "l75j8h": {
+  "p": 1029,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Tabla de cotas clásicas, ninguna nueva",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "68d0nk": {
+  "p": 7,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los 200 valores ya eran públicos",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ku7xuj": {
+  "p": 40,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "uilnwa": {
+  "p": 1062,
+  "who": "Alex Torres",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "igke05": {
+  "p": 50,
+  "who": "Ignacio Rosales",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "3j6qsp": {
+  "p": 667,
+  "who": "Jose Moyano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ybrijr": {
+  "p": 663,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vfs4u3": {
+  "p": 470,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "obkata": {
+  "p": 23,
+  "who": "aperezlillo",
   "o": "original",
   "why": "",
   "on": "2026-12-28",
