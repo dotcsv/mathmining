@@ -20966,5 +20966,301 @@
   "why": "",
   "on": "2026-12-28",
   "v": "PARTIAL/VERIFIED"
+ },
+ "4zh15b": {
+  "p": 52,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores exactos ya los había publicado Xingzhi Cheng",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kwxun9": {
+  "p": 64,
+  "who": "DerFredy",
+  "o": "conocido",
+  "why": "Repite las comprobaciones de Kawane, sin cota nueva",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "z9krtt": {
+  "p": 64,
+  "who": "DerFredy",
+  "o": "reenvio",
+  "why": "Sustituida por kwxun9, con el mismo texto",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "bfkbu2": {
+  "p": 64,
+  "who": "DerFredy",
+  "o": "reenvio",
+  "why": "Sustituida por kwxun9, con el mismo texto",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "lvhk4u": {
+  "p": 332,
+  "who": "Javi Lopez",
+  "o": "gris",
+  "why": "Teorema nuevo, pero ya comprobado dentro de su entrega fpe3zm; enviado aparte",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ofhqn0": {
+  "p": 1087,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nfw2gn": {
+  "p": 1126,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "53x8k5": {
+  "p": 622,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4k2cpv": {
+  "p": 736,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qqnb45": {
+  "p": 578,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "l34bqs": {
+  "p": 803,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "5f4mia": {
+  "p": 996,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ft7elw": {
+  "p": 814,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "488r47": {
+  "p": 517,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "y5hr9a": {
+  "p": 21,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9ai4o0": {
+  "p": 27,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nvy38t": {
+  "p": 1015,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fsceu4": {
+  "p": 740,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "emzkj7": {
+  "p": 804,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ipt1xx": {
+  "p": 805,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ishhhy": {
+  "p": 753,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9g3vrq": {
+  "p": 603,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ucv8d9": {
+  "p": 126,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "a6wljc": {
+  "p": 1191,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "auwpzu": {
+  "p": 795,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7clsi5": {
+  "p": 593,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "es7rth": {
+  "p": 1134,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "a9qb3u": {
+  "p": 56,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "80t61i": {
+  "p": 604,
+  "who": "JOrmazabal",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "g4yxmh": {
+  "p": 604,
+  "who": "JOrmazabal",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ry98f2": {
+  "p": 684,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "lhyzgx": {
+  "p": 648,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ky67my": {
+  "p": 220,
+  "who": "Iban Ameztoy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ap33hw": {
+  "p": 159,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fwdwn5": {
+  "p": 661,
+  "who": "Txena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "gt4ps3": {
+  "p": 1149,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nyb76w": {
+  "p": 796,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  }
 }
