@@ -20286,5 +20286,85 @@
   "why": "",
   "on": "2026-12-28",
   "v": "PARTIAL/PARTIAL"
+ },
+ "se2sqj": {
+  "p": 1003,
+  "who": "DerFredy",
+  "o": "conocido",
+  "why": "La lista ya está en OEIS A001274",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7s6f3p": {
+  "p": 142,
+  "who": "DerFredy",
+  "o": "conocido",
+  "why": "Repite la comprobación de un certificado de A. S. Donahue",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qt6ws9": {
+  "p": 89,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "evz4q8": {
+  "p": 40,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "n6w7b8": {
+  "p": 710,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "tdabj8": {
+  "p": 710,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "jcg6ha": {
+  "p": 7,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "b57c4a": {
+  "p": 711,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "d9ucdn": {
+  "p": 912,
+  "who": "DerFredy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8r8t3q": {
+  "p": 853,
+  "who": "DerFredy",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-28",
+  "v": "PARTIAL/VERIFIED"
  }
 }
