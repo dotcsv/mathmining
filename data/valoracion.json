@@ -22238,5 +22238,101 @@
   "why": "",
   "on": "2026-12-29",
   "v": "PARTIAL/VERIFIED"
+ },
+ "wqb72x": {
+  "p": 89,
+  "who": "JOrmazabal",
+  "o": "repetida",
+  "why": "Adapta la prueba que Liam Price publicó antes (17-18 dic); el autor no reclama prioridad",
+  "on": "2026-12-29",
+  "v": "SOLVED/VERIFIED"
+ },
+ "6sbney": {
+  "p": 297,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en OEIS (A092670)",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "yb32o0": {
+  "p": 549,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los dos valores ya se deducen de un teorema de 2024",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "st0ro2": {
+  "p": 688,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Valores ya publicados por Juan Beltran el 25 dic",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "0m86z7": {
+  "p": 300,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en OEIS (A390393)",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9dvkkk": {
+  "p": 88,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ki18ao": {
+  "p": 1157,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "72bkxk": {
+  "p": 824,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ovoj3r": {
+  "p": 614,
+  "who": "aperezlillo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-29",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "x79408": {
+  "p": 84,
+  "who": "JOrmazabal",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-29",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "879anz": {
+  "p": 1086,
+  "who": "aperezlillo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "gwfmx2": {
+  "p": 470,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-29",
+  "v": "PARTIAL/VERIFIED"
  }
 }
