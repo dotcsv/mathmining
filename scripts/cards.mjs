@@ -30,7 +30,7 @@ export function readPage(html) {
   // la puntuación nueva entra sola a la hora del aviso (NOTICE.at): `val` la mira en globalThis.__sc2, igual que en la página
   const { BOARD, BAG, NOTICE, RSCALE, PRIZE, RAW, TODAY, GEMS, ORDER, val, gemOf, norm, slugOf, hash, CREWS, NOORIG } =
     new Function(code + '\nreturn {BOARD,BAG,NOTICE,RSCALE:typeof RSCALE==="undefined"?null:RSCALE,PRIZE,RAW,TODAY,GEMS,ORDER,val,gemOf,norm,slugOf,hash,CREWS,NOORIG};')();
-  const SUBS = RAW.trim().split('\n').map(l => { const [id, p, d, who, claim, ver] = l.split('|'); return { id, p: +p, d, who: norm(who), g: (g => NOORIG[id] == null ? g : g === 'rub' ? 'car' : g === 'dia' || g === 'esm' ? 'tar' : g)(gemOf(claim, ver, +p)) }; });
+  const SUBS = RAW.trim().split('\n').map(l => { const [id, p, d, who, claim, ver] = l.split('|'); return { id, p: +p, d, who: norm(who), raw: who, g: (g => NOORIG[id] == null ? g : g === 'rub' ? 'car' : g === 'dia' || g === 'esm' ? 'tar' : g)(gemOf(claim, ver, +p)) }; });
   // quien publica primero la solución se la queda; lo que llega después es escombro
   const FIRST = {};
   for (const s of SUBS) if ((s.g === 'dia' || s.g === 'esm') && (!FIRST[s.p] || s.d < FIRST[s.p])) FIRST[s.p] = s.d;
@@ -68,7 +68,9 @@ export function readPage(html) {
   // mismos identificadores de URL que la página
   const slugs = {}, taken = {};
   for (const w of [...new Set(SUBS.map(s => s.who))].filter(w => w !== 'Anónimo').sort()) { let k = slugOf(w), i = 2; while (taken[k]) k = slugOf(w) + '-' + i++; taken[k] = w; slugs[w] = k; }
-  return { SC2, NOTICE, board, slugs, GEMS, ORDER, hash, CREWS, total: SUBS.length, today: TODAY, solvedAll: Object.keys(FIRST).length };
+  // direcciones antiguas de fichas que se han unido: llevan a la ficha del minero
+  const old = {}; for (const s of SUBS) if (s.raw !== s.who && slugs[s.who]) { const a = slugOf(s.raw), k = a === slugs[s.who] ? a + '-2' : a; if (!taken[k]) old[k] = s.who; }
+  return { SC2, NOTICE, board, slugs, old, GEMS, ORDER, hash, CREWS, total: SUBS.length, today: TODAY, solvedAll: Object.keys(FIRST).length };
 }
 
 const fp = v => String(Math.round(v * 100) / 100).replace('.', ',');
@@ -156,6 +158,7 @@ if (direct) {
   if (!page || !out) { console.error('Uso: node scripts/cards.mjs <página.html> <carpeta de salida> [url base]'); process.exit(1); }
   const html = await readFile(page, 'utf8'), D = readPage(html);
   for (const r of D.board) { const dir = join(out, 'm', D.slugs[r.who]); await mkdir(dir, { recursive: true }); await writeFile(join(dir, 'index.html'), stub(D, r, base)); }
+  for (const [k, w] of Object.entries(D.old)) { const r = D.board.find(x => x.who === w); if (!r) continue; const dir = join(out, 'm', k); await mkdir(dir, { recursive: true }); await writeFile(join(dir, 'index.html'), stub(D, r, base)); }
   await mkdir(join(out, 'que-es'), { recursive: true });
   await writeFile(join(out, 'que-es', 'index.html'), `<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
