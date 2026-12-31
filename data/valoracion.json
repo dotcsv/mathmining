@@ -23597,7 +23597,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "pgxug5": {
   "p": 167,
@@ -23605,7 +23605,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "vmydam": {
   "p": 711,
@@ -23613,7 +23613,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "vaqg79": {
   "p": 417,
@@ -24054,5 +24054,77 @@
   "why": "",
   "on": "2026-12-31",
   "v": "PARTIAL/PARTIAL"
+ },
+ "ea7qds": {
+  "p": 1177,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "La matemática y la formalización de base son de Eric Li (arXiv:2606.24882)",
+  "on": "2026-12-31",
+  "v": "SOLVED/VERIFIED"
+ },
+ "7zb293": {
+  "p": 2,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "El teorema es de Hough (2015) y ya había otra demostración formal del mismo enunciado",
+  "on": "2026-12-31",
+  "v": "SOLVED/VERIFIED"
+ },
+ "cdghwx": {
+  "p": 1107,
+  "who": "DerFredy",
+  "o": "conocido",
+  "why": "Ya había una búsqueda mayor, hasta seis mil millones, publicada el 24 de diciembre",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fwxfyq": {
+  "p": 791,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sc3vj1": {
+  "p": 943,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mjfw7s": {
+  "p": 768,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "16yi2s": {
+  "p": 475,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "anxdrs": {
+  "p": 475,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9qjd5c": {
+  "p": 144,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  }
 }
