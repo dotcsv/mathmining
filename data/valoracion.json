@@ -1708,8 +1708,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "s4sgqx": {
   "p": 766,
@@ -6628,8 +6628,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "dd9k5x": {
   "p": 719,
@@ -6844,40 +6844,40 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "xmmwsu": {
   "p": 719,
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "f2baa5": {
   "p": 719,
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "xhqdnr": {
   "p": 719,
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "vfr8su": {
   "p": 719,
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-24",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "nrsav5": {
   "p": 719,
@@ -10188,16 +10188,16 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "686ts2": {
   "p": 660,
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "h2bhyp": {
   "p": 826,
@@ -21140,8 +21140,8 @@
   "who": "Daniel Seijo",
   "o": "original",
   "why": "",
-  "on": "2026-12-29",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "ucv8d9": {
   "p": 126,
@@ -21308,8 +21308,8 @@
   "who": "Daniel Seijo",
   "o": "original",
   "why": "",
-  "on": "2026-12-29",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "1d59l6": {
   "p": 1007,
@@ -21340,8 +21340,8 @@
   "who": "adrifdez",
   "o": "original",
   "why": "",
-  "on": "2026-12-28",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "d5kheg": {
   "p": 55,
@@ -21524,8 +21524,8 @@
   "who": "Daniel Seijo",
   "o": "original",
   "why": "",
-  "on": "2026-12-28",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "g8cgce": {
   "p": 934,
@@ -23462,5 +23462,21 @@
   "why": "",
   "on": "2026-12-30",
   "v": "PARTIAL/VERIFIED"
+ },
+ "pxatfh": {
+  "p": 1063,
+  "who": "Daniel Helguera",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "eg2wr8": {
+  "p": 1186,
+  "who": "Daniel Helguera",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
  }
 }
