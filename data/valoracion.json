@@ -22556,8 +22556,8 @@
   "who": "Alex Arias",
   "o": "original",
   "why": "",
-  "on": "2026-12-29",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "vkptv9": {
   "p": 707,
@@ -23356,8 +23356,8 @@
   "who": "Bitmatico",
   "o": "original",
   "why": "",
-  "on": "2026-12-30",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "mvm8jf": {
   "p": 159,
@@ -23478,5 +23478,573 @@
   "why": "",
   "on": "2026-12-31",
   "v": "PARTIAL/PARTIAL"
+ },
+ "hp69b3": {
+  "p": 761,
+  "who": "Pablo Ruiz Sanchez",
+  "o": "conocido",
+  "why": "El recuento de 171 ya estaba en una entrega del 23 de diciembre (vdrg3z)",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sgu6tt": {
+  "p": 761,
+  "who": "Pablo Ruiz Sanchez",
+  "o": "conocido",
+  "why": "Los 12 grafos ya estaban en una entrega del 23 de diciembre (vdrg3z)",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qtr7qf": {
+  "p": 609,
+  "who": "Pablo Ruiz Sanchez",
+  "o": "conocido",
+  "why": "La cota ya se deducía de Day y Johnson (2016) y de Zhu (2024)",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "guez22": {
+  "p": 357,
+  "who": "Leandro Narosky",
+  "o": "conocido",
+  "why": "Cota más débil que la publicada en Zenodo el 15 de diciembre (16/33)",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "khbz59": {
+  "p": 1186,
+  "who": "Daniel Helguera",
+  "o": "conocido",
+  "why": "Cota más débil que la de David Rosa del 22 de diciembre (1/300)",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "enjbez": {
+  "p": 160,
+  "who": "enriquegil50",
+  "o": "conocido",
+  "why": "Ya se había anunciado una cota más fuerte el 15 de diciembre",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "nwx7qb": {
+  "p": 160,
+  "who": "enriquegil50",
+  "o": "reenvio",
+  "why": "Sustituida por una versión posterior del mismo autor (hae324)",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "gedaqk": {
+  "p": 711,
+  "who": "Daniel Alegria Lino",
+  "o": "conocido",
+  "why": "La mejora ya estaba en una nota del 23 de diciembre (vktcqp); el autor retira la novedad",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wvhylz": {
+  "p": 902,
+  "who": "Gregorio Cancio",
+  "o": "conocido",
+  "why": "El mismo teorema lo publicó Arhan Canli el 17 de noviembre",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "n4iu11": {
+  "p": 86,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Ya había cotas mayores, una de ellas con un grafo explícito",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mlrkro": {
+  "p": 1156,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los dos recuentos ya estaban en la OEIS (A394473)",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "5ad8wu": {
+  "p": 1107,
+  "who": "Antoine MENAUGES",
+  "o": "conocido",
+  "why": "Las comprobaciones ya estaban en la OEIS, con rangos mayores",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "2u6g7p": {
+  "p": 709,
+  "who": "Javier Altez",
+  "o": "gris",
+  "why": "No mejora las cotas ya anunciadas, pero aporta una demostración completa en Lean",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "whjau8": {
+  "p": 1159,
+  "who": "Daniel Alegria Lino",
+  "o": "gris",
+  "why": "El mínimo ya se había anunciado sin verificar (pbvw23); esta búsqueda propia sí se ha reproducido en parte",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "4y5gfz": {
+  "p": 743,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "pgxug5": {
+  "p": 167,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vmydam": {
+  "p": 711,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vaqg79": {
+  "p": 417,
+  "who": "Josepho",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5pfhbu": {
+  "p": 644,
+  "who": "Fernando Moreno Ruiz",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "tyzqep": {
+  "p": 644,
+  "who": "Fernando Moreno Ruiz",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "259wzb": {
+  "p": 644,
+  "who": "Fernando Moreno Ruiz",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4v3mes": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "3h786g": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vj75yq": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "pazne4": {
+  "p": 455,
+  "who": "Nikotena",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vxnnz3": {
+  "p": 811,
+  "who": "Leandro Narosky",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ahrg3x": {
+  "p": 142,
+  "who": "Reid Ryo Kawane",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "1v5hhe": {
+  "p": 1086,
+  "who": "Ivaj",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "4ntfdf": {
+  "p": 1073,
+  "who": "Ivaj",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "aza247": {
+  "p": 430,
+  "who": "Ivaj",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "b9x7yw": {
+  "p": 1192,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wvfptr": {
+  "p": 474,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vcvmav": {
+  "p": 70,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "kar7vh": {
+  "p": 167,
+  "who": "Jose Medina",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hae324": {
+  "p": 160,
+  "who": "enriquegil50",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "7z5ant": {
+  "p": 135,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wmtgsw": {
+  "p": 146,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "6yu74b": {
+  "p": 144,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vl0map": {
+  "p": 687,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "0v780k": {
+  "p": 443,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "2vxem9": {
+  "p": 778,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "zdg6cs": {
+  "p": 85,
+  "who": "Pascual · Mina π-onera",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "v8pvvk": {
+  "p": 963,
+  "who": "Javier Martínez Llinares",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "4qb5b6": {
+  "p": 724,
+  "who": "Javier Martínez Llinares",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bjmm62": {
+  "p": 1209,
+  "who": "Javier Martínez Llinares",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ruukww": {
+  "p": 1011,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "sagtma": {
+  "p": 600,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9hng2b": {
+  "p": 734,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "enetf9": {
+  "p": 644,
+  "who": "Lidia López Sanz",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "qecewf": {
+  "p": 627,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "cn4yqp": {
+  "p": 866,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "s6uvtq": {
+  "p": 840,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ndfsg5": {
+  "p": 84,
+  "who": "JOrmazabal",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "yjfync": {
+  "p": 954,
+  "who": "Yago Garcia-Arguelles",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "nk4yfv": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "fkb2gx": {
+  "p": 1073,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ncgoin": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sef4xs": {
+  "p": 241,
+  "who": "neoazazel",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "wufaac": {
+  "p": 635,
+  "who": "Víctor Uceda Uceda",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kcyjuh": {
+  "p": 688,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "6d4ghu": {
+  "p": 149,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "xjxntz": {
+  "p": 101,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "y79qud": {
+  "p": 2,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "bgxd6e": {
+  "p": 781,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "87tb4p": {
+  "p": 1056,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rnzdrg": {
+  "p": 441,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7dps7q": {
+  "p": 963,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "r5ttc2": {
+  "p": 1016,
+  "who": "Jose Medina",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ldg4ry": {
+  "p": 625,
+  "who": "Bitmatico",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5a3of8": {
+  "p": 851,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ad65xb": {
+  "p": 453,
+  "who": "Aleznox",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  }
 }
