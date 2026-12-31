@@ -24509,7 +24509,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "macsb3": {
   "p": 616,
@@ -24541,7 +24541,7 @@
   "o": "original",
   "why": "",
   "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "d42t7s": {
   "p": 743,
@@ -24676,6 +24676,14 @@
   "who": "Pascual · Mina π-onera",
   "o": "original",
   "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vtsrt5": {
+  "p": 84,
+  "who": "Pablo Ruiz Sanchez",
+  "o": "conocido",
+  "why": "Ya era pública una cota mayor, 76.436 (z4jpu9, 27 dic)",
   "on": "2026-12-31",
   "v": "PARTIAL/VERIFIED"
  }
