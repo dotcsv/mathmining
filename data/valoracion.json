@@ -24206,5 +24206,69 @@
   "why": "",
   "on": "2026-12-31",
   "v": "PARTIAL/PARTIAL"
+ },
+ "zjvn5d": {
+  "p": 677,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Las longitudes de bloque que cubre ya estaban resueltas en trabajos anteriores",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zcf9t7": {
+  "p": 583,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "La clase de grafos que resuelve ya la cubre un teorema de Fan (2005)",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rrb2dw": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "pjdnxb": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "z9a9wv": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "3g3fpc": {
+  "p": 883,
+  "who": "Alex Torres",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5n752v": {
+  "p": 778,
+  "who": "Maxim Didin",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "4gytyv": {
+  "p": 580,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  }
 }
