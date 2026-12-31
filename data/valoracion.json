@@ -23444,8 +23444,8 @@
   "who": "JOrmazabal",
   "o": "original",
   "why": "",
-  "on": "2026-12-30",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  },
  "buqdlp": {
   "p": 1082,
@@ -24046,5 +24046,13 @@
   "why": "",
   "on": "2026-12-31",
   "v": "PARTIAL/VERIFIED"
+ },
+ "smh3vu": {
+  "p": 64,
+  "who": "Michael Devine",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
  }
 }
