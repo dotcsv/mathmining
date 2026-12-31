@@ -24326,5 +24326,53 @@
   "why": "Resultados ya revisados dentro de su entrega fpe3zm, registrados aparte a petición suya; la revisión no los llama duplicado",
   "on": "2026-12-31",
   "v": "PARTIAL/VERIFIED"
+ },
+ "bvpcph": {
+  "p": 84,
+  "who": "Pablo Ruiz Sanchez",
+  "o": "reenvio",
+  "why": "Sustituida por su entrega posterior vtsrt5; la cota ya estaba superada al enviarla",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "cv4csn": {
+  "p": 243,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "aqhcxg": {
+  "p": 195,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9ucugq": {
+  "p": 25,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "yw4fgw": {
+  "p": 84,
+  "who": "Pablo Ruiz Sanchez",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "t2dm4h": {
+  "p": 64,
+  "who": "Bruno Marquez Rivera",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/VERIFIED"
  }
 }
