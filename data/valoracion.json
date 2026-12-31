@@ -24686,5 +24686,77 @@
   "why": "Ya era pública una cota mayor, 76.436 (z4jpu9, 27 dic)",
   "on": "2026-12-31",
   "v": "PARTIAL/VERIFIED"
+ },
+ "28gv58": {
+  "p": 677,
+  "who": "Ethan Cheung Wang",
+  "o": "conocido",
+  "why": "Formaliza reducciones clásicas que ya estaban en sus entregas anteriores; sin matemática nueva",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mp872m": {
+  "p": 1011,
+  "who": "Ethan Cheung Wang",
+  "o": "conocido",
+  "why": "Las cotas no son nuevas: los valores exactos ya se conocían (z9t6gu, 25 dic)",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "aji386": {
+  "p": 6,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "iwspz2": {
+  "p": 1191,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "igrsp3": {
+  "p": 1191,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kvmfxj": {
+  "p": 404,
+  "who": "Ethan Cheung Wang",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "5u8qtk": {
+  "p": 972,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9jgrep": {
+  "p": 730,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ph8jql": {
+  "p": 372,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  }
 }
