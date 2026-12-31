@@ -24134,5 +24134,77 @@
   "why": "",
   "on": "2026-12-31",
   "v": "PARTIAL/VERIFIED"
+ },
+ "7eqkeg": {
+  "p": 160,
+  "who": "enriquegil50",
+  "o": "conocido",
+  "why": "Ya se había publicado una cota más fuerte el 15 de diciembre",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vnwpqf": {
+  "p": 160,
+  "who": "enriquegil50",
+  "o": "reenvio",
+  "why": "Sustituida el mismo día por 7eqkeg, del mismo autor",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "gl0ynx": {
+  "p": 84,
+  "who": "JOrmazabal",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ac63hi": {
+  "p": 84,
+  "who": "JOrmazabal",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ddxr2p": {
+  "p": 84,
+  "who": "JOrmazabal",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "gy3vsq": {
+  "p": 160,
+  "who": "enriquegil50",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "45xffv": {
+  "p": 183,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "e5rrab": {
+  "p": 825,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vyedjf": {
+  "p": 43,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2026-12-31",
+  "v": "PARTIAL/PARTIAL"
  }
 }
