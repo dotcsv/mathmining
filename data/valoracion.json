@@ -26094,5 +26094,61 @@
   "why": "",
   "on": "2027-01-01",
   "v": "PARTIAL/PARTIAL"
+ },
+ "uncwg6": {
+  "p": 626,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Formalización en Lean de cotas clásicas (Erdős, 1959); la revisión dice que no hay cota nueva",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "yr2qwa": {
+  "p": 849,
+  "who": "Fabio Italiano",
+  "o": "gris",
+  "why": "Los casos t ≤ 4 y la cota logarítmica ya se conocían (Singmaster 1971, 96zt5g); los cortes por divisores primos y el recuento de C(p,3) parecen propios",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "2tjmnt": {
+  "p": 1084,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4hn75d": {
+  "p": 982,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5d8x6j": {
+  "p": 149,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "3uub8u": {
+  "p": 64,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "kmfhu8": {
+  "p": 149,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
  }
 }
