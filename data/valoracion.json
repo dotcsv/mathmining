@@ -25389,7 +25389,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "26n4dd": {
   "p": 19,
@@ -25794,6 +25794,54 @@
  "umyhzk": {
   "p": 644,
   "who": "Fernando Moreno Ruiz",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mww3f9": {
+  "p": 761,
+  "who": "Pablo Ruiz Sanchez",
+  "o": "conocido",
+  "why": "Una entrega del 23 dic (vdrg3z) ya daba la misma conclusión con más alcance",
+  "on": "2027-01-01",
+  "v": "UNRESOLVED/VERIFIED"
+ },
+ "xtj9ug": {
+  "p": 461,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "guz7u8": {
+  "p": 32,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "e8c2rt": {
+  "p": 1200,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "udfubk": {
+  "p": 600,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "8b9t9f": {
+  "p": 972,
+  "who": "Pablo Ruiz Sanchez",
   "o": "original",
   "why": "",
   "on": "2027-01-01",
