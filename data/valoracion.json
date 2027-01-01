@@ -23506,8 +23506,8 @@
  "guez22": {
   "p": 357,
   "who": "Leandro Narosky",
-  "o": "gris",
-  "why": "Su ampliación del 1 de enero mejora las cotas publicadas antes; una nota del 30 de diciembre anuncia otra menor, aún en revisión",
+  "o": "conocido",
+  "why": "Su cota del 1 de enero es más débil que la de nfsrxu (341/720), pública desde el 30 de diciembre",
   "on": "2027-01-01",
   "v": "PARTIAL/VERIFIED"
  },
@@ -25202,6 +25202,38 @@
  "0bjjal": {
   "p": 872,
   "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nfsrxu": {
+  "p": 357,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ppwzhz": {
+  "p": 628,
+  "who": "Ighor Chero",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ytcbxd": {
+  "p": 628,
+  "who": "Ighor Chero",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hr7k7s": {
+  "p": 628,
+  "who": "Ighor Chero",
   "o": "original",
   "why": "",
   "on": "2027-01-01",
