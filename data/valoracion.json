@@ -10140,8 +10140,8 @@
   "who": "Juan Beltran",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "prbthd": {
   "p": 40,
@@ -25418,6 +25418,86 @@
  "7u9o0l": {
   "p": 292,
   "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "scwt4p": {
+  "p": 743,
+  "who": "Ruben Moreno",
+  "o": "reenvio",
+  "why": "Sustituida el mismo día por x5tcay, del mismo autor, con un teorema más amplio",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "37xvqm": {
+  "p": 661,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "48tbhc": {
+  "p": 1183,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "jxgupk": {
+  "p": 614,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "x5tcay": {
+  "p": 743,
+  "who": "Ruben Moreno",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ykr65c": {
+  "p": 743,
+  "who": "Ruben Moreno",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "t6u55b": {
+  "p": 864,
+  "who": "xXxUnderWaterxXx",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "a62abe": {
+  "p": 50,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ekgxet": {
+  "p": 327,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kwsqer": {
+  "p": 726,
+  "who": "Nacho Mascort",
   "o": "original",
   "why": "",
   "on": "2027-01-01",
