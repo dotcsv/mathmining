@@ -11588,8 +11588,8 @@
   "who": "backlands420",
   "o": "original",
   "why": "",
-  "on": "2026-12-25",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "93h59g": {
   "p": 743,
@@ -20268,8 +20268,8 @@
   "who": "Brian Yu",
   "o": "gris",
   "why": "La fórmula impar ya tenía pruebas de Zhou y Puniru; aporta la prueba en Lean y el caso par",
-  "on": "2026-12-28",
-  "v": "SOLVED/PARTIAL"
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
  },
  "b59afa": {
   "p": 769,
@@ -23308,8 +23308,8 @@
   "who": "Antoine MENAUGES",
   "o": "original",
   "why": "",
-  "on": "2026-12-30",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "1y26ng": {
   "p": 170,
@@ -24500,8 +24500,8 @@
   "who": "Juan Camilo Osorio Oviedo",
   "o": "original",
   "why": "",
-  "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "i7s58w": {
   "p": 1085,
@@ -24516,8 +24516,8 @@
   "who": "elcontemplador",
   "o": "original",
   "why": "",
-  "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "qp040q": {
   "p": 796,
@@ -24556,16 +24556,16 @@
   "who": "Valentín Ayesa",
   "o": "original",
   "why": "",
-  "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "b66fe9": {
   "p": 1082,
   "who": "Valentín Ayesa",
   "o": "original",
   "why": "",
-  "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "hey2gh": {
   "p": 692,
@@ -24580,8 +24580,8 @@
   "who": "Juan Camilo Osorio Oviedo",
   "o": "original",
   "why": "",
-  "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "b8jxiu": {
   "p": 23,
@@ -24966,5 +24966,109 @@
   "why": "",
   "on": "2027-01-01",
   "v": "PARTIAL/PARTIAL"
+ },
+ "t5ef3s": {
+  "p": 33,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "dkr4xp": {
+  "p": 933,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "jwajef": {
+  "p": 828,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vjkcf2": {
+  "p": 1055,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "6cf7w6": {
+  "p": 236,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "kgeasw": {
+  "p": 538,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "agxd3y": {
+  "p": 25,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9kdyj4": {
+  "p": 25,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "9sdnbe": {
+  "p": 25,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4g4rzh": {
+  "p": 25,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7vxg92": {
+  "p": 64,
+  "who": "Bruno Marquez Rivera",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "vn8hxe": {
+  "p": 243,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "cgtunw": {
+  "p": 826,
+  "who": "jartox11",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  }
 }
