@@ -25910,5 +25910,109 @@
   "why": "",
   "on": "2027-01-01",
   "v": "PARTIAL/PARTIAL"
+ },
+ "2zg2mr": {
+  "p": 423,
+  "who": "Nicolas Fernando Martini",
+  "o": "gris",
+  "why": "Hay exponentes menores anunciados por escrito; aporta la primera prueba en Lean sin supuestos y una cota de huecos nueva",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "u8k654": {
+  "p": 675,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "dykjvk": {
+  "p": 609,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "zcnmkc": {
+  "p": 719,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "sxy7zf": {
+  "p": 161,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5m76sm": {
+  "p": 711,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "tt4kjk": {
+  "p": 86,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "poq0th": {
+  "p": 1110,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "f9ozpj": {
+  "p": 440,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "1zb5r0": {
+  "p": 148,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sx98i4": {
+  "p": 332,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "SOLVED/PARTIAL"
+ },
+ "g9k4dk": {
+  "p": 761,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pzynbu": {
+  "p": 307,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  }
 }
