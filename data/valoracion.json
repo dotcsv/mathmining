@@ -25093,7 +25093,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "km6pu5": {
   "p": 92,
@@ -25157,7 +25157,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "gcz8ab": {
   "p": 285,
@@ -25334,5 +25334,93 @@
   "why": "",
   "on": "2027-01-01",
   "v": "PARTIAL/PARTIAL"
+ },
+ "kxg48n": {
+  "p": 771,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en OEIS A401619, hasta n = 60",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7x6p7y": {
+  "p": 1154,
+  "who": "Javi Lopez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "ackvqu": {
+  "p": 386,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ghhsxx": {
+  "p": 942,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "cqf694": {
+  "p": 829,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "cdazb4": {
+  "p": 475,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ygcwuf": {
+  "p": 19,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "26n4dd": {
+  "p": 19,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "rqwmen": {
+  "p": 835,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "0gm23s": {
+  "p": 432,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7u9o0l": {
+  "p": 292,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  }
 }
