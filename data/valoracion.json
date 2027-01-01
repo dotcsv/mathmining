@@ -25357,7 +25357,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "ghhsxx": {
   "p": 942,
@@ -25477,7 +25477,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "a62abe": {
   "p": 50,
@@ -25498,6 +25498,94 @@
  "kwsqer": {
   "p": 726,
   "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sn8knd": {
+  "p": 616,
+  "who": "aperezlillo",
+  "o": "conocido",
+  "why": "Cota más débil que la de macsb3, enviada el día anterior",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "53tncc": {
+  "p": 1011,
+  "who": "Angaisb_",
+  "o": "gris",
+  "why": "Otros ya habían anunciado fórmulas finitas; aporta una fórmula estructural propia demostrada en Lean",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "nli7ba": {
+  "p": 657,
+  "who": "Carlos Ibáñez Sánchez · Casibus Perplexis",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "avmszc": {
+  "p": 734,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "xxq97m": {
+  "p": 195,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "uvktjv": {
+  "p": 25,
+  "who": "elcontemplador",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "3wunr4": {
+  "p": 1183,
+  "who": "aperezlillo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "dcnefg": {
+  "p": 503,
+  "who": "aperezlillo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "fvzrwx": {
+  "p": 160,
+  "who": "enriquegil50",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "k6zzsf": {
+  "p": 19,
+  "who": "Angaisb_",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rxyaka": {
+  "p": 789,
+  "who": "Angaisb_",
   "o": "original",
   "why": "",
   "on": "2027-01-01",
