@@ -25565,7 +25565,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "fvzrwx": {
   "p": 160,
@@ -25573,7 +25573,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "k6zzsf": {
   "p": 19,
@@ -25654,5 +25654,125 @@
   "why": "",
   "on": "2027-01-01",
   "v": "PARTIAL/VERIFIED"
+ },
+ "6qkd6k": {
+  "p": 404,
+  "who": "Ethan Cheung Wang",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "qnsqns": {
+  "p": 19,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "eqsn5b": {
+  "p": 699,
+  "who": "Fabio Italiano",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "q9be6p": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "hmj3u6": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "34jpda": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "c6v6tx": {
+  "p": 107,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4wea9q": {
+  "p": 149,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "6d9j84": {
+  "p": 128,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "8xe96d": {
+  "p": 64,
+  "who": "Hardwick Research",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "epfh9h": {
+  "p": 460,
+  "who": "Sven Hardy Benson (Svyable)",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "wtny37": {
+  "p": 711,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "rrnt4g": {
+  "p": 461,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "nyzyxc": {
+  "p": 711,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "yfe2c4": {
+  "p": 1210,
+  "who": "DotCSV",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
  }
 }
