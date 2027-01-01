@@ -24886,5 +24886,85 @@
   "why": "",
   "on": "2027-01-01",
   "v": "PARTIAL/VERIFIED"
+ },
+ "tk01nu": {
+  "p": 1095,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en OEIS A003458, que llega hasta k = 400",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "6hcfub": {
+  "p": 282,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Una entrega del 25 dic (n5kmpq) ya cubría un rango mayor",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qarrzr": {
+  "p": 124,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "No es la primera prueba formal: Formal Conjectures ya la acredita a Alexeev",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "wmkfvx": {
+  "p": 316,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "Formal Conjectures ya contenía esta misma prueba desde agosto de 2026",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "7b2css": {
+  "p": 399,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "Formal Conjectures ya contenía esta misma prueba desde agosto de 2026",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "dw526i": {
+  "p": 552,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "uv1wib": {
+  "p": 17,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4mezc4": {
+  "p": 788,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "i83694": {
+  "p": 371,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "zrjy38": {
+  "p": 850,
+  "who": "Mateo Cebrián Fraile",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
  }
 }
