@@ -23506,10 +23506,10 @@
  "guez22": {
   "p": 357,
   "who": "Leandro Narosky",
-  "o": "conocido",
-  "why": "Cota más débil que la publicada en Zenodo el 15 de diciembre (16/33)",
-  "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "o": "gris",
+  "why": "Su ampliación del 1 de enero mejora las cotas publicadas antes; una nota del 30 de diciembre anuncia otra menor, aún en revisión",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  },
  "khbz59": {
   "p": 1186,
@@ -25158,5 +25158,53 @@
   "why": "",
   "on": "2027-01-01",
   "v": "PARTIAL/PARTIAL"
+ },
+ "gcz8ab": {
+  "p": 285,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los seis valores ya estaban en OEIS A030659",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "d6is50": {
+  "p": 1108,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Una búsqueda mayor (vjvf9c) ya cubría este rango",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "5n5ku8": {
+  "p": 424,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "El teorema es de Korsky y la prueba formal ya estaba enlazada en Formal Conjectures",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "vkyy3w": {
+  "p": 264,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "Resultado de Kovač y Tao; no es la primera prueba formal",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "62uqva": {
+  "p": 341,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "El contraejemplo es de Zhiheng Li y la prueba formal ya estaba enlazada en Formal Conjectures",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "0bjjal": {
+  "p": 872,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  }
 }
