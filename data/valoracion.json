@@ -24814,5 +24814,77 @@
   "why": "",
   "on": "2027-01-01",
   "v": "PARTIAL/PARTIAL"
+ },
+ "cu3ddf": {
+  "p": 493,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "Reconstruye una prueba ya conocida y enlazada en Formal Conjectures desde junio de 2026",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "4rejnv": {
+  "p": 139,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "El teorema es de Szemerédi (1975) y la prueba formal ya era pública",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "7p46cg": {
+  "p": 8,
+  "who": "DerFredy",
+  "o": "repetida",
+  "why": "Consecuencia del teorema de Hough (2015); la prueba formal es de un repositorio público ajeno",
+  "on": "2027-01-01",
+  "v": "SOLVED/VERIFIED"
+ },
+ "3uruc9": {
+  "p": 552,
+  "who": "XP3R1MENT",
+  "o": "gris",
+  "why": "Valores ya registrados (vfkqek, exzh01); aporta una regla algebraica uniforme en característica 3 y 11",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "pp5f05": {
+  "p": 819,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Una entrega anterior (na3ver) ya tenía cotas iguales o mejores",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "857psn": {
+  "p": 778,
+  "who": "madebypaul",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "ebapvu": {
+  "p": 647,
+  "who": "Maximiliano Cuevas",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "t9lwrz": {
+  "p": 1206,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "mwxosq": {
+  "p": 479,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
  }
 }
