@@ -25117,7 +25117,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "u2qdm7": {
   "p": 1109,
@@ -25557,7 +25557,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-01",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "dcnefg": {
   "p": 503,
@@ -25844,6 +25844,14 @@
   "who": "Pablo Ruiz Sanchez",
   "o": "original",
   "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "smqbk8": {
+  "p": 153,
+  "who": "Javier Altez",
+  "o": "conocido",
+  "why": "Constante más débil que la ya verificada en yxb9hh (30,14)",
   "on": "2027-01-01",
   "v": "PARTIAL/VERIFIED"
  }
