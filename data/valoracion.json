@@ -25854,5 +25854,61 @@
   "why": "Constante más débil que la ya verificada en yxb9hh (30,14)",
   "on": "2027-01-01",
   "v": "PARTIAL/VERIFIED"
+ },
+ "cmmpgf": {
+  "p": 1095,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "gris",
+  "why": "El límite de g(k)^(1/k) ya lo había publicado Koch el 26 dic; aporta el teorema de recuento",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "htyjy9": {
+  "p": 404,
+  "who": "Ethan Cheung Wang",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "kwyp9d": {
+  "p": 500,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "pk62f3": {
+  "p": 710,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "5a3u89": {
+  "p": 27,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "c7d589": {
+  "p": 769,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "d88hjs": {
+  "p": 609,
+  "who": "Juan Camilo Osorio Oviedo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-01",
+  "v": "PARTIAL/PARTIAL"
  }
 }
