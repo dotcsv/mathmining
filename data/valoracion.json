@@ -26917,7 +26917,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-02",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "y2hsme": {
   "p": 95,
@@ -26997,7 +26997,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-02",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "2wvynt": {
   "p": 866,
@@ -27013,7 +27013,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-02",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "rc4y33": {
   "p": 475,
@@ -27029,7 +27029,7 @@
   "o": "original",
   "why": "",
   "on": "2027-01-02",
-  "v": "PARTIAL/PARTIAL"
+  "v": "PARTIAL/VERIFIED"
  },
  "6vgs3x": {
   "p": 644,
@@ -27062,5 +27062,13 @@
   "why": "",
   "on": "2027-01-02",
   "v": "PARTIAL/VERIFIED"
+ },
+ "y5gy6p": {
+  "p": 1175,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "SOLVED/PARTIAL"
  }
 }
