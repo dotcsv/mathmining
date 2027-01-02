@@ -26870,5 +26870,101 @@
   "why": "",
   "on": "2027-01-02",
   "v": "PARTIAL/VERIFIED"
+ },
+ "vyn8uh": {
+  "p": 101,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Formalización en Lean de valores que ya estaban en OEIS A006065, con un rango más débil",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "wk2brj": {
+  "p": 837,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Formalización en Lean de resultados clásicos (Erdős, 1964; Erdős y Stone)",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "4apedf": {
+  "p": 830,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Formalización en Lean de hechos clásicos sobre números amigos (Thabit, Euler)",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "tqzgnk": {
+  "p": 1082,
+  "who": "Nicolas Fernando Martini",
+  "o": "gris",
+  "why": "La cota es más débil que otras ya publicadas; la reducción formal a un contraejemplo mínimo es propia",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "38g89j": {
+  "p": 1123,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "by497u": {
+  "p": 147,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "y2hsme": {
+  "p": 95,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "y589wg": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "622c7t": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "m7gjnx": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "63msvf": {
+  "p": 205,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "djy6qn": {
+  "p": 854,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
  }
 }
