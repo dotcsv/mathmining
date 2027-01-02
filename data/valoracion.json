@@ -19388,8 +19388,8 @@
   "who": "Javi Lopez",
   "o": "original",
   "why": "",
-  "on": "2026-12-27",
-  "v": "SOLVED/PARTIAL"
+  "on": "2027-01-02",
+  "v": "SOLVED/VERIFIED"
  },
  "57zd4j": {
   "p": 850,
@@ -23587,9 +23587,9 @@
   "p": 1159,
   "who": "Daniel Alegria Lino",
   "o": "gris",
-  "why": "El mínimo ya se había anunciado sin verificar (pbvw23); esta búsqueda propia sí se ha reproducido en parte",
-  "on": "2026-12-31",
-  "v": "PARTIAL/PARTIAL"
+  "why": "El mínimo 21 ya se había anunciado antes (pbvw23); aquí se comprueba del todo y se clasifica la configuración única",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
  },
  "4y5gfz": {
   "p": 743,
@@ -26458,6 +26458,134 @@
  "fm4uy7": {
   "p": 709,
   "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "2qfvre": {
+  "p": 243,
+  "who": "Nicolas Fernando Martini",
+  "o": "conocido",
+  "why": "Formalización en Lean de una equivalencia que Koizumi ya probó en 2025",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "f9eezq": {
+  "p": 50,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "s9bdtq": {
+  "p": 1052,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "hbk94j": {
+  "p": 470,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "r4gfw7": {
+  "p": 558,
+  "who": "Ivan Labrador",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "frxkwn": {
+  "p": 734,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "hxj4f8": {
+  "p": 982,
+  "who": "Nicolas Fernando Martini",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fxzrvg": {
+  "p": 2,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "e2nnjw": {
+  "p": 166,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "zyj543": {
+  "p": 41,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "1ljedi": {
+  "p": 60,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "de54e6": {
+  "p": 1093,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "yc2yxu": {
+  "p": 867,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "5sn6sj": {
+  "p": 644,
+  "who": "Fernando Moreno Ruiz",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "7y93t2": {
+  "p": 644,
+  "who": "Fernando Moreno Ruiz",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "sdbnnf": {
+  "p": 644,
+  "who": "Fernando Moreno Ruiz",
   "o": "original",
   "why": "",
   "on": "2027-01-02",
