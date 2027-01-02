@@ -26366,5 +26366,101 @@
   "why": "",
   "on": "2027-01-02",
   "v": "PARTIAL/VERIFIED"
+ },
+ "69s9qc": {
+  "p": 893,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Formalización en Lean de resultados ya conocidos (Kovač y Luca, 2025), que ya tenían prueba en Lean pública",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "r8cx9w": {
+  "p": 724,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Formalización en Lean de resultados clásicos sobre cuadrados latinos",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "p6erj6": {
+  "p": 1053,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Las cotas son mucho más débiles que las que ya da la teoría clásica (Gronwall, 1913)",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "j24dcd": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "rvgm8g": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "m9vkfe": {
+  "p": 475,
+  "who": "Josep Tormo Costa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "8rh2fh": {
+  "p": 167,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "kvnc3r": {
+  "p": 23,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "2627h3": {
+  "p": 149,
+  "who": "Daniel Alegria Lino",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vbs8gj": {
+  "p": 386,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "f7a27e": {
+  "p": 1086,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "fm4uy7": {
+  "p": 709,
+  "who": "Nacho Mascort",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
  }
 }
