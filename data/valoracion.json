@@ -26702,5 +26702,173 @@
   "why": "",
   "on": "2027-01-02",
   "v": "PARTIAL/PARTIAL"
+ },
+ "u5a9zx": {
+  "p": 143,
+  "who": "Nacho Mascort",
+  "o": "repetida",
+  "why": "Las tres partes ya estaban resueltas; es sobre todo una comprobación de pruebas ajenas",
+  "on": "2027-01-02",
+  "v": "SOLVED/VERIFIED"
+ },
+ "5ucqey": {
+  "p": 1199,
+  "who": "Nacho Mascort",
+  "o": "repetida",
+  "why": "El teorema es de Huang, Lian, Shao, Xiao, Xu y Zhang, y la prueba formal es de Mira Leung",
+  "on": "2027-01-02",
+  "v": "SOLVED/VERIFIED"
+ },
+ "tpph5g": {
+  "p": 60,
+  "who": "Nacho Mascort",
+  "o": "repetida",
+  "why": "El resultado es de Howe, Huffman, Kohlmeyer y Kruer, y la prueba formal es de Mira Leung",
+  "on": "2027-01-02",
+  "v": "SOLVED/VERIFIED"
+ },
+ "lyuxvn": {
+  "p": 888,
+  "who": "David Balsa",
+  "o": "conocido",
+  "why": "Los valores ya estaban en OEIS A387584, hasta n = 203",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "g4t4ve": {
+  "p": 1052,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Formalización en Lean de hechos de manual (Subbarao y Warren, 1966)",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "f3ykva": {
+  "p": 628,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "Formalización en Lean de casos ya conocidos (Longbrake y Tariq, 2024)",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "qncp55": {
+  "p": 475,
+  "who": "Fabio Italiano",
+  "o": "conocido",
+  "why": "El rango p ≤ 23 ya se había comprobado por ordenador en 2017; aquí se pasa a Lean",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "w9xewx": {
+  "p": 1156,
+  "who": "aperezlillo",
+  "o": "gris",
+  "why": "La respuesta ya la habían publicado otros (noviembre de 2026); aporta un argumento propio más corto y general",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "9t9kxf": {
+  "p": 1191,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "f3hxxy": {
+  "p": 388,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "92kkz6": {
+  "p": 1085,
+  "who": "aperezlillo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "wtnckq": {
+  "p": 669,
+  "who": "aperezlillo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "7ghux8": {
+  "p": 1191,
+  "who": "Valentín Ayesa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "vuhfc7": {
+  "p": 1142,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "ck2gdi": {
+  "p": 360,
+  "who": "David Balsa",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "d6s5d7": {
+  "p": 711,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "uwmf9z": {
+  "p": 78,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "s7nzf8": {
+  "p": 123,
+  "who": "Daniel Seijo",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/PARTIAL"
+ },
+ "acva2s": {
+  "p": 311,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "qhqt3k": {
+  "p": 695,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
+ },
+ "rf3svj": {
+  "p": 1189,
+  "who": "adrifdez",
+  "o": "original",
+  "why": "",
+  "on": "2027-01-02",
+  "v": "PARTIAL/VERIFIED"
  }
 }
